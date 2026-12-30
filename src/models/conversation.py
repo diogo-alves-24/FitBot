@@ -5,7 +5,8 @@ from typing import Any, Literal
 from pydantic import Field, field_validator, model_validator
 
 from src.models.exercise import StrictModel
-from src.models.user_profile import UserProfile
+from src.models.user_profile import UserProfile, Weekday
+from src.models.workout import WorkoutPlan
 
 
 class Intent(StrEnum):
@@ -49,10 +50,13 @@ class NLUResult(StrictModel):
     intents: list[Intent] = Field(min_length=1)
     slot_updates: dict[str, Any] = Field(default_factory=dict)
     slot_removals: list[str] = Field(default_factory=list)
+    list_removals: dict[str, list[str]] = Field(default_factory=dict)  # itens a retirar de listas
+    target_day: Weekday | None = None
+    target_exercise: str | None = None
     requires_clarification: bool = False
     ambiguous_fields: list[str] = Field(default_factory=list)
 
-    @field_validator("slot_updates", "slot_removals")
+    @field_validator("slot_updates", "slot_removals", "list_removals")
     @classmethod
     def only_editable_slots(cls, value):
         unknown = set(value) - EDITABLE_SLOTS
@@ -79,3 +83,7 @@ class ConversationState(StrictModel):
     active_task: Intent | None = None
     pending_slot: str | None = None
     awaiting_confirmation: str | None = None
+    plan: WorkoutPlan | None = None
+    alternatives: dict[str, list[tuple[str, float]]] = Field(default_factory=dict)
+    safety_blocked: bool = False
+    previous_profile: UserProfile | None = None  # perfil que corresponde ao plano atual

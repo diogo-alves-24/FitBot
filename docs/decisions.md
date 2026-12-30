@@ -23,3 +23,13 @@
 - Em casa sem equipamento não há padrões de puxar (horizontal nem vertical). As elevações
   em Y e o anjo invertido trabalham as costas, mas não os substituem. O planeador deve
   emitir um aviso, e não fingir cobertura completa.
+
+## Fase 3
+- O LLM interpreta mensagens e responde a perguntas gerais; as restantes respostas vêm de
+  modelos de texto, para não inventar factos sobre o plano.
+- Se o LLM falhar, `fallback_nlu.py` (regras, pt-PT) interpreta frases simples.
+- As regras de segurança correm antes do LLM e bloqueiam planos até nova conversa. São listas
+  de palavras: podem falhar ou disparar sem necessidade.
+- Excluir um termo genérico ("agachamentos") exclui toda a família pelo nome.
+- Alterar o plano gera a semana inteira, após confirmação; a alteração local é da Fase 4.
+- Mensagens fixas só em pt-PT; EN e ES são da Fase 5.
