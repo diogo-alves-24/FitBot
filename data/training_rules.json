@@ -1,0 +1,962 @@
+{
+ "sources": {
+  "acsm2009": "ACSM Position Stand: Progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708. doi:10.1249/MSS.0b013e3181915670",
+  "acsm2026": "ACSM Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Med Sci Sports Exerc. 2026;58(4):851-872. doi:10.1249/MSS.0000000000003897"
+ },
+ "goals": {
+  "hypertrophy": {
+   "compound": {
+    "reps": [
+     8,
+     12
+    ],
+    "rest": 120,
+    "rest_min": 90
+   },
+   "isolation": {
+    "reps": [
+     10,
+     12
+    ],
+    "rest": 75,
+    "rest_min": 60
+   },
+   "cardio_seconds": 0,
+   "affinity": {
+    "compound": 1.0,
+    "isolation": 0.8,
+    "isometric": 0.4,
+    "plyometric": 0.3,
+    "cardio": 0.1
+   },
+   "unloaded_factor": 0.8
+  },
+  "strength": {
+   "compound": {
+    "reps": [
+     4,
+     6
+    ],
+    "rest": 180,
+    "rest_min": 120
+   },
+   "isolation": {
+    "reps": [
+     8,
+     12
+    ],
+    "rest": 90,
+    "rest_min": 60
+   },
+   "cardio_seconds": 0,
+   "beginner_compound_reps": [
+    8,
+    12
+   ],
+   "unloaded_reps": [
+    8,
+    12
+   ],
+   "affinity": {
+    "compound": 1.0,
+    "isolation": 0.4,
+    "isometric": 0.3,
+    "plyometric": 0.5,
+    "cardio": 0.1
+   },
+   "unloaded_factor": 0.7
+  },
+  "muscular_endurance": {
+   "compound": {
+    "reps": [
+     15,
+     20
+    ],
+    "rest": 60,
+    "rest_min": 45
+   },
+   "isolation": {
+    "reps": [
+     15,
+     20
+    ],
+    "rest": 45,
+    "rest_min": 30
+   },
+   "cardio_seconds": 420,
+   "affinity": {
+    "compound": 0.9,
+    "isolation": 0.7,
+    "isometric": 0.8,
+    "plyometric": 0.6,
+    "cardio": 0.7
+   }
+  },
+  "general_fitness": {
+   "compound": {
+    "reps": [
+     8,
+     12
+    ],
+    "rest": 90,
+    "rest_min": 60
+   },
+   "isolation": {
+    "reps": [
+     10,
+     15
+    ],
+    "rest": 60,
+    "rest_min": 45
+   },
+   "cardio_seconds": 420,
+   "affinity": {
+    "compound": 1.0,
+    "isolation": 0.5,
+    "isometric": 0.7,
+    "plyometric": 0.5,
+    "cardio": 0.8
+   }
+  },
+  "weight_loss": {
+   "compound": {
+    "reps": [
+     10,
+     15
+    ],
+    "rest": 75,
+    "rest_min": 45
+   },
+   "isolation": {
+    "reps": [
+     12,
+     15
+    ],
+    "rest": 45,
+    "rest_min": 30
+   },
+   "cardio_seconds": 600,
+   "affinity": {
+    "compound": 1.0,
+    "isolation": 0.4,
+    "isometric": 0.5,
+    "plyometric": 0.7,
+    "cardio": 1.0
+   }
+  }
+ },
+ "sets": {
+  "beginner": 2,
+  "intermediate": 3,
+  "advanced": 3
+ },
+ "min_sets": 2,
+ "max_weekly_sets_per_muscle": {
+  "beginner": 12,
+  "intermediate": 18,
+  "advanced": 20
+ },
+ "hold_seconds": {
+  "beginner": 20,
+  "intermediate": 30,
+  "advanced": 45
+ },
+ "continuous_cardio": [
+  "outdoor_running",
+  "brisk_walking",
+  "treadmill_run",
+  "stationary_bike",
+  "stair_climber",
+  "elliptical_trainer"
+ ],
+ "interval_cardio": {
+  "sets": 3,
+  "work_seconds": 30,
+  "rest_seconds": 30
+ },
+ "warmup_seconds": 300,
+ "transition_seconds": 45,
+ "min_exercises_per_session": 3,
+ "max_exercises_per_session": 8,
+ "recovery_exempt_muscles": [
+  "abs",
+  "obliques",
+  "calves",
+  "forearms",
+  "cardiovascular"
+ ],
+ "session_templates": {
+  "full_body_a": [
+   {
+    "patterns": [
+     "squat"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_push"
+    ],
+    "muscles": [
+     "chest"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_pull"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "hip_hinge"
+    ],
+    "muscles": [
+     "glutes",
+     "hamstrings"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "side_delts"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "biceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "full_body_b": [
+   {
+    "patterns": [
+     "hip_hinge"
+    ],
+    "muscles": [
+     "glutes",
+     "hamstrings"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_push"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_pull",
+     "horizontal_pull"
+    ],
+    "muscles": [
+     "lats"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "lunge"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "upper_back",
+     "rear_delts",
+     "lats"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "triceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "full_body_c": [
+   {
+    "patterns": [
+     "lunge",
+     "squat"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_push",
+     "vertical_push"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_pull",
+     "vertical_pull"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "hip_hinge"
+    ],
+    "muscles": [
+     "glutes",
+     "hamstrings"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "calves"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "side_delts"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "upper": [
+   {
+    "patterns": [
+     "horizontal_push"
+    ],
+    "muscles": [
+     "chest"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_pull"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_push"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_pull",
+     "horizontal_pull"
+    ],
+    "muscles": [
+     "lats"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "upper_back",
+     "rear_delts",
+     "lats"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "biceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "triceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "lower": [
+   {
+    "patterns": [
+     "squat"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "hip_hinge"
+    ],
+    "muscles": [
+     "glutes",
+     "hamstrings"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "lunge"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "hamstrings"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "calves"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "quads"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "push": [
+   {
+    "patterns": [
+     "horizontal_push"
+    ],
+    "muscles": [
+     "chest"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_push"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_push"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "side_delts"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "triceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "chest"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "pull": [
+   {
+    "patterns": [
+     "horizontal_pull"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "vertical_pull",
+     "horizontal_pull"
+    ],
+    "muscles": [
+     "lats"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "horizontal_pull"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "upper_back",
+     "rear_delts",
+     "lats"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "biceps"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "upper_back",
+     "forearms"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ],
+  "legs": [
+   {
+    "patterns": [
+     "squat"
+    ],
+    "muscles": [],
+    "required": true
+   },
+   {
+    "patterns": [
+     "hip_hinge"
+    ],
+    "muscles": [
+     "glutes",
+     "hamstrings"
+    ],
+    "required": true
+   },
+   {
+    "patterns": [
+     "lunge"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "hamstrings"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "calves"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "isolation"
+    ],
+    "muscles": [
+     "quads"
+    ],
+    "required": false
+   },
+   {
+    "patterns": [
+     "core"
+    ],
+    "muscles": [],
+    "required": false
+   },
+   {
+    "patterns": [
+     "cardio"
+    ],
+    "muscles": [],
+    "required": false
+   }
+  ]
+ },
+ "splits": {
+  "1": [
+   {
+    "id": "full_body_1",
+    "split": "full_body",
+    "sessions": [
+     "full_body_a"
+    ],
+    "level_affinity": {
+     "beginner": 1,
+     "intermediate": 1,
+     "advanced": 1
+    },
+    "goal_affinity": {}
+   }
+  ],
+  "2": [
+   {
+    "id": "full_body_2",
+    "split": "full_body",
+    "sessions": [
+     "full_body_a",
+     "full_body_b"
+    ],
+    "level_affinity": {
+     "beginner": 1,
+     "intermediate": 0.8,
+     "advanced": 0.6
+    },
+    "goal_affinity": {}
+   },
+   {
+    "id": "upper_lower_2",
+    "split": "upper_lower",
+    "sessions": [
+     "upper",
+     "lower"
+    ],
+    "level_affinity": {
+     "beginner": 0.5,
+     "intermediate": 0.7,
+     "advanced": 0.6
+    },
+    "goal_affinity": {}
+   }
+  ],
+  "3": [
+   {
+    "id": "full_body_3",
+    "split": "full_body",
+    "sessions": [
+     "full_body_a",
+     "full_body_b",
+     "full_body_c"
+    ],
+    "level_affinity": {
+     "beginner": 1,
+     "intermediate": 0.8,
+     "advanced": 0.6
+    },
+    "goal_affinity": {
+     "strength": 1,
+     "general_fitness": 1,
+     "weight_loss": 1
+    }
+   },
+   {
+    "id": "hybrid_3",
+    "split": "hybrid",
+    "sessions": [
+     "upper",
+     "lower",
+     "full_body_c"
+    ],
+    "level_affinity": {
+     "beginner": 0.6,
+     "intermediate": 0.9,
+     "advanced": 0.8
+    },
+    "goal_affinity": {
+     "hypertrophy": 0.9
+    }
+   },
+   {
+    "id": "ppl_3",
+    "split": "push_pull_legs",
+    "sessions": [
+     "push",
+     "pull",
+     "legs"
+    ],
+    "level_affinity": {
+     "beginner": 0.3,
+     "intermediate": 0.7,
+     "advanced": 0.8
+    },
+    "goal_affinity": {
+     "hypertrophy": 0.8
+    }
+   }
+  ],
+  "4": [
+   {
+    "id": "upper_lower_4",
+    "split": "upper_lower",
+    "sessions": [
+     "upper",
+     "lower",
+     "upper",
+     "lower"
+    ],
+    "level_affinity": {
+     "beginner": 0.9,
+     "intermediate": 1,
+     "advanced": 0.9
+    },
+    "goal_affinity": {}
+   },
+   {
+    "id": "full_body_4",
+    "split": "full_body",
+    "sessions": [
+     "full_body_a",
+     "full_body_b",
+     "full_body_c",
+     "full_body_a"
+    ],
+    "level_affinity": {
+     "beginner": 0.6,
+     "intermediate": 0.6,
+     "advanced": 0.5
+    },
+    "goal_affinity": {}
+   }
+  ],
+  "5": [
+   {
+    "id": "hybrid_5",
+    "split": "hybrid",
+    "sessions": [
+     "upper",
+     "lower",
+     "push",
+     "pull",
+     "legs"
+    ],
+    "level_affinity": {
+     "beginner": 0.5,
+     "intermediate": 0.9,
+     "advanced": 1
+    },
+    "goal_affinity": {}
+   },
+   {
+    "id": "upper_lower_5",
+    "split": "upper_lower",
+    "sessions": [
+     "upper",
+     "lower",
+     "upper",
+     "lower",
+     "upper"
+    ],
+    "level_affinity": {
+     "beginner": 0.7,
+     "intermediate": 0.7,
+     "advanced": 0.6
+    },
+    "goal_affinity": {}
+   }
+  ],
+  "6": [
+   {
+    "id": "ppl_6",
+    "split": "push_pull_legs",
+    "sessions": [
+     "push",
+     "pull",
+     "legs",
+     "push",
+     "pull",
+     "legs"
+    ],
+    "level_affinity": {
+     "beginner": 0.4,
+     "intermediate": 0.8,
+     "advanced": 1
+    },
+    "goal_affinity": {}
+   },
+   {
+    "id": "upper_lower_6",
+    "split": "upper_lower",
+    "sessions": [
+     "upper",
+     "lower",
+     "upper",
+     "lower",
+     "upper",
+     "lower"
+    ],
+    "level_affinity": {
+     "beginner": 0.6,
+     "intermediate": 0.7,
+     "advanced": 0.7
+    },
+    "goal_affinity": {}
+   }
+  ]
+ },
+ "major_muscles": [
+  "chest",
+  "lats",
+  "upper_back",
+  "quads",
+  "glutes",
+  "hamstrings"
+ ],
+ "split_coverage_weight": 0.5
+}

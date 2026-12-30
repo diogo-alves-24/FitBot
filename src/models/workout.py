@@ -56,3 +56,8 @@ class WorkoutPlan(StrictModel):
     split_reasons: list[str] = Field(default_factory=list)
     seed: int = 0
     sessions: list[WorkoutSession] = Field(min_length=1, max_length=6)
+
+    def week(self) -> list[tuple[Weekday, WorkoutSession | None]]:
+        """Os sete dias, de segunda a domingo. None = dia de descanso."""
+        by_day = {session.day: session for session in self.sessions}
+        return [(day, by_day.get(day)) for day in Weekday]

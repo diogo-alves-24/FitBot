@@ -1,0 +1,9 @@
+{
+  "goal_compatibility": 0.25,
+  "muscle_coverage": 0.20,
+  "experience_compatibility": 0.15,
+  "user_preferences": 0.15,
+  "exercise_variety": 0.10,
+  "time_efficiency": 0.10,
+  "equipment_preference": 0.05
+}

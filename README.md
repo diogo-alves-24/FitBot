@@ -4,8 +4,10 @@ Chatbot académico de planeamento de treino recreativo para adultos saudáveis
 (Inteligência Artificial, Mestrado em IA, Universidade do Minho).
 Não substitui aconselhamento médico nem profissional.
 
-**Estado:** Fase 1 concluída (estrutura, configuração, modelos, dataset e validação).
-Ainda não existe interface, planeador nem integração com LLM.
+**Estado:** Fases 1 e 2 concluídas (modelos, dataset, restrições, pontuações, geração e
+validação de planos, sem LLM). Ainda não existe diálogo, persistência nem interface.
+
+Exemplo de plano: `python -m src.planner.plan_generator` · Algoritmo: [docs/algorithm.md](docs/algorithm.md).
 
 ## Instalação
     conda env create -f environment.yml
