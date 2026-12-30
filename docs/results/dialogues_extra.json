@@ -1,0 +1,8 @@
+{
+  "dialogues": 14,
+  "turns": 31,
+  "dialogue_fallbacks": 0,
+  "joint_goal_accuracy": 1.0,
+  "task_success": 1.0,
+  "failed_steps": []
+}

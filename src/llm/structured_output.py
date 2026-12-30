@@ -19,8 +19,10 @@ def extract(provider: LLMProvider, messages: list[dict], context: str,
             attempts: int = 2) -> NLUResult:
     system = f"{NLU_SYSTEM}\nEstado atual: {context}"
     conversation = list(messages)
+    schema = NLUResult.model_json_schema()
+    schema["required"] = ["intents", "slot_updates"]
     for _ in range(attempts):
-        text = provider.complete(system, conversation, NLUResult.model_json_schema())
+        text = provider.complete(system, conversation, schema)
         try:
             return parse_nlu(text)
         except (ValueError, ValidationError) as exc:

@@ -1,5 +1,8 @@
 """Ciclo NLU -> DST -> Policy -> NLG. Todo o estado está em ConversationState."""
-from src.dialogue import fallback_nlu, safety, slot_manager
+import json
+import re
+
+from src.dialogue import fallback_nlu, hybrid_nlu, safety, slot_manager
 from src.dialogue.response_generator import T, plan_text, session_text, warnings_text
 from src.llm.base_provider import LLMError, LLMProvider
 from src.llm.prompts import QUESTION_SYSTEM
@@ -10,12 +13,11 @@ from src.planner.constraints import violations
 from src.planner.plan_generator import InfeasiblePlanError, PlanGenerator
 from src.services.exercise_service import normalize
 
-RECENT_MESSAGES = 6
 MAX_HISTORY = 50
 PLAN_SLOTS = {"training_goal", "experience_level", "sessions_per_week", "available_days",
               "session_duration_minutes", "training_location", "available_equipment",
               "preferred_exercises", "excluded_exercises", "priority_muscle_groups",
-              "preferred_split"}
+              "preferred_split", "training_preferences"}
 
 
 class DialogueManager:
@@ -37,70 +39,157 @@ class DialogueManager:
 
     # --- NLU ---------------------------------------------------------------
     def _understand(self, state, message) -> NLUResult:
-        recent = [m.model_dump() for m in state.history[-RECENT_MESSAGES:]]
-        context = (state.profile.model_dump_json(exclude={"user_id", "name", "current_plan_id"})
-                   + f" pergunta pendente: {state.pending_slot}")
+        # Referências explícitas evitam reenviar o texto do plano e extrair dados antigos.
+        context = json.dumps({
+            "profile": state.profile.model_dump(exclude={"user_id", "name", "current_plan_id"}),
+            "pending_slot": state.pending_slot, "task": state.active_task,
+            "confirmation": state.awaiting_confirmation, "clarify": state.clarifications,
+            "choices": state.choices, "pending_query": state.pending_query, "last_day": state.last_day,
+            "last_exercise": state.last_exercise, "has_plan": state.plan is not None,
+        }, ensure_ascii=False)
         try:
-            result = extract(self.provider, recent + [{"role": "user", "content": message}], context)
-            self.nlu_source = "llm"
-            return result
+            result = extract(self.provider, [{"role": "user", "content": message}], context)
+            merged = hybrid_nlu.combine(message, result, state.pending_slot)
+            self.nlu_source = "llm" if merged == result else "híbrido"
+            return merged
         except LLMError as exc:
             self.nlu_source, self.nlu_error = "regras", str(exc)
             return fallback_nlu.interpret(message, state.pending_slot)
 
     @staticmethod
-    def _ambiguities(state, nlu) -> list[str]:
-        """Informação em falta não é ambiguidade: essa é pedida pela recolha normal.
-        Os modelos pequenos confundem as duas, por isso não se confia só no indicador."""
-        if not nlu.requires_clarification or Intent.CREATE_PLAN in nlu.intents:
+    def _ambiguities(state, nlu):
+        if not nlu.requires_clarification:
             return []
-        collecting = state.active_task == Intent.CREATE_PLAN
-        missing = state.profile.missing_fields() if collecting else []
-        return [f for f in nlu.ambiguous_fields if f in EDITABLE_SLOTS and f not in missing]
+        supplied = nlu.slot_updates.changes()
+        missing = state.profile.missing_fields() if state.active_task else []
+        # Um campo obrigatório em falta já terá uma pergunta própria.
+        return [f for f in nlu.ambiguous_fields if f in EDITABLE_SLOTS
+                and (f in supplied or f not in missing or f == state.pending_slot)]
+
+    @staticmethod
+    def _yes_or_no(message: str) -> Intent | None:
+        """Só respostas inequívocas; o resto é interpretado pelo NLU."""
+        text = " ".join(normalize(message).replace(",", " ").strip(" .!").split())
+        if re.fullmatch(r"(sim|quero|claro|ok|pode ser|podes|confirmo|avanca)"
+                        r"( quero| podes| por favor| substitui)?", text):
+            return Intent.CONFIRM
+        if re.fullmatch(r"nao( quero| obrigad[oa])?", text):
+            return Intent.DENY
+        return None
+
+    def _reference(self, state, message):
+        text = normalize(message).strip(" .?!")
+        if state.choices and state.pending_slot:
+            option = re.fullmatch(r"(?:a )?(primeira|segunda)(?: opcao)?", text)
+            if option:
+                value = state.choices[int(option[1] == "segunda")]
+                return NLUResult(intents=["provide_information"],
+                                 slot_updates={state.pending_slot: value})
+        if state.pending_query == "day" or (state.last_day and not state.pending_slot):
+            day = re.fullmatch(r"(?:e )?(?:na |no )?(\w+)(?: feira)?", text)
+            if day and day[1] in fallback_nlu.DAYS:
+                return NLUResult(intents=["show_day"], target_day=fallback_nlu.DAYS[day[1]])
+            if text in ("esse dia", "mostra esse dia", "repete esse dia") and state.last_day:
+                return NLUResult(intents=["show_day"], target_day=state.last_day)
+        if state.pending_query == "exercise" and any(
+                slot_manager.resolve_exercise(text, self.generator.exercises)):
+            return NLUResult(intents=["explain_exercise"], target_exercise=text)
+        if state.last_exercise and text in ("esse exercicio", "explica esse exercicio"):
+            return NLUResult(intents=["explain_exercise"], target_exercise=state.last_exercise)
+
+    @staticmethod
+    def _finish(state):
+        state.active_task = state.pending_slot = state.awaiting_confirmation = None
+        state.pending_query = None
+        state.clarifications.clear()
+        state.choices.clear()
 
     # --- Policy --------------------------------------------------------------
     def _reply(self, state, message) -> str:
         flag = safety.check(message)
         if flag in ("health", "minor"):
-            state.safety_blocked, state.active_task = True, None
-            state.pending_slot = state.awaiting_confirmation = None
+            self._restore_profile(state)
+            self._finish(state)
+            state.safety_blocked = True
             return T[flag]
         if flag:
             return self._resume(state, T[flag])
 
-        nlu = self.last_nlu = self._understand(state, message)
+        answer = self._yes_or_no(message) if state.awaiting_confirmation else None
+        if answer:
+            nlu = NLUResult(intents=[answer])
+        else:
+            nlu = self._reference(state, message) or self._understand(state, message)
+        options = fallback_nlu.choices(message, state.pending_slot)
+        if options and (Intent.CREATE_PLAN in nlu.intents or nlu.slot_updates.changes()
+                        or Intent.PROVIDE_INFORMATION in nlu.intents):
+            nlu.requires_clarification = True
+            nlu.ambiguous_fields = list(dict.fromkeys(nlu.ambiguous_fields + list(options)))
+        self.last_nlu = nlu
         intents = set(nlu.intents)
         if Intent.CANCEL in intents:
             self._restore_profile(state)
-            state.active_task = state.pending_slot = state.awaiting_confirmation = None
+            self._finish(state)
             return T["cancelled"]
-
-        if state.awaiting_confirmation and intents & {Intent.CONFIRM, Intent.DENY}:
-            action, state.awaiting_confirmation = state.awaiting_confirmation, None
-            if Intent.DENY in intents:
-                self._restore_profile(state)
-                state.active_task = None
-                return T["kept"]
+        if state.awaiting_confirmation and Intent.DENY in intents:
+            self._restore_profile(state)
+            self._finish(state)
+            return T["kept"]
+        # Uma confirmação também pode conter uma nova alteração. Só um sim
+        # inequívoco executa a operação pendente, mesmo que o modelo diga confirm.
+        if answer == Intent.CONFIRM:
+            action = state.awaiting_confirmation
+            state.awaiting_confirmation = None
             if action == "reset":
-                state.plan, state.alternatives, state.active_task = None, {}, None
+                self._restore_profile(state)
+                self._finish(state)
+                state.plan, state.alternatives = None, {}
+                state.profile.current_plan_id = None
+                state.last_day = state.last_exercise = None
                 return T["deleted"]
             return self._generate(state)
+        if Intent.RESET_PLAN in intents:
+            if not state.plan:
+                return T["no_plan"]
+            self._restore_profile(state)
+            self._finish(state)
+            state.awaiting_confirmation = "reset"
+            return T["confirm_reset"]
 
+        if state.safety_blocked and (
+            nlu.requires_clarification or Intent.CREATE_PLAN in intents
+            or nlu.slot_updates.changes() or nlu.slot_removals or nlu.list_removals
+        ):
+            return T["blocked"]
+        if Intent.CREATE_PLAN in intents:
+            state.active_task = Intent.CREATE_PLAN
+        fields = self._ambiguities(state, nlu)
+        if nlu.requires_clarification:
+            fields.extend(f for f in options if f not in fields)
         before = state.profile
         state.profile, problems = slot_manager.apply(before, nlu, self.generator.exercises)
-        if state.plan and state.previous_profile is None and before != state.profile:
-            state.previous_profile = before
         changed = {f for f in PLAN_SLOTS
                    if getattr(before, f) != getattr(state.profile, f)}
+        if state.plan and changed and state.previous_profile is None:
+            state.previous_profile = before
         parts = []
         if problems:
             parts.append(T["problem"].format(items=", ".join(problems)))
         if before.preferred_language != state.profile.preferred_language \
                 and state.profile.preferred_language != "pt-PT":
             parts.append(T["language"])
-        if fields := self._ambiguities(state, nlu):
-            names = ", ".join(T["fields"].get(f, f) for f in fields)
-            return "\n".join(parts + [T["clarify"].format(fields=names)])
+        resolved = set(nlu.slot_updates.changes()) - set(problems) - set(fields)
+        state.clarifications = list(dict.fromkeys(
+            [f for f in state.clarifications if f not in resolved] + fields))
+        if state.pending_slot in resolved:
+            state.choices.clear()
+        if fields:
+            state.choices = options.get(state.clarifications[0], [])
+        if changed or fields or Intent.CREATE_PLAN in intents:
+            state.awaiting_confirmation = None
+            state.active_task = Intent.CREATE_PLAN
+        if fields:
+            return self._resume(state, "\n".join(parts))
 
         for intent, key in ((Intent.GREET, "greet"), (Intent.HELP, "help"),
                             (Intent.GOODBYE, "goodbye"), (Intent.OUT_OF_SCOPE, "out_of_scope")):
@@ -111,50 +200,46 @@ class DialogueManager:
         if Intent.EXPLAIN_PLAN in intents:
             parts.append(self._explain_plan(state))
         if Intent.EXPLAIN_EXERCISE in intents:
-            parts.append(self._explain_exercise(state, nlu.target_exercise))
+            reply = self._explain_exercise(state, nlu.target_exercise)
+            if state.plan:
+                state.pending_query = "exercise" if reply == T["which_exercise"] else None
+                if not state.pending_query:
+                    state.last_exercise = nlu.target_exercise
+            parts.append(reply)
         if Intent.SHOW_PLAN in intents:
             parts.append(plan_text(state.plan, self.generator.by_id) if state.plan else T["no_plan"])
         if Intent.SHOW_DAY in intents:
+            if state.plan:
+                state.pending_query = None if nlu.target_day else "day"
+                if nlu.target_day:
+                    state.last_day = nlu.target_day
             parts.append(self._show_day(state, nlu.target_day))
         if intents & {Intent.EXPORT_PLAN, Intent.REPLACE_EXERCISE}:
             parts.append(T["not_yet"])
-        if Intent.RESET_PLAN in intents:
-            if not state.plan:
-                return T["no_plan"]
-            state.awaiting_confirmation = "reset"
-            return T["confirm_reset"]
 
-        if Intent.CREATE_PLAN in intents:
-            if state.safety_blocked:
-                return T["blocked"]
-            state.active_task = Intent.CREATE_PLAN
-
-        if state.plan and (changed or (Intent.CREATE_PLAN in intents)):
-            if state.safety_blocked:
-                return T["blocked"]
-            missing = state.profile.missing_fields()
-            if missing:
-                state.active_task = Intent.CREATE_PLAN
-            else:
+        if problems and state.awaiting_confirmation:
+            self._restore_profile(state)
+            self._finish(state)
+            return "\n".join(parts + [T["kept"]])
+        if state.active_task and not state.clarifications and not state.awaiting_confirmation:
+            if not state.profile.missing_fields():
+                if not state.plan:
+                    return "\n".join(parts + [self._generate(state)])
+                state.pending_slot = None
                 state.awaiting_confirmation = "replace"
-                return "\n".join(parts + [T["confirm_replace"]])
-
-        if state.active_task == Intent.CREATE_PLAN and not state.awaiting_confirmation:
-            if not state.profile.missing_fields():
-                return "\n".join(parts + [self._generate(state)])
-            if changed and not parts:
+            elif changed and not parts:
                 parts.append(T["noted"])
-        elif changed:
-            # Deu informação sem pedir um plano: começa a recolha.
-            state.active_task = Intent.CREATE_PLAN
-            if not state.profile.missing_fields():
-                return "\n".join(parts + [self._generate(state)])
-
         return self._resume(state, "\n".join(parts))
 
     def _resume(self, state, text: str) -> str:
         """Depois de uma digressão, volta à pergunta ou confirmação pendente."""
-        if state.awaiting_confirmation:
+        if state.clarifications:
+            state.pending_slot = state.clarifications[0]
+            names = ", ".join(T["fields"].get(f, f) for f in state.clarifications)
+            question = T["clarify"].format(fields=names)
+            if state.choices:
+                question += f" {state.choices[0]} ou {state.choices[1]}?"
+        elif state.awaiting_confirmation:
             question = T[f"confirm_{state.awaiting_confirmation}"]
         elif state.active_task == Intent.CREATE_PLAN and state.profile.missing_fields():
             state.pending_slot = state.profile.missing_fields()[0]
@@ -171,7 +256,12 @@ class DialogueManager:
             state.profile, state.previous_profile = state.previous_profile, None
 
     def _generate(self, state) -> str:
-        state.pending_slot = None
+        if state.safety_blocked:
+            return T["blocked"]
+        if state.profile.missing_fields() or state.clarifications:
+            state.active_task = Intent.CREATE_PLAN
+            return self._resume(state, "")
+        self._finish(state)
         try:
             result = self.generator.generate(state.profile)
         except InfeasiblePlanError as exc:  # o plano anterior não é tocado
@@ -179,6 +269,7 @@ class DialogueManager:
             return T["infeasible"].format(reason=str(exc))
         state.plan, state.alternatives, state.active_task = result.plan, result.alternatives, None
         state.previous_profile = None
+        state.last_day = state.last_exercise = None
         state.profile.current_plan_id = result.plan.plan_id
         parts = [T["created"], plan_text(result.plan, self.generator.by_id),
                  warnings_text(result.report.warnings)]

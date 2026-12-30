@@ -11,7 +11,7 @@ APPEND = ("preferred_exercises", "excluded_exercises", "priority_muscle_groups",
 
 
 def _singular(text: str) -> str:
-    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") else w for w in normalize(text).split())
+    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") else w for w in normalize(text).strip(" .!?,;:").split())
 
 
 def resolve_exercise(term: str, exercises: list[Exercise]) -> tuple[list[str], list[str]]:
@@ -30,9 +30,24 @@ def resolve_exercise(term: str, exercises: list[Exercise]) -> tuple[list[str], l
 def apply(profile: UserProfile, nlu: NLUResult,
           exercises: list[Exercise]) -> tuple[UserProfile, list[str]]:
     """Devolve o novo perfil e os problemas (campos ou nomes que não foi possível aplicar)."""
-    updates, removals = dict(nlu.slot_updates), dict(nlu.list_removals)
-    problems = []
-    for source, is_update in ((updates, True), (removals, False)):
+    updates, removals = nlu.slot_updates.changes(), dict(nlu.list_removals)
+    problems = list(nlu.slot_updates._invalid)
+    for field in nlu.ambiguous_fields if nlu.requires_clarification else ():
+        updates.pop(field, None)
+        removals.pop(field, None)
+    # "cardio" é um tipo de treino, não o nome de um exercício.
+    preferred = updates.get("preferred_exercises")
+    if isinstance(preferred, list) and any(normalize(str(t)) == "cardio" for t in preferred):
+        updates["preferred_exercises"] = [t for t in preferred if normalize(str(t)) != "cardio"]
+        updates["training_preferences"] = list(updates.get("training_preferences") or []) + ["cardio"]
+    for source in (updates, removals):
+        excluded = source.get("excluded_exercises")
+        if isinstance(excluded, list) and any(normalize(str(t)) == "cardio" for t in excluded):
+            source["excluded_exercises"] = [t for t in excluded if normalize(str(t)) != "cardio"] \
+                + [e.id for e in exercises if e.movement_pattern == "cardio"]
+            if source is updates:
+                removals["training_preferences"] = ["cardio"]
+    for source in (updates, removals):
         for field in ("preferred_exercises", "excluded_exercises"):
             if field not in source:
                 continue
@@ -46,38 +61,50 @@ def apply(profile: UserProfile, nlu: NLUResult,
                 ids += found
             source[field] = ids
 
+    # Validar os campos dependentes em conjunto, sem alterar o perfil original.
     data = profile.model_dump()
     for field in nlu.slot_removals:
-        data[field] = UserProfile.model_fields[field].get_default(call_default_factory=True)
+        if not (nlu.requires_clarification and field in nlu.ambiguous_fields):
+            updates[field] = UserProfile.model_fields[field].get_default(call_default_factory=True)
 
-    location = updates.get("training_location")
-    if location and location != data["training_location"]:
-        data["training_location"], data["available_equipment"] = location, None
-    if "available_days" in updates and "sessions_per_week" not in updates:
-        data["sessions_per_week"] = None
-    if "sessions_per_week" in updates and "available_days" not in updates:
-        count = updates["sessions_per_week"]
-        if isinstance(count, int) and len(data["available_days"]) < count:
-            data["available_days"] = []
-
-    for field, value in updates.items():
+    groups = [("training_location", "available_equipment"),
+              ("sessions_per_week", "available_days"),
+              ("preferred_exercises", "excluded_exercises")]
+    grouped = {field for group in groups for field in group}
+    groups.extend((field,) for field in sorted((updates.keys() | removals.keys()) - grouped))
+    removals = {k: v for k, v in removals.items() if v}
+    for group in groups:
+        touched = set(group) & (updates.keys() | removals.keys())
+        if not touched or set(group).intersection(nlu.slot_updates._invalid):
+            continue
         candidate = dict(data)
-        if field in APPEND and isinstance(value, list):
-            value = data[field] + value
-            opposite = {"excluded_exercises": "preferred_exercises",
-                        "preferred_exercises": "excluded_exercises"}.get(field)
-            if opposite:
-                candidate[opposite] = [i for i in data[opposite] if i not in value]
-        candidate[field] = value
-        try:  # um campo inválido não impede os restantes
+        if "training_location" in touched and updates["training_location"] != data["training_location"]:
+            candidate["available_equipment"] = None
+        if "available_days" in updates and "sessions_per_week" not in updates:
+            candidate["sessions_per_week"] = None
+        if "sessions_per_week" in updates and "available_days" not in updates:
+            if (updates["sessions_per_week"] or 0) > len(data["available_days"]):
+                candidate["available_days"] = []
+        for field in group:
+            if field in updates:
+                value = updates[field]
+                if field in APPEND and field not in nlu.slot_removals:
+                    value = data[field] + value
+                candidate[field] = value
+            if field in removals:
+                current = candidate[field]
+                if current is None:
+                    current = list(Equipment) if candidate["training_location"] == Location.FULL_GYM else []
+                candidate[field] = [i for i in current if i not in removals[field]]
+        if group[0] == "preferred_exercises":
+            for field, opposite in (group, group[::-1]):
+                # Uma exclusão explícita prevalece se a mensagem se contradisser.
+                requested = set(updates.get(field, []))
+                if field == "preferred_exercises":
+                    requested -= set(updates.get(opposite, []))
+                candidate[opposite] = [i for i in candidate[opposite] if i not in requested]
+        try:
             data = UserProfile.model_validate(candidate).model_dump()
         except ValidationError:
-            problems.append(field)
-
-    for field, items in removals.items():
-        current = data[field]
-        if field == "available_equipment" and current is None:
-            current = list(Equipment) if data["training_location"] == Location.FULL_GYM else []
-        if isinstance(current, list):
-            data[field] = [i for i in current if i not in items]
+            problems.extend(sorted(touched))
     return UserProfile.model_validate(data), problems

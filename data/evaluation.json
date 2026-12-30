@@ -1,0 +1,810 @@
+[
+  {
+    "text": "Quero ganhar força",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Mais força",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Treino de força",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Quero ficar mais forte",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Hipertrofia",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Ganhar massa muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Quero ganhar músculo",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Quero aumentar a massa muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Quero emagrecer",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "Perder peso",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "O meu objetivo é emagrecer",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "Baixar de peso",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "Resistência muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "muscular_endurance"
+    }
+  },
+  {
+    "text": "Melhorar a resistência muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "muscular_endurance"
+    }
+  },
+  {
+    "text": "Quero treinar resistência muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "muscular_endurance"
+    }
+  },
+  {
+    "text": "Manter a forma",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "general_fitness"
+    }
+  },
+  {
+    "text": "Condição física geral",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "general_fitness"
+    }
+  },
+  {
+    "text": "Melhorar a forma física",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "general_fitness"
+    }
+  },
+  {
+    "text": "Iniciante",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Nunca treinei",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Estou a começar",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Sou principiante",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Sou intermédio",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Intermédia",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "O meu nível é intermédio",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Tenho experiência intermédia",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Avançado",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Sou avançada",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Nível avançado",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Já sou avançado",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Só posso treinar 1 dia",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 1
+    }
+  },
+  {
+    "text": "Treino uma vez por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 1
+    }
+  },
+  {
+    "text": "Consigo treinar 2 dias",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Treino duas vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Consigo treinar 3 dias",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 3
+    }
+  },
+  {
+    "text": "Treino três vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 3
+    }
+  },
+  {
+    "text": "Consigo treinar 4 dias",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 4
+    }
+  },
+  {
+    "text": "Treino quatro vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 4
+    }
+  },
+  {
+    "text": "Consigo treinar 5 dias",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 5
+    }
+  },
+  {
+    "text": "Treino cinco vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 5
+    }
+  },
+  {
+    "text": "Consigo treinar 6 dias",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 6
+    }
+  },
+  {
+    "text": "Treino seis vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 6
+    }
+  },
+  {
+    "text": "Tenho 15 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 15
+    }
+  },
+  {
+    "text": "Tenho 20 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 20
+    }
+  },
+  {
+    "text": "Tenho 25 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 25
+    }
+  },
+  {
+    "text": "Tenho 30 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 30
+    }
+  },
+  {
+    "text": "Tenho 40 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 40
+    }
+  },
+  {
+    "text": "Tenho 45 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 45
+    }
+  },
+  {
+    "text": "Tenho 50 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 50
+    }
+  },
+  {
+    "text": "Tenho 60 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 60
+    }
+  },
+  {
+    "text": "Tenho 75 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 75
+    }
+  },
+  {
+    "text": "Tenho 90 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 90
+    }
+  },
+  {
+    "text": "Tenho 120 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 120
+    }
+  },
+  {
+    "text": "Tenho 180 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 180
+    }
+  },
+  {
+    "text": "Uma hora",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 60
+    }
+  },
+  {
+    "text": "1h",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 60
+    }
+  },
+  {
+    "text": "Uma hora e meia",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 90
+    }
+  },
+  {
+    "text": "Vou ao ginásio",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "Ginásio completo",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "Treino no ginásio",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "Em casa sem equipamento",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_no_equipment"
+    }
+  },
+  {
+    "text": "Casa sem equipamento",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_no_equipment"
+    }
+  },
+  {
+    "text": "Sem equipamento em casa",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_no_equipment"
+    }
+  },
+  {
+    "text": "Em casa com equipamento",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_equipment"
+    }
+  },
+  {
+    "text": "Treino em casa",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_equipment"
+    }
+  },
+  {
+    "text": "Tenho equipamento em casa",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_equipment"
+    }
+  },
+  {
+    "text": "No exterior",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "outdoor"
+    }
+  },
+  {
+    "text": "Treino ao ar livre",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "outdoor"
+    }
+  },
+  {
+    "text": "Vou ao parque",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "outdoor"
+    }
+  },
+  {
+    "text": "Tenho halteres",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Tenho um banco",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "bench"
+      ]
+    }
+  },
+  {
+    "text": "Tenho barra",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "barbell"
+      ]
+    }
+  },
+  {
+    "text": "Uso elásticos",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "resistance_bands"
+      ]
+    }
+  },
+  {
+    "text": "Tenho barra de elevações",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "pull_up_bar"
+      ]
+    }
+  },
+  {
+    "text": "Tenho kettlebells",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "kettlebell"
+      ]
+    }
+  },
+  {
+    "text": "Segunda e sexta",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "monday",
+        "friday"
+      ]
+    }
+  },
+  {
+    "text": "Posso à segunda e à sexta",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "monday",
+        "friday"
+      ]
+    }
+  },
+  {
+    "text": "Sábado e domingo",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "saturday",
+        "sunday"
+      ]
+    }
+  },
+  {
+    "text": "Treino ao sábado e domingo",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "saturday",
+        "sunday"
+      ]
+    }
+  },
+  {
+    "text": "Terça e quinta",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "tuesday",
+        "thursday"
+      ]
+    }
+  },
+  {
+    "text": "Olá!",
+    "intent": "greet",
+    "slots": {}
+  },
+  {
+    "text": "Bom dia",
+    "intent": "greet",
+    "slots": {}
+  },
+  {
+    "text": "Boa noite",
+    "intent": "greet",
+    "slots": {}
+  },
+  {
+    "text": "Até logo",
+    "intent": "goodbye",
+    "slots": {}
+  },
+  {
+    "text": "Adeus",
+    "intent": "goodbye",
+    "slots": {}
+  },
+  {
+    "text": "Ajuda",
+    "intent": "help",
+    "slots": {}
+  },
+  {
+    "text": "Podes ajudar-me?",
+    "intent": "help",
+    "slots": {}
+  },
+  {
+    "text": "Mostra o plano",
+    "intent": "show_plan",
+    "slots": {}
+  },
+  {
+    "text": "Quero ver o meu plano",
+    "intent": "show_plan",
+    "slots": {}
+  },
+  {
+    "text": "Apaga o plano",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Quero apagar o meu plano",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Cancelar",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Esquece isso",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Não quero alterar o meu plano",
+    "intent": "deny",
+    "slots": {}
+  },
+  {
+    "text": "Não",
+    "intent": "deny",
+    "slots": {}
+  },
+  {
+    "text": "Quero um plano",
+    "intent": "create_plan",
+    "slots": {}
+  },
+  {
+    "text": "Cria um plano de treino",
+    "intent": "create_plan",
+    "slots": {}
+  },
+  {
+    "text": "Faz-me um plano",
+    "intent": "create_plan",
+    "slots": {}
+  },
+  {
+    "text": "O que é hipertrofia?",
+    "intent": "ask_training_question",
+    "slots": {}
+  },
+  {
+    "text": "O que significa série?",
+    "intent": "ask_training_question",
+    "slots": {}
+  },
+  {
+    "text": "Porque escolheste esta divisão?",
+    "intent": "explain_plan",
+    "slots": {}
+  },
+  {
+    "text": "Cria um plano de força para iniciantes",
+    "intent": "create_plan",
+    "slots": {
+      "training_goal": "strength",
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Quero um plano de hipertrofia, 4 dias, 60 minutos",
+    "intent": "create_plan",
+    "slots": {
+      "training_goal": "hypertrophy",
+      "sessions_per_week": 4,
+      "session_duration_minutes": 60
+    }
+  },
+  {
+    "text": "Tenho 45 minutos e treino no ginásio",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym",
+      "session_duration_minutes": 45
+    }
+  },
+  {
+    "text": "Sou intermédio, treino em casa com halteres",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate",
+      "training_location": "home_equipment",
+      "available_equipment": [
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Tenho 30 minutos, treino ao ar livre, 2 dias",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 30,
+      "training_location": "outdoor",
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Quero perder peso, sou iniciante",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss",
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Não tenho halteres",
+    "intent": "provide_information",
+    "slots": {},
+    "list_removals": {
+      "available_equipment": [
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Tenho halteres mas não tenho banco",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "dumbbells"
+      ]
+    },
+    "list_removals": {
+      "available_equipment": [
+        "bench"
+      ]
+    }
+  },
+  {
+    "text": "Não quero fazer agachamentos.",
+    "intent": "exclude_exercise",
+    "slots": {
+      "excluded_exercises": [
+        "agachamentos"
+      ]
+    }
+  },
+  {
+    "text": "Já não quero excluir o supino.",
+    "intent": "include_exercise",
+    "slots": {},
+    "list_removals": {
+      "excluded_exercises": [
+        "supino"
+      ]
+    }
+  },
+  {
+    "text": "Qual é o treino de segunda?",
+    "intent": "show_day",
+    "slots": {},
+    "target_day": "monday"
+  },
+  {
+    "text": "Mostra sexta",
+    "intent": "show_day",
+    "slots": {},
+    "target_day": "friday"
+  },
+  {
+    "text": "45 ou 60 minutos",
+    "intent": "provide_information",
+    "slots": {},
+    "ambiguous_fields": [
+      "session_duration_minutes"
+    ]
+  }
+]

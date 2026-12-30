@@ -33,7 +33,7 @@ def check(settings: Settings) -> tuple[bool, list[str]]:
                          "{}")
     except (LLMError, ValueError) as exc:
         return False, lines + [f"FALHA: o modelo não respondeu corretamente ({exc})."]
-    goal = result.slot_updates.get("training_goal")
+    goal = result.slot_updates.training_goal
     lines.append(f"OK: JSON válido em {time.perf_counter() - start:.1f} s.")
     if goal != "hypertrophy":
         return False, lines + [f"AVISO: o modelo interpretou mal o objetivo (obtive: {goal})."]

@@ -1,0 +1,223 @@
+[
+  {
+    "text": "Queria desenvolver mais massa muscular sem pressa",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Preciso de melhorar a resistência muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "muscular_endurance"
+    }
+  },
+  {
+    "text": "O meu objetivo passa por emagrecer",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "Quero aumentar a força máxima",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Estou apenas a tentar manter a forma",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "general_fitness"
+    }
+  },
+  {
+    "text": "Nunca fiz musculação na vida",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Estou num patamar intermédio",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Sou uma atleta avançada",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Só me consigo organizar para ir duas vezes por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Queria encaixar 4 treinos semanais",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 4
+    }
+  },
+  {
+    "text": "Acho que vou conseguir fazer seis sessões por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 6
+    }
+  },
+  {
+    "text": "Só posso ir à segunda e ao sábado",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "monday",
+        "saturday"
+      ]
+    }
+  },
+  {
+    "text": "Estou disponível quarta, quinta e sexta",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "wednesday",
+        "thursday",
+        "friday"
+      ]
+    }
+  },
+  {
+    "text": "Não posso passar dos 55 minutos por sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 55
+    }
+  },
+  {
+    "text": "Tenho uma hora e meia livre por treino",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 90
+    }
+  },
+  {
+    "text": "Quero sessões de vinte minutos",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 20
+    }
+  },
+  {
+    "text": "Costumo treinar no parque perto de mim",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "outdoor"
+    }
+  },
+  {
+    "text": "Vou usar o ginásio da faculdade",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "Faço tudo em casa sem qualquer equipamento",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_no_equipment"
+    }
+  },
+  {
+    "text": "Treino em casa e tenho uma kettlebell",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_equipment",
+      "available_equipment": [
+        "kettlebell"
+      ]
+    }
+  },
+  {
+    "text": "Tenho um banco e dois halteres",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "bench",
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Já não tenho acesso à barra",
+    "intent": "provide_information",
+    "slots": {},
+    "list_removals": {
+      "available_equipment": [
+        "barbell"
+      ]
+    }
+  },
+  {
+    "text": "O que quer dizer amplitude de movimento?",
+    "intent": "ask_training_question",
+    "slots": {}
+  },
+  {
+    "text": "Gostava de consultar o plano todo",
+    "intent": "show_plan",
+    "slots": {}
+  },
+  {
+    "text": "Podes mostrar o treino de quarta-feira?",
+    "intent": "show_day",
+    "slots": {},
+    "target_day": "wednesday"
+  },
+  {
+    "text": "Cancela a operação que está em curso",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Quero apagar o plano atual",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Faz-me um plano para ganhar massa muscular em 3 dias por semana",
+    "intent": "create_plan",
+    "slots": {
+      "training_goal": "hypertrophy",
+      "sessions_per_week": 3
+    }
+  },
+  {
+    "text": "No ginásio faço treinos de 50 minutos, sou intermédio",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym",
+      "session_duration_minutes": 50,
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Prefiro sessões de 30 ou 40 minutos",
+    "intent": "provide_information",
+    "slots": {},
+    "ambiguous_fields": [
+      "session_duration_minutes"
+    ]
+  }
+]

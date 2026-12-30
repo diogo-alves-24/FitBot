@@ -1,4 +1,3 @@
-# Fase 1 (as dependências das fases seguintes serão acrescentadas quando forem usadas)
 pydantic>=2.7,<3
 python-dotenv>=1.0,<2
 pytest>=8

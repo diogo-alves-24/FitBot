@@ -144,7 +144,7 @@ def test_ollama_request_disables_thinking(monkeypatch):
         return {"message": {"content": "{}"}}
     monkeypatch.setattr("src.llm.ollama_provider.post_json", fake)
     OllamaProvider("qwen3.5:4b", "http://localhost:11434").complete("s", [], {"type": "object"})
-    assert sent["think"] is False and sent["format"] == "json"
+    assert sent["think"] is False and sent["format"] == {"type": "object"}
 
 
 @pytest.mark.parametrize("intent, fields", [
@@ -155,3 +155,51 @@ def test_missing_information_is_not_treated_as_ambiguity(generator, intent, fiel
     assert "esclarecer" not in replies[0]
     if intent == "create_plan":
         assert state.pending_slot == "training_goal"
+
+
+GYM = ("Quero um plano para ganhar massa muscular, sou intermédio, 5 dias, 120 minutos, "
+       "no ginásio")
+
+
+@pytest.mark.parametrize("answer", ["quero", "sim", "Sim, quero."])
+def test_confirmation_does_not_depend_on_the_llm(generator, answer):
+    state, _ = chat(generator, GYM)
+    wrong = nlu("modify_plan", slot_updates={"training_goal": None})
+    add = nlu("include_exercise", slot_updates={"preferred_exercises": ["treadmill"]})
+    chat(generator, "incluir passadeira", provider=MockProvider([add]), state=state)
+    chat(generator, answer, provider=MockProvider([wrong]), state=state)
+    assert state.awaiting_confirmation is None
+    for session in state.plan.sessions:
+        assert session.exercises[-1].exercise_id == "treadmill_run"
+
+
+def test_null_values_never_erase_the_profile(generator):
+    state, _ = chat(generator, GYM)
+    before = state.profile
+    empty = nlu("modify_plan", slot_updates={
+        "training_goal": None, "available_days": None, "excluded_exercises": []})
+    _, replies = chat(generator, "hmm", provider=MockProvider([empty]), state=state)
+    assert state.profile == before and "Não consegui" not in replies[0]
+
+
+def test_generic_cardio_request_adds_cardio_at_the_end(generator):
+    state, _ = chat(generator, GYM)
+    add = nlu("include_exercise", slot_updates={"preferred_exercises": ["cardio"]})
+    _, replies = chat(generator, "podes incluir cardio no fim?",
+                      provider=MockProvider([add]), state=state)
+    assert "substituir" in replies[0] and "Não consegui" not in replies[0]
+    chat(generator, "sim", state=state)
+    for session in state.plan.sessions:
+        assert generator.by_id[session.exercises[-1].exercise_id].movement_pattern == "cardio"
+
+
+def test_model_repeating_old_extraction_does_not_loop(generator):
+    echo = nlu("create_plan", slot_updates={
+        "training_goal": "hypertrophy", "training_location": "full_gym",
+        "available_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+        "session_duration_minutes": 90, "training_preferences": ["cardio"]})
+    provider = MockProvider([echo, echo])
+    state, replies = chat(generator, "quero um plano...", "sou intermédio", provider=provider)
+    assert state.profile.experience_level == "intermediate" and state.plan
+    assert state.profile.training_preferences == ["cardio"]
+    assert len(provider.calls[-1][1]) == 1  # o histórico não é reenviado ao NLU

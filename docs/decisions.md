@@ -33,3 +33,25 @@
 - Excluir um termo genérico ("agachamentos") exclui toda a família pelo nome.
 - Alterar o plano gera a semana inteira, após confirmação; a alteração local é da Fase 4.
 - Mensagens fixas só em pt-PT; EN e ES são da Fase 5.
+
+## Fase 3.1
+- O esquema de SlotUpdates valida tipos, limites e vocabulário antes de tocar no perfil.
+  Os campos inválidos são assinalados e os independentes podem ser aproveitados.
+- A confirmação de substituição é reavaliada após alterações. Uma resposta afirmativa
+  inequívoca é necessária para substituir ou apagar. Recusar repõe o perfil anterior.
+- O contexto enviado ao interpretador inclui tarefa, pergunta, confirmação, opções
+  numéricas e últimas referências a dia e exercício. Não é reenviado o histórico inteiro.
+- As referências a opções limitam-se a dois valores de duração ou frequência.
+  As expressões regulares de segurança continuam a ter cobertura limitada.
+- Apagar o plano limpa o identificador e as referências ao plano, preservando o perfil.
+
+## Fase 3.2
+- Seis intenções change_* passaram a provide_information. O gestor compara
+  o perfil anterior com as alterações e pede confirmação conforme o estado.
+- O esquema enviado ao Ollama requer intents e slot_updates. Há exemplos de
+  mensagens curtas, negações, consultas e ambiguidades no prompt.
+- hybrid_nlu.combine recebe a interpretação do modelo e a mensagem. Corrige
+  casos explícitos e complementa campos em falta. A indisponibilidade do
+  fornecedor continua a ativar o interpretador por regras.
+- A avaliação reutiliza a mesma resposta para pontuar o modelo e o híbrido.
+  Uma correção por regras e uma falha de ligação são contabilizadas separadamente.

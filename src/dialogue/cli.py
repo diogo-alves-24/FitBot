@@ -24,6 +24,8 @@ def main():
                 print("  NLU:", manager.last_nlu.model_dump_json(exclude_defaults=True))
             if manager.nlu_source == "llm":
                 print("  [interpretado pelo LLM]")
+            elif manager.nlu_source == "híbrido":
+                print("  [LLM com correções por regras]")
             elif manager.nlu_source == "regras":
                 print(f"  [interpretado por regras, sem LLM: {manager.nlu_error}]")
 

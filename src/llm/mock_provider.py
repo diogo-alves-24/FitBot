@@ -10,7 +10,7 @@ class MockProvider(LLMProvider):
         self.calls: list[tuple] = []
 
     def complete(self, system, messages, schema=None):
-        self.calls.append((system, messages))
+        self.calls.append((system, list(messages), schema))
         if not self.responses:
             raise LLMError("sem LLM")
         return self.responses.pop(0)

@@ -62,7 +62,8 @@ class UserProfile(StrictModel):
     current_plan_id: str | None = None
 
     @field_validator("available_days", "available_equipment", "preferred_exercises",
-                     "excluded_exercises", "priority_muscle_groups")
+                     "excluded_exercises", "priority_muscle_groups",
+                     "training_preferences")
     @classmethod
     def remove_duplicates(cls, value):
         return None if value is None else list(dict.fromkeys(value))

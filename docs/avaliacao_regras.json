@@ -1,0 +1,26 @@
+{
+  "cases": 114,
+  "intent_accuracy": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "model_only": {
+    "cases": 0,
+    "intent_accuracy": null,
+    "slot_precision": null,
+    "slot_recall": null,
+    "slot_f1": null
+  },
+  "json_validity": null,
+  "valid_model_output": null,
+  "fallback_rate": 1.0,
+  "mean_ms": 0.94,
+  "errors": [],
+  "provider": "mock",
+  "model": null,
+  "dialogues": 6,
+  "turns": 19,
+  "joint_goal_accuracy": 1.0,
+  "task_success": 1.0,
+  "failed_steps": []
+}

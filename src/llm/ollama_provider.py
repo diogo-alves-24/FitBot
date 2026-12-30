@@ -11,8 +11,11 @@ class OllamaProvider(LLMProvider):
                    "options": {"temperature": 0},
                    "messages": [{"role": "system", "content": system}, *messages]}
         if schema:
-            payload["format"] = "json"
+            payload["format"] = schema
         try:
-            return post_json(self.url, payload, timeout=120)["message"]["content"]
+            content = post_json(self.url, payload, timeout=120)["message"]["content"]
+            if not isinstance(content, str):
+                raise LLMError("conteúdo inválido do Ollama")
+            return content
         except (KeyError, TypeError) as exc:
             raise LLMError("resposta inesperada do Ollama") from exc

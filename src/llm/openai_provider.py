@@ -15,6 +15,9 @@ class OpenAIProvider(LLMProvider):
             payload["response_format"] = {"type": "json_object"}
         try:
             data = post_json(self.url, payload, {"Authorization": f"Bearer {self.api_key}"})
-            return data["choices"][0]["message"]["content"] or ""
+            content = data["choices"][0]["message"]["content"]
+            if not isinstance(content, str):
+                raise LLMError("conteúdo inválido da API")
+            return content
         except (KeyError, IndexError, TypeError) as exc:
             raise LLMError("resposta inesperada da API") from exc

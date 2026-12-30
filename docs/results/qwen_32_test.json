@@ -1,0 +1,411 @@
+{
+  "cases": 30,
+  "intent_accuracy": 1.0,
+  "slot_precision": 0.8649,
+  "slot_recall": 0.9412,
+  "slot_f1": 0.9014,
+  "model_only": {
+    "cases": 30,
+    "intent_accuracy": 0.9667,
+    "slot_precision": 0.8,
+    "slot_recall": 0.8235,
+    "slot_f1": 0.8116
+  },
+  "rules_only": {
+    "cases": 30,
+    "intent_accuracy": 0.8333,
+    "slot_precision": 0.9375,
+    "slot_recall": 0.8824,
+    "slot_f1": 0.9091
+  },
+  "json_validity": 1.0,
+  "valid_model_output": 1.0,
+  "fallback_rate": 0.0,
+  "assisted_cases": 5,
+  "mean_ms": 965.47,
+  "errors": [
+    {
+      "expected": {
+        "text": "Nunca fiz musculação na vida",
+        "intent": "provide_information",
+        "slots": {
+          "experience_level": "beginner"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "experience_level",
+            "beginner"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Queria encaixar 4 treinos semanais",
+        "intent": "provide_information",
+        "slots": {
+          "sessions_per_week": 4
+        }
+      },
+      "model": {
+        "intents": [
+          "create_plan"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Estou disponível quarta, quinta e sexta",
+        "intent": "provide_information",
+        "slots": {
+          "available_days": [
+            "wednesday",
+            "thursday",
+            "friday"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "available_days",
+            "wednesday"
+          ]
+        ],
+        "extra": [
+          [
+            "available_days",
+            "saturday"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Quero sessões de vinte minutos",
+        "intent": "provide_information",
+        "slots": {
+          "session_duration_minutes": 20
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "session_duration_minutes",
+            20
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Faço tudo em casa sem qualquer equipamento",
+        "intent": "provide_information",
+        "slots": {
+          "training_location": "home_no_equipment"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_location",
+            "home_no_equipment"
+          ]
+        ],
+        "extra": [
+          [
+            "training_location",
+            "home_equipment"
+          ]
+        ]
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Treino em casa e tenho uma kettlebell",
+        "intent": "provide_information",
+        "slots": {
+          "training_location": "home_equipment",
+          "available_equipment": [
+            "kettlebell"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_location",
+            "home_equipment"
+          ]
+        ],
+        "extra": [
+          [
+            "training_location",
+            "home_no_equipment"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_location",
+            "home_equipment"
+          ]
+        ],
+        "extra": [
+          [
+            "training_location",
+            "home_no_equipment"
+          ]
+        ]
+      }
+    },
+    {
+      "expected": {
+        "text": "Já não tenho acesso à barra",
+        "intent": "provide_information",
+        "slots": {},
+        "list_removals": {
+          "available_equipment": [
+            "barbell"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [],
+        "extra": [
+          [
+            "available_equipment",
+            "barbell"
+          ],
+          [
+            "available_equipment",
+            "dumbbells"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [],
+        "extra": [
+          [
+            "available_equipment",
+            "dumbbells"
+          ]
+        ]
+      }
+    },
+    {
+      "expected": {
+        "text": "Gostava de consultar o plano todo",
+        "intent": "show_plan",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Podes mostrar o treino de quarta-feira?",
+        "intent": "show_day",
+        "slots": {},
+        "target_day": "wednesday"
+      },
+      "model": {
+        "intents": [
+          "show_day"
+        ],
+        "missing": [
+          [
+            "target_day",
+            "wednesday"
+          ]
+        ],
+        "extra": [
+          [
+            "target_day",
+            "thursday"
+          ]
+        ]
+      },
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "target_day",
+            "wednesday"
+          ]
+        ],
+        "extra": [
+          [
+            "available_days",
+            "wednesday"
+          ]
+        ]
+      },
+      "hybrid": {
+        "intents": [
+          "show_day"
+        ],
+        "missing": [
+          [
+            "target_day",
+            "wednesday"
+          ]
+        ],
+        "extra": [
+          [
+            "target_day",
+            "thursday"
+          ]
+        ]
+      }
+    },
+    {
+      "expected": {
+        "text": "Cancela a operação que está em curso",
+        "intent": "cancel",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "ask_training_question"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "No ginásio faço treinos de 50 minutos, sou intermédio",
+        "intent": "provide_information",
+        "slots": {
+          "training_location": "full_gym",
+          "session_duration_minutes": 50,
+          "experience_level": "intermediate"
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "experience_level",
+            "intermediate"
+          ],
+          [
+            "session_duration_minutes",
+            50
+          ]
+        ],
+        "extra": [
+          [
+            "preferred_split",
+            "full_body"
+          ],
+          [
+            "training_preferences",
+            "cardio"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [],
+        "extra": [
+          [
+            "preferred_split",
+            "full_body"
+          ],
+          [
+            "training_preferences",
+            "cardio"
+          ]
+        ]
+      }
+    },
+    {
+      "expected": {
+        "text": "Prefiro sessões de 30 ou 40 minutos",
+        "intent": "provide_information",
+        "slots": {},
+        "ambiguous_fields": [
+          "session_duration_minutes"
+        ]
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "ambiguous_fields",
+            "session_duration_minutes"
+          ]
+        ],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    }
+  ],
+  "provider": "ollama",
+  "model": "qwen3.5:4b",
+  "split": "test"
+}

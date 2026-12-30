@@ -1,0 +1,299 @@
+[
+  {
+    "text": "Gostava de perder uns quilos",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "weight_loss"
+    }
+  },
+  {
+    "text": "O foco é aumentar o volume muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "hypertrophy"
+    }
+  },
+  {
+    "text": "Pretendo aguentar mais repetições sem fadiga muscular",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "muscular_endurance"
+    }
+  },
+  {
+    "text": "Queria estar em melhor forma física",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "general_fitness"
+    }
+  },
+  {
+    "text": "O que eu procuro é mais força",
+    "intent": "provide_information",
+    "slots": {
+      "training_goal": "strength"
+    }
+  },
+  {
+    "text": "Sou novato nestas coisas",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "beginner"
+    }
+  },
+  {
+    "text": "Já me considero de nível avançado",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "advanced"
+    }
+  },
+  {
+    "text": "Diria que estou no nível intermédio",
+    "intent": "provide_information",
+    "slots": {
+      "experience_level": "intermediate"
+    }
+  },
+  {
+    "text": "Dá para encaixar três sessões semanais",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 3
+    }
+  },
+  {
+    "text": "Só tenho duas manhãs por semana para treinar",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Afinal posso ir quatro vezes",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 4
+    }
+  },
+  {
+    "text": "Posso reservar cinco dias por semana",
+    "intent": "provide_information",
+    "slots": {
+      "sessions_per_week": 5
+    }
+  },
+  {
+    "text": "Disponho de três quartos de hora",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 45
+    }
+  },
+  {
+    "text": "O limite são 35 minutos",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 35
+    }
+  },
+  {
+    "text": "Uma hora e trinta por treino",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 90
+    }
+  },
+  {
+    "text": "Consigo dedicar meia hora a cada sessão",
+    "intent": "provide_information",
+    "slots": {
+      "session_duration_minutes": 30
+    }
+  },
+  {
+    "text": "Vou treinar no jardim, ao ar livre",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "outdoor"
+    }
+  },
+  {
+    "text": "Treino na sala de casa e não tenho equipamento",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_no_equipment"
+    }
+  },
+  {
+    "text": "Inscrevi-me num ginásio completo",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "Em casa tenho um par de halteres",
+    "intent": "provide_information",
+    "slots": {
+      "training_location": "home_equipment",
+      "available_equipment": [
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Só estou livre de terça a quinta",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ]
+    }
+  },
+  {
+    "text": "As minhas folgas são quarta e sábado",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "wednesday",
+        "saturday"
+      ]
+    }
+  },
+  {
+    "text": "Tenho disponibilidade à sexta e ao domingo",
+    "intent": "provide_information",
+    "slots": {
+      "available_days": [
+        "friday",
+        "sunday"
+      ]
+    }
+  },
+  {
+    "text": "Tenho bandas elásticas e um banco",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "resistance_bands",
+        "bench"
+      ]
+    }
+  },
+  {
+    "text": "Na garagem tenho uma barra de elevações",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "pull_up_bar"
+      ]
+    }
+  },
+  {
+    "text": "Faz um plano de força com duas sessões semanais",
+    "intent": "create_plan",
+    "slots": {
+      "training_goal": "strength",
+      "sessions_per_week": 2
+    }
+  },
+  {
+    "text": "Podes preparar um plano para perder peso, 40 minutos no ginásio?",
+    "intent": "create_plan",
+    "slots": {
+      "training_goal": "weight_loss",
+      "session_duration_minutes": 40,
+      "training_location": "full_gym"
+    }
+  },
+  {
+    "text": "O que significa treinar até à falha?",
+    "intent": "ask_training_question",
+    "slots": {}
+  },
+  {
+    "text": "Consegues mostrar a semana completa?",
+    "intent": "show_plan",
+    "slots": {}
+  },
+  {
+    "text": "Prefiro cancelar esta alteração",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Quero eliminar o meu plano",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Boas!",
+    "intent": "greet",
+    "slots": {}
+  },
+  {
+    "text": "Até amanhã!",
+    "intent": "goodbye",
+    "slots": {}
+  },
+  {
+    "text": "Como podes ajudar-me?",
+    "intent": "help",
+    "slots": {}
+  },
+  {
+    "text": "Que treino tenho no sábado?",
+    "intent": "show_day",
+    "slots": {},
+    "target_day": "saturday"
+  },
+  {
+    "text": "Mostra-me o que vou fazer na quinta-feira",
+    "intent": "show_day",
+    "slots": {},
+    "target_day": "thursday"
+  },
+  {
+    "text": "Tenho banco, mas não tenho elásticos",
+    "intent": "provide_information",
+    "slots": {
+      "available_equipment": [
+        "bench"
+      ]
+    },
+    "list_removals": {
+      "available_equipment": [
+        "resistance_bands"
+      ]
+    }
+  },
+  {
+    "text": "Deixei de ter halteres",
+    "intent": "provide_information",
+    "slots": {},
+    "list_removals": {
+      "available_equipment": [
+        "dumbbells"
+      ]
+    }
+  },
+  {
+    "text": "Ainda estou indeciso entre 30 e 50 minutos",
+    "intent": "provide_information",
+    "slots": {},
+    "ambiguous_fields": [
+      "session_duration_minutes"
+    ]
+  },
+  {
+    "text": "Consigo treinar 4 ou 5 dias",
+    "intent": "provide_information",
+    "slots": {},
+    "ambiguous_fields": [
+      "sessions_per_week"
+    ]
+  }
+]

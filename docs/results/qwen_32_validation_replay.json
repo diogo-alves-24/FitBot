@@ -1,0 +1,673 @@
+{
+  "cases": 40,
+  "intent_accuracy": 1.0,
+  "slot_precision": 0.9767,
+  "slot_recall": 0.9767,
+  "slot_f1": 0.9767,
+  "model_only": {
+    "cases": 40,
+    "intent_accuracy": 1.0,
+    "slot_precision": 0.7333,
+    "slot_recall": 0.7674,
+    "slot_f1": 0.75
+  },
+  "rules_only": {
+    "cases": 40,
+    "intent_accuracy": 0.675,
+    "slot_precision": 0.9189,
+    "slot_recall": 0.7907,
+    "slot_f1": 0.85
+  },
+  "json_validity": 1.0,
+  "valid_model_output": 1.0,
+  "fallback_rate": 0.0,
+  "assisted_cases": 9,
+  "mean_ms": null,
+  "errors": [
+    {
+      "expected": {
+        "text": "Gostava de perder uns quilos",
+        "intent": "provide_information",
+        "slots": {
+          "training_goal": "weight_loss"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "weight_loss"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "O foco é aumentar o volume muscular",
+        "intent": "provide_information",
+        "slots": {
+          "training_goal": "hypertrophy"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "hypertrophy"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Pretendo aguentar mais repetições sem fadiga muscular",
+        "intent": "provide_information",
+        "slots": {
+          "training_goal": "muscular_endurance"
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "muscular_endurance"
+          ]
+        ],
+        "extra": [
+          [
+            "training_goal",
+            "hypertrophy"
+          ]
+        ]
+      },
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "muscular_endurance"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "muscular_endurance"
+          ]
+        ],
+        "extra": [
+          [
+            "training_goal",
+            "hypertrophy"
+          ]
+        ]
+      }
+    },
+    {
+      "expected": {
+        "text": "O que eu procuro é mais força",
+        "intent": "provide_information",
+        "slots": {
+          "training_goal": "strength"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "ask_training_question"
+        ],
+        "missing": [
+          [
+            "training_goal",
+            "strength"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Sou novato nestas coisas",
+        "intent": "provide_information",
+        "slots": {
+          "experience_level": "beginner"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "experience_level",
+            "beginner"
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Dá para encaixar três sessões semanais",
+        "intent": "provide_information",
+        "slots": {
+          "sessions_per_week": 3
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "sessions_per_week",
+            3
+          ]
+        ],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Só tenho duas manhãs por semana para treinar",
+        "intent": "provide_information",
+        "slots": {
+          "sessions_per_week": 2
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [
+          [
+            "sessions_per_week",
+            2
+          ]
+        ],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Afinal posso ir quatro vezes",
+        "intent": "provide_information",
+        "slots": {
+          "sessions_per_week": 4
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "sessions_per_week",
+            4
+          ]
+        ],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Posso reservar cinco dias por semana",
+        "intent": "provide_information",
+        "slots": {
+          "sessions_per_week": 5
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "sessions_per_week",
+            5
+          ]
+        ],
+        "extra": [
+          [
+            "available_days",
+            "friday"
+          ],
+          [
+            "available_days",
+            "monday"
+          ],
+          [
+            "available_days",
+            "saturday"
+          ],
+          [
+            "available_days",
+            "sunday"
+          ],
+          [
+            "available_days",
+            "thursday"
+          ],
+          [
+            "available_days",
+            "tuesday"
+          ],
+          [
+            "available_days",
+            "wednesday"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Disponho de três quartos de hora",
+        "intent": "provide_information",
+        "slots": {
+          "session_duration_minutes": 45
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "session_duration_minutes",
+            45
+          ]
+        ],
+        "extra": [
+          [
+            "session_duration_minutes",
+            180
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Uma hora e trinta por treino",
+        "intent": "provide_information",
+        "slots": {
+          "session_duration_minutes": 90
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "session_duration_minutes",
+            90
+          ]
+        ],
+        "extra": [
+          [
+            "session_duration_minutes",
+            60
+          ]
+        ]
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Treino na sala de casa e não tenho equipamento",
+        "intent": "provide_information",
+        "slots": {
+          "training_location": "home_no_equipment"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_location",
+            "home_no_equipment"
+          ]
+        ],
+        "extra": [
+          [
+            "training_location",
+            "home_equipment"
+          ]
+        ]
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Em casa tenho um par de halteres",
+        "intent": "provide_information",
+        "slots": {
+          "training_location": "home_equipment",
+          "available_equipment": [
+            "dumbbells"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "training_location",
+            "home_equipment"
+          ]
+        ],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "As minhas folgas são quarta e sábado",
+        "intent": "provide_information",
+        "slots": {
+          "available_days": [
+            "wednesday",
+            "saturday"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "available_days",
+            "wednesday"
+          ]
+        ],
+        "extra": [
+          [
+            "available_days",
+            "thursday"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Tenho disponibilidade à sexta e ao domingo",
+        "intent": "provide_information",
+        "slots": {
+          "available_days": [
+            "friday",
+            "sunday"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "available_days",
+            "friday"
+          ]
+        ],
+        "extra": [
+          [
+            "available_days",
+            "saturday"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Na garagem tenho uma barra de elevações",
+        "intent": "provide_information",
+        "slots": {
+          "available_equipment": [
+            "pull_up_bar"
+          ]
+        }
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "available_equipment",
+            "pull_up_bar"
+          ]
+        ],
+        "extra": [
+          [
+            "available_equipment",
+            "barbell"
+          ]
+        ]
+      },
+      "rules": null,
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Podes preparar um plano para perder peso, 40 minutos no ginásio?",
+        "intent": "create_plan",
+        "slots": {
+          "training_goal": "weight_loss",
+          "session_duration_minutes": 40,
+          "training_location": "full_gym"
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Consegues mostrar a semana completa?",
+        "intent": "show_plan",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Prefiro cancelar esta alteração",
+        "intent": "cancel",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Quero eliminar o meu plano",
+        "intent": "reset_plan",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "create_plan"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Boas!",
+        "intent": "greet",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Até amanhã!",
+        "intent": "goodbye",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Como podes ajudar-me?",
+        "intent": "help",
+        "slots": {}
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "unknown"
+        ],
+        "missing": [],
+        "extra": []
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Deixei de ter halteres",
+        "intent": "provide_information",
+        "slots": {},
+        "list_removals": {
+          "available_equipment": [
+            "dumbbells"
+          ]
+        }
+      },
+      "model": null,
+      "rules": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "remove:available_equipment",
+            "dumbbells"
+          ]
+        ],
+        "extra": [
+          [
+            "available_equipment",
+            "dumbbells"
+          ]
+        ]
+      },
+      "hybrid": null
+    },
+    {
+      "expected": {
+        "text": "Ainda estou indeciso entre 30 e 50 minutos",
+        "intent": "provide_information",
+        "slots": {},
+        "ambiguous_fields": [
+          "session_duration_minutes"
+        ]
+      },
+      "model": {
+        "intents": [
+          "provide_information"
+        ],
+        "missing": [
+          [
+            "ambiguous_fields",
+            "session_duration_minutes"
+          ]
+        ],
+        "extra": []
+      },
+      "rules": null,
+      "hybrid": null
+    }
+  ],
+  "provider": "ollama",
+  "model": "qwen3.5:4b",
+  "split": "validation",
+  "replayed": true
+}

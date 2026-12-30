@@ -128,12 +128,17 @@ class PlanGenerator:
         chosen, others, missed = [], {}, 0
         limit = profile.session_duration_minutes * 60
         max_sets = rules["max_weekly_sets_per_muscle"][profile.experience_level.value]
-        cardio_wanted = rules["goals"][profile.training_goal.value]["cardio_seconds"] > 0
+        requested = "cardio" in profile.training_preferences or any(
+            self.by_id[i].movement_pattern == "cardio" for i in profile.preferred_exercises)
+        cardio_wanted = requested or rules["goals"][profile.training_goal.value]["cardio_seconds"] > 0
+        maximum = rules["max_exercises_per_session"]
 
         for slot in rules["session_templates"][focus]:
-            if len(chosen) >= rules["max_exercises_per_session"]:
-                break
-            if slot["patterns"] == ["cardio"] and not cardio_wanted:
+            is_cardio = slot["patterns"] == ["cardio"]
+            if is_cardio and not cardio_wanted:
+                continue
+            # Se o utilizador pediu cardio, guarda-lhe o último lugar da sessão.
+            if len(chosen) >= (maximum - 1 if requested and not is_cardio else maximum):
                 continue
             options = []
             for exercise in eligible:
@@ -147,6 +152,12 @@ class PlanGenerator:
                         state.sets_per_muscle[exercise.primary_muscle] + planned.sets > max_sets):
                     continue
                 options.append((exercise, planned, exercise_seconds(planned, exercise)))
+            if is_cardio:
+                # O cardio pedido pelo utilizador ganha; senão, preferir cardio contínuo.
+                for ids in (profile.preferred_exercises, rules["continuous_cardio"]):
+                    if narrowed := [o for o in options if o[0].id in ids]:
+                        options = narrowed
+                        break
             if not options:
                 missed += slot["required"]
                 continue
