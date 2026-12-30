@@ -1,0 +1,4550 @@
+[
+  {
+    "id": "push_up",
+    "name": {
+      "pt_PT": "Flexões",
+      "en": "Push-up",
+      "es": "Flexiones"
+    },
+    "aliases": [
+      "flexões de braços",
+      "press-up"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Mãos um pouco mais afastadas que os ombros; desce o peito com o corpo alinhado e empurra.",
+    "common_mistakes_pt": [
+      "Deixar a anca descair."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "incline_push_up",
+    "name": {
+      "pt_PT": "Flexões inclinadas",
+      "en": "Incline push-up",
+      "es": "Flexiones inclinadas"
+    },
+    "aliases": [
+      "flexões com mãos elevadas"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Apoia as mãos num banco firme e desce o peito até perto do apoio.",
+    "common_mistakes_pt": [
+      "Usar um apoio instável."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "decline_push_up",
+    "name": {
+      "pt_PT": "Flexões declinadas",
+      "en": "Decline push-up",
+      "es": "Flexiones declinadas"
+    },
+    "aliases": [
+      "flexões com pés elevados"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts",
+      "triceps"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Pés no banco e mãos no chão; desce com o tronco firme.",
+    "common_mistakes_pt": [
+      "Arquear a zona lombar."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_bench_press",
+    "name": {
+      "pt_PT": "Supino com barra",
+      "en": "Barbell bench press",
+      "es": "Press de banca con barra"
+    },
+    "aliases": [
+      "supino",
+      "supino plano",
+      "bench press"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "barbell",
+        "bench",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Omoplatas juntas e pés apoiados; desce a barra ao meio do peito e empurra.",
+    "common_mistakes_pt": [
+      "Fazer a barra ressaltar no peito."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "chest_dips",
+      "decline_push_up"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 90,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_incline_bench_press",
+    "name": {
+      "pt_PT": "Supino inclinado com barra",
+      "en": "Incline barbell bench press",
+      "es": "Press inclinado con barra"
+    },
+    "aliases": [
+      "supino inclinado"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts",
+      "triceps"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "barbell",
+        "bench",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "No banco inclinado, desce a barra à parte superior do peito e empurra.",
+    "common_mistakes_pt": [
+      "Inclinar demasiado o banco."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "chest_dips",
+      "decline_push_up"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 90,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_bench_press",
+    "name": {
+      "pt_PT": "Supino com halteres",
+      "en": "Dumbbell bench press",
+      "es": "Press de banca con mancuernas"
+    },
+    "aliases": [
+      "supino plano com halteres"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Deitado no banco, desce os halteres ao nível do peito e empurra.",
+    "common_mistakes_pt": [
+      "Abrir os cotovelos a 90 graus do tronco."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_incline_press",
+    "name": {
+      "pt_PT": "Supino inclinado com halteres",
+      "en": "Incline dumbbell press",
+      "es": "Press inclinado con mancuernas"
+    },
+    "aliases": [
+      "press inclinado com halteres"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts",
+      "triceps"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com o banco inclinado, empurra os halteres a partir da parte superior do peito.",
+    "common_mistakes_pt": [
+      "Perder o apoio das omoplatas."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_floor_press",
+    "name": {
+      "pt_PT": "Supino no chão com halteres",
+      "en": "Dumbbell floor press",
+      "es": "Press en suelo con mancuernas"
+    },
+    "aliases": [
+      "floor press"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deitado no chão, desce até os braços tocarem suavemente e empurra.",
+    "common_mistakes_pt": [
+      "Bater com os cotovelos no chão."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "machine_chest_press",
+    "name": {
+      "pt_PT": "Supino na máquina",
+      "en": "Machine chest press",
+      "es": "Press de pecho en máquina"
+    },
+    "aliases": [
+      "chest press"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "chest_press_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Ajusta o banco para as pegas ficarem à altura do peito e empurra sem descolar as costas.",
+    "common_mistakes_pt": [
+      "Banco mal ajustado."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_chest_press",
+    "name": {
+      "pt_PT": "Press de peito com banda",
+      "en": "Band chest press",
+      "es": "Press de pecho con banda"
+    },
+    "aliases": [
+      "supino com elástico"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Prende a banda atrás de ti e empurra as pegas para a frente.",
+    "common_mistakes_pt": [
+      "Usar um ponto de fixação pouco seguro."
+    ],
+    "alternatives": [
+      "barbell_bench_press",
+      "barbell_incline_bench_press",
+      "chest_dips"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_chest_fly",
+    "name": {
+      "pt_PT": "Aberturas com halteres",
+      "en": "Dumbbell chest fly",
+      "es": "Aperturas con mancuernas"
+    },
+    "aliases": [
+      "crucifixo"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com os cotovelos ligeiramente fletidos, abre os braços e volta a fechá-los sobre o peito.",
+    "common_mistakes_pt": [
+      "Usar demasiada carga e descer em excesso."
+    ],
+    "alternatives": [
+      "cable_fly",
+      "pec_deck",
+      "band_chest_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_fly",
+    "name": {
+      "pt_PT": "Aberturas nos cabos",
+      "en": "Cable fly",
+      "es": "Cruces en polea"
+    },
+    "aliases": [
+      "cross over",
+      "crossover"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Em pé entre os cabos, junta as mãos à frente num arco controlado.",
+    "common_mistakes_pt": [
+      "Transformar o movimento num press."
+    ],
+    "alternatives": [
+      "dumbbell_chest_fly",
+      "pec_deck",
+      "band_chest_press"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pec_deck",
+    "name": {
+      "pt_PT": "Aberturas na máquina",
+      "en": "Pec deck",
+      "es": "Contractora de pecho"
+    },
+    "aliases": [
+      "peck deck",
+      "butterfly"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "pec_deck_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com as costas apoiadas, junta os braços à frente do peito.",
+    "common_mistakes_pt": [
+      "Deixar os ombros avançar."
+    ],
+    "alternatives": [
+      "cable_fly",
+      "dumbbell_chest_fly",
+      "band_chest_press"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "chest_dips",
+    "name": {
+      "pt_PT": "Fundos em paralelas",
+      "en": "Parallel bar dips",
+      "es": "Fondos en paralelas"
+    },
+    "aliases": [
+      "dips"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dip_bars"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Inclina um pouco o tronco, desce de forma controlada e empurra até estender os braços.",
+    "common_mistakes_pt": [
+      "Descer além da amplitude confortável."
+    ],
+    "alternatives": [
+      "band_chest_press",
+      "barbell_bench_press",
+      "barbell_incline_bench_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_overhead_press",
+    "name": {
+      "pt_PT": "Press militar com barra",
+      "en": "Barbell overhead press",
+      "es": "Press militar con barra"
+    },
+    "aliases": [
+      "press militar",
+      "desenvolvimento"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "barbell",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Em pé, empurra a barra dos ombros até acima da cabeça com o abdómen firme.",
+    "common_mistakes_pt": [
+      "Hiperestender a zona lombar."
+    ],
+    "alternatives": [
+      "arnold_press",
+      "band_overhead_press",
+      "dumbbell_shoulder_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 90,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_shoulder_press",
+    "name": {
+      "pt_PT": "Press de ombros com halteres",
+      "en": "Dumbbell shoulder press",
+      "es": "Press de hombros con mancuernas"
+    },
+    "aliases": [
+      "desenvolvimento com halteres"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Empurra os halteres da altura dos ombros até acima da cabeça.",
+    "common_mistakes_pt": [
+      "Arquear as costas."
+    ],
+    "alternatives": [
+      "band_overhead_press",
+      "barbell_overhead_press",
+      "kettlebell_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "arnold_press",
+    "name": {
+      "pt_PT": "Press Arnold",
+      "en": "Arnold press",
+      "es": "Press Arnold"
+    },
+    "aliases": [
+      "desenvolvimento Arnold"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Começa com as palmas viradas para ti e roda-as para fora enquanto empurras.",
+    "common_mistakes_pt": [
+      "Fazer a rotação com pressa."
+    ],
+    "alternatives": [
+      "band_overhead_press",
+      "barbell_overhead_press",
+      "kettlebell_press"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "machine_shoulder_press",
+    "name": {
+      "pt_PT": "Press de ombros na máquina",
+      "en": "Machine shoulder press",
+      "es": "Press de hombros en máquina"
+    },
+    "aliases": [
+      "shoulder press"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "shoulder_press_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Ajusta o assento e empurra as pegas para cima sem descolar as costas.",
+    "common_mistakes_pt": [
+      "Assento demasiado baixo."
+    ],
+    "alternatives": [
+      "arnold_press",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "kettlebell_press",
+    "name": {
+      "pt_PT": "Press com kettlebell",
+      "en": "Kettlebell press",
+      "es": "Press con kettlebell"
+    },
+    "aliases": [
+      "press unilateral com kettlebell"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "triceps",
+      "abs"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com o kettlebell junto ao ombro, empurra até estender o braço sem inclinar o tronco.",
+    "common_mistakes_pt": [
+      "Dobrar o punho para trás."
+    ],
+    "alternatives": [
+      "arnold_press",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_overhead_press",
+    "name": {
+      "pt_PT": "Press de ombros com banda",
+      "en": "Band overhead press",
+      "es": "Press de hombros con banda"
+    },
+    "aliases": [
+      "press militar com elástico"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pisa a banda e empurra as mãos acima da cabeça.",
+    "common_mistakes_pt": [
+      "Arquear a zona lombar."
+    ],
+    "alternatives": [
+      "arnold_press",
+      "barbell_overhead_press",
+      "dumbbell_shoulder_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pike_push_up",
+    "name": {
+      "pt_PT": "Flexões em pike",
+      "en": "Pike push-up",
+      "es": "Flexiones en pica"
+    },
+    "aliases": [
+      "flexões em V invertido"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "triceps",
+      "side_delts"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com a anca elevada, desce a cabeça para a frente das mãos e empurra.",
+    "common_mistakes_pt": [
+      "Deixar o movimento parecer uma flexão normal."
+    ],
+    "alternatives": [
+      "arnold_press",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_lateral_raise",
+    "name": {
+      "pt_PT": "Elevações laterais com halteres",
+      "en": "Dumbbell lateral raise",
+      "es": "Elevaciones laterales con mancuernas"
+    },
+    "aliases": [
+      "elevação lateral"
+    ],
+    "primary_muscle": "side_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Eleva os braços até à altura dos ombros com os cotovelos ligeiramente fletidos.",
+    "common_mistakes_pt": [
+      "Balançar o tronco."
+    ],
+    "alternatives": [
+      "band_lateral_raise",
+      "cable_lateral_raise"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_lateral_raise",
+    "name": {
+      "pt_PT": "Elevação lateral no cabo",
+      "en": "Cable lateral raise",
+      "es": "Elevación lateral en polea"
+    },
+    "aliases": [
+      "lateral no cabo"
+    ],
+    "primary_muscle": "side_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com a polia baixa, eleva um braço para o lado até à altura do ombro.",
+    "common_mistakes_pt": [
+      "Puxar com o tronco."
+    ],
+    "alternatives": [
+      "band_lateral_raise",
+      "dumbbell_lateral_raise"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_lateral_raise",
+    "name": {
+      "pt_PT": "Elevações laterais com banda",
+      "en": "Band lateral raise",
+      "es": "Elevaciones laterales con banda"
+    },
+    "aliases": [
+      "lateral com elástico"
+    ],
+    "primary_muscle": "side_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pisa a banda e eleva os braços para os lados.",
+    "common_mistakes_pt": [
+      "Encolher os ombros."
+    ],
+    "alternatives": [
+      "cable_lateral_raise",
+      "dumbbell_lateral_raise"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_front_raise",
+    "name": {
+      "pt_PT": "Elevações frontais com halteres",
+      "en": "Dumbbell front raise",
+      "es": "Elevaciones frontales con mancuernas"
+    },
+    "aliases": [
+      "elevação frontal"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Eleva os halteres à frente até à altura dos ombros.",
+    "common_mistakes_pt": [
+      "Ganhar impulso com a anca."
+    ],
+    "alternatives": [
+      "band_overhead_press",
+      "barbell_overhead_press",
+      "kettlebell_press"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_rear_delt_fly",
+    "name": {
+      "pt_PT": "Aberturas inversas com halteres",
+      "en": "Dumbbell reverse fly",
+      "es": "Pájaros con mancuernas"
+    },
+    "aliases": [
+      "reverse fly",
+      "posterior do ombro com halteres"
+    ],
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": [
+      "upper_back"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com o tronco inclinado, abre os braços para os lados.",
+    "common_mistakes_pt": [
+      "Arredondar as costas."
+    ],
+    "alternatives": [
+      "band_pull_apart",
+      "cable_face_pull"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_face_pull",
+    "name": {
+      "pt_PT": "Face pull no cabo",
+      "en": "Cable face pull",
+      "es": "Jalón a la cara en polea"
+    },
+    "aliases": [
+      "face pull"
+    ],
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": [
+      "upper_back"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa a corda em direção à cara, afastando as mãos no final.",
+    "common_mistakes_pt": [
+      "Usar carga que obriga a inclinar para trás."
+    ],
+    "alternatives": [
+      "band_pull_apart",
+      "dumbbell_rear_delt_fly"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_pull_apart",
+    "name": {
+      "pt_PT": "Afastamentos com banda",
+      "en": "Band pull-apart",
+      "es": "Aperturas con banda"
+    },
+    "aliases": [
+      "pull apart"
+    ],
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": [
+      "upper_back"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com os braços à frente, afasta a banda até junto ao peito.",
+    "common_mistakes_pt": [
+      "Fletir muito os cotovelos."
+    ],
+    "alternatives": [
+      "dumbbell_rear_delt_fly",
+      "cable_face_pull"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_row",
+    "name": {
+      "pt_PT": "Remada com barra",
+      "en": "Barbell bent-over row",
+      "es": "Remo con barra"
+    },
+    "aliases": [
+      "remada curvada"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps",
+      "rear_delts"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com o tronco inclinado e as costas neutras, puxa a barra em direção ao abdómen.",
+    "common_mistakes_pt": [
+      "Arredondar a zona lombar."
+    ],
+    "alternatives": [
+      "band_row",
+      "chest_supported_row",
+      "dumbbell_bent_over_row"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_one_arm_row",
+    "name": {
+      "pt_PT": "Remada unilateral com halter",
+      "en": "One-arm dumbbell row",
+      "es": "Remo con mancuerna a una mano"
+    },
+    "aliases": [
+      "remada serrote"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "upper_back",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Apoiado no banco, puxa o halter em direção à anca.",
+    "common_mistakes_pt": [
+      "Rodar o tronco."
+    ],
+    "alternatives": [
+      "kettlebell_row",
+      "band_assisted_pull_up",
+      "band_lat_pulldown"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_bent_over_row",
+    "name": {
+      "pt_PT": "Remada curvada com halteres",
+      "en": "Dumbbell bent-over row",
+      "es": "Remo inclinado con mancuernas"
+    },
+    "aliases": [
+      "remada com halteres"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Inclina o tronco a partir da anca e puxa os dois halteres junto ao corpo.",
+    "common_mistakes_pt": [
+      "Levantar o tronco a cada repetição."
+    ],
+    "alternatives": [
+      "band_row",
+      "barbell_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "chest_supported_row",
+    "name": {
+      "pt_PT": "Remada com peito apoiado",
+      "en": "Chest-supported dumbbell row",
+      "es": "Remo con pecho apoyado"
+    },
+    "aliases": [
+      "remada no banco inclinado"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps",
+      "rear_delts"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Deitado de barriga para baixo no banco inclinado, puxa os halteres.",
+    "common_mistakes_pt": [
+      "Descolar o peito do banco."
+    ],
+    "alternatives": [
+      "band_row",
+      "barbell_row",
+      "dumbbell_bent_over_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "seated_cable_row",
+    "name": {
+      "pt_PT": "Remada sentada no cabo",
+      "en": "Seated cable row",
+      "es": "Remo sentado en polea"
+    },
+    "aliases": [
+      "remada baixa"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Sentado com o tronco direito, puxa a pega ao abdómen e junta as omoplatas.",
+    "common_mistakes_pt": [
+      "Balançar o tronco."
+    ],
+    "alternatives": [
+      "band_row",
+      "barbell_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "machine_row",
+    "name": {
+      "pt_PT": "Remada na máquina",
+      "en": "Machine row",
+      "es": "Remo en máquina"
+    },
+    "aliases": [
+      "row machine"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "row_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com o peito apoiado, puxa as pegas e junta as omoplatas.",
+    "common_mistakes_pt": [
+      "Encolher os ombros."
+    ],
+    "alternatives": [
+      "band_row",
+      "barbell_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_row",
+    "name": {
+      "pt_PT": "Remada com banda",
+      "en": "Band row",
+      "es": "Remo con banda"
+    },
+    "aliases": [
+      "remada com elástico"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com a banda presa em segurança, puxa os cotovelos para trás.",
+    "common_mistakes_pt": [
+      "Deixar a banda recuar sem controlo."
+    ],
+    "alternatives": [
+      "barbell_row",
+      "chest_supported_row",
+      "dumbbell_bent_over_row"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "kettlebell_row",
+    "name": {
+      "pt_PT": "Remada com kettlebell",
+      "en": "Kettlebell row",
+      "es": "Remo con kettlebell"
+    },
+    "aliases": [
+      "remada unilateral com kettlebell"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "upper_back",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Em posição escalonada, puxa o kettlebell em direção à anca.",
+    "common_mistakes_pt": [
+      "Rodar o tronco."
+    ],
+    "alternatives": [
+      "dumbbell_one_arm_row",
+      "band_assisted_pull_up",
+      "band_lat_pulldown"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pull_up",
+    "name": {
+      "pt_PT": "Elevações na barra",
+      "en": "Pull-up",
+      "es": "Dominadas"
+    },
+    "aliases": [
+      "elevações pronadas"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "pull_up_bar"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Suspenso com pega pronada, puxa até o queixo passar a barra.",
+    "common_mistakes_pt": [
+      "Usar balanço."
+    ],
+    "alternatives": [
+      "band_assisted_pull_up",
+      "band_lat_pulldown",
+      "lat_pulldown"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "chin_up",
+    "name": {
+      "pt_PT": "Elevações supinadas",
+      "en": "Chin-up",
+      "es": "Dominadas supinas"
+    },
+    "aliases": [
+      "elevações com pega supinada"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "pull_up_bar"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com as palmas viradas para ti, puxa até o queixo passar a barra.",
+    "common_mistakes_pt": [
+      "Não estender os braços em baixo."
+    ],
+    "alternatives": [
+      "band_assisted_pull_up",
+      "band_lat_pulldown",
+      "lat_pulldown"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_assisted_pull_up",
+    "name": {
+      "pt_PT": "Elevações assistidas com banda",
+      "en": "Band-assisted pull-up",
+      "es": "Dominadas asistidas con banda"
+    },
+    "aliases": [
+      "elevações com elástico"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "pull_up_bar",
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoia o joelho ou o pé na banda e puxa de forma controlada.",
+    "common_mistakes_pt": [
+      "Soltar a banda sem cuidado."
+    ],
+    "alternatives": [
+      "band_lat_pulldown",
+      "chin_up",
+      "lat_pulldown"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 45,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "lat_pulldown",
+    "name": {
+      "pt_PT": "Puxada à frente na máquina",
+      "en": "Lat pulldown",
+      "es": "Jalón al pecho"
+    },
+    "aliases": [
+      "puxada alta",
+      "puxada à frente"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "lat_pulldown_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa a barra à parte superior do peito, levando os cotovelos para baixo.",
+    "common_mistakes_pt": [
+      "Puxar a barra atrás da nuca."
+    ],
+    "alternatives": [
+      "band_assisted_pull_up",
+      "band_lat_pulldown",
+      "chin_up"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_lat_pulldown",
+    "name": {
+      "pt_PT": "Puxada com banda",
+      "en": "Band lat pulldown",
+      "es": "Jalón con banda"
+    },
+    "aliases": [
+      "puxada com elástico"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com a banda presa num ponto alto e seguro, puxa os cotovelos para as costelas.",
+    "common_mistakes_pt": [
+      "Ponto de fixação instável."
+    ],
+    "alternatives": [
+      "band_assisted_pull_up",
+      "chin_up",
+      "lat_pulldown"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "straight_arm_pulldown",
+    "name": {
+      "pt_PT": "Puxada de braços estendidos no cabo",
+      "en": "Straight-arm cable pulldown",
+      "es": "Jalón con brazos rectos"
+    },
+    "aliases": [
+      "pullover no cabo"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "abs"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com os braços quase estendidos, leva a barra até às coxas.",
+    "common_mistakes_pt": [
+      "Fletir os cotovelos."
+    ],
+    "alternatives": [
+      "band_assisted_pull_up",
+      "band_lat_pulldown",
+      "chin_up"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "prone_y_raise",
+    "name": {
+      "pt_PT": "Elevações em Y deitado",
+      "en": "Prone Y raise",
+      "es": "Elevaciones en Y boca abajo"
+    },
+    "aliases": [
+      "Y raise"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "rear_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deitado de barriga para baixo, eleva os braços em Y sem levantar muito o peito.",
+    "common_mistakes_pt": [
+      "Forçar a extensão do pescoço."
+    ],
+    "alternatives": [
+      "dumbbell_shrug",
+      "reverse_snow_angel",
+      "band_row"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_snow_angel",
+    "name": {
+      "pt_PT": "Anjo invertido",
+      "en": "Reverse snow angel",
+      "es": "Ángel de nieve invertido"
+    },
+    "aliases": [
+      "anjos de costas"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "rear_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De barriga para baixo, move os braços estendidos da anca até acima da cabeça.",
+    "common_mistakes_pt": [
+      "Deixar os braços tocar no chão."
+    ],
+    "alternatives": [
+      "dumbbell_shrug",
+      "prone_y_raise",
+      "band_row"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_shrug",
+    "name": {
+      "pt_PT": "Encolhimentos com halteres",
+      "en": "Dumbbell shrug",
+      "es": "Encogimientos con mancuernas"
+    },
+    "aliases": [
+      "shrugs"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Eleva os ombros na vertical e desce devagar.",
+    "common_mistakes_pt": [
+      "Rodar os ombros."
+    ],
+    "alternatives": [
+      "prone_y_raise",
+      "reverse_snow_angel",
+      "band_row"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_curl",
+    "name": {
+      "pt_PT": "Curl de bíceps com barra",
+      "en": "Barbell biceps curl",
+      "es": "Curl de bíceps con barra"
+    },
+    "aliases": [
+      "rosca direta"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com os cotovelos junto ao tronco, flete os braços.",
+    "common_mistakes_pt": [
+      "Balançar as costas."
+    ],
+    "alternatives": [
+      "band_curl",
+      "cable_curl",
+      "dumbbell_curl"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_curl",
+    "name": {
+      "pt_PT": "Curl de bíceps com halteres",
+      "en": "Dumbbell biceps curl",
+      "es": "Curl de bíceps con mancuernas"
+    },
+    "aliases": [
+      "curl alternado"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Flete os braços sem afastar os cotovelos do tronco.",
+    "common_mistakes_pt": [
+      "Deixar os cotovelos avançar."
+    ],
+    "alternatives": [
+      "band_curl",
+      "barbell_curl",
+      "cable_curl"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hammer_curl",
+    "name": {
+      "pt_PT": "Curl martelo",
+      "en": "Hammer curl",
+      "es": "Curl martillo"
+    },
+    "aliases": [
+      "rosca martelo"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Flete os braços com as palmas viradas uma para a outra.",
+    "common_mistakes_pt": [
+      "Usar impulso."
+    ],
+    "alternatives": [
+      "band_curl",
+      "barbell_curl",
+      "cable_curl"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_curl",
+    "name": {
+      "pt_PT": "Curl de bíceps no cabo",
+      "en": "Cable curl",
+      "es": "Curl en polea"
+    },
+    "aliases": [
+      "curl na polia"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com a polia baixa, flete os braços mantendo o tronco imóvel.",
+    "common_mistakes_pt": [
+      "Afastar os cotovelos."
+    ],
+    "alternatives": [
+      "band_curl",
+      "barbell_curl",
+      "dumbbell_curl"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_curl",
+    "name": {
+      "pt_PT": "Curl de bíceps com banda",
+      "en": "Band curl",
+      "es": "Curl con banda"
+    },
+    "aliases": [
+      "curl com elástico"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pisa a banda e flete os braços.",
+    "common_mistakes_pt": [
+      "Regressar sem controlo."
+    ],
+    "alternatives": [
+      "barbell_curl",
+      "cable_curl",
+      "dumbbell_curl"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_triceps_pushdown",
+    "name": {
+      "pt_PT": "Extensão de tríceps no cabo",
+      "en": "Cable triceps pushdown",
+      "es": "Extensión de tríceps en polea"
+    },
+    "aliases": [
+      "triceps pushdown",
+      "tríceps na polia"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com os cotovelos fixos junto ao tronco, estende os antebraços.",
+    "common_mistakes_pt": [
+      "Mover os ombros."
+    ],
+    "alternatives": [
+      "band_triceps_extension",
+      "barbell_skull_crusher",
+      "bench_dip"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_overhead_triceps",
+    "name": {
+      "pt_PT": "Extensão de tríceps acima da cabeça",
+      "en": "Overhead dumbbell triceps extension",
+      "es": "Extensión de tríceps sobre la cabeza"
+    },
+    "aliases": [
+      "extensão francesa com halter"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Segura o halter atrás da cabeça e estende os braços.",
+    "common_mistakes_pt": [
+      "Abrir demasiado os cotovelos."
+    ],
+    "alternatives": [
+      "band_triceps_extension",
+      "barbell_skull_crusher",
+      "bench_dip"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_skull_crusher",
+    "name": {
+      "pt_PT": "Extensão de tríceps deitado com barra",
+      "en": "Lying barbell triceps extension",
+      "es": "Press francés con barra"
+    },
+    "aliases": [
+      "testa",
+      "skull crusher"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "barbell",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Deitado, flete os cotovelos levando a barra para perto da testa e estende.",
+    "common_mistakes_pt": [
+      "Perder o controlo da barra."
+    ],
+    "alternatives": [
+      "band_triceps_extension",
+      "bench_dip",
+      "cable_triceps_pushdown"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 45,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_triceps_extension",
+    "name": {
+      "pt_PT": "Extensão de tríceps com banda",
+      "en": "Band triceps extension",
+      "es": "Extensión de tríceps con banda"
+    },
+    "aliases": [
+      "tríceps com elástico"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com a banda presa em cima, estende os cotovelos.",
+    "common_mistakes_pt": [
+      "Afastar os cotovelos."
+    ],
+    "alternatives": [
+      "barbell_skull_crusher",
+      "bench_dip",
+      "cable_triceps_pushdown"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "bench_dip",
+    "name": {
+      "pt_PT": "Fundos no banco",
+      "en": "Bench dip",
+      "es": "Fondos en banco"
+    },
+    "aliases": [
+      "tríceps no banco"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [
+      "chest",
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Mãos na borda do banco; flete os cotovelos e empurra.",
+    "common_mistakes_pt": [
+      "Descer demasiado e forçar os ombros."
+    ],
+    "alternatives": [
+      "band_triceps_extension",
+      "barbell_skull_crusher",
+      "cable_triceps_pushdown"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "diamond_push_up",
+    "name": {
+      "pt_PT": "Flexões diamante",
+      "en": "Diamond push-up",
+      "es": "Flexiones diamante"
+    },
+    "aliases": [
+      "flexões fechadas"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [
+      "chest",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Faz flexões com as mãos próximas, por baixo do peito.",
+    "common_mistakes_pt": [
+      "Abrir os cotovelos."
+    ],
+    "alternatives": [
+      "band_triceps_extension",
+      "barbell_skull_crusher",
+      "bench_dip"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_wrist_curl",
+    "name": {
+      "pt_PT": "Curl de punho com halteres",
+      "en": "Dumbbell wrist curl",
+      "es": "Curl de muñeca con mancuernas"
+    },
+    "aliases": [
+      "flexão de punho"
+    ],
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com os antebraços apoiados, flete os punhos.",
+    "common_mistakes_pt": [
+      "Usar carga excessiva."
+    ],
+    "alternatives": [
+      "farmer_carry"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_back_squat",
+    "name": {
+      "pt_PT": "Agachamento com barra",
+      "en": "Barbell back squat",
+      "es": "Sentadilla con barra"
+    },
+    "aliases": [
+      "agachamento",
+      "agachamento livre",
+      "back squat"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors",
+      "lower_back"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "barbell",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com a barra nas costas, desce levando a anca para trás e os joelhos na direção dos pés.",
+    "common_mistakes_pt": [
+      "Deixar os joelhos colapsar para dentro."
+    ],
+    "alternatives": [
+      "band_squat",
+      "bodyweight_squat",
+      "goblet_squat"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 120,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_front_squat",
+    "name": {
+      "pt_PT": "Agachamento frontal com barra",
+      "en": "Barbell front squat",
+      "es": "Sentadilla frontal"
+    },
+    "aliases": [
+      "front squat"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "abs"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "barbell",
+        "rack"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com a barra à frente dos ombros, agacha com os cotovelos altos.",
+    "common_mistakes_pt": [
+      "Deixar os cotovelos cair."
+    ],
+    "alternatives": [
+      "band_squat",
+      "bodyweight_squat",
+      "goblet_squat"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 120,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "goblet_squat",
+    "name": {
+      "pt_PT": "Agachamento goblet",
+      "en": "Goblet squat",
+      "es": "Sentadilla goblet"
+    },
+    "aliases": [
+      "agachamento cálice"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors",
+      "abs"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ],
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Segura o peso junto ao peito e agacha com o tronco firme.",
+    "common_mistakes_pt": [
+      "Levantar os calcanhares."
+    ],
+    "alternatives": [
+      "band_squat",
+      "barbell_back_squat",
+      "barbell_front_squat"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "bodyweight_squat",
+    "name": {
+      "pt_PT": "Agachamento com peso corporal",
+      "en": "Bodyweight squat",
+      "es": "Sentadilla sin peso"
+    },
+    "aliases": [
+      "air squat"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pés à largura dos ombros; desce e sobe com os calcanhares apoiados.",
+    "common_mistakes_pt": [
+      "Arredondar as costas."
+    ],
+    "alternatives": [
+      "band_squat",
+      "barbell_back_squat",
+      "barbell_front_squat"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "jump_squat",
+    "name": {
+      "pt_PT": "Agachamento com salto",
+      "en": "Jump squat",
+      "es": "Sentadilla con salto"
+    },
+    "aliases": [
+      "squat jump"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "calves"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "plyometric",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Agacha, salta e amortece a receção com os joelhos fletidos.",
+    "common_mistakes_pt": [
+      "Aterrar com as pernas rígidas."
+    ],
+    "alternatives": [
+      "band_squat",
+      "barbell_back_squat",
+      "barbell_front_squat"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_squat",
+    "name": {
+      "pt_PT": "Agachamento com banda",
+      "en": "Band squat",
+      "es": "Sentadilla con banda"
+    },
+    "aliases": [
+      "agachamento com elástico"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pisa a banda, segura-a nos ombros e agacha.",
+    "common_mistakes_pt": [
+      "Banda mal presa nos pés."
+    ],
+    "alternatives": [
+      "barbell_back_squat",
+      "barbell_front_squat",
+      "bodyweight_squat"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "leg_press",
+    "name": {
+      "pt_PT": "Prensa de pernas",
+      "en": "Leg press",
+      "es": "Prensa de piernas"
+    },
+    "aliases": [],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "leg_press_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Empurra a plataforma sem descolar a anca do assento.",
+    "common_mistakes_pt": [
+      "Bloquear os joelhos com força."
+    ],
+    "alternatives": [
+      "band_squat",
+      "barbell_back_squat",
+      "barbell_front_squat"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "forward_lunge",
+    "name": {
+      "pt_PT": "Afundo em frente",
+      "en": "Forward lunge",
+      "es": "Zancada hacia delante"
+    },
+    "aliases": [
+      "lunge"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Dá um passo em frente, desce os dois joelhos e regressa.",
+    "common_mistakes_pt": [
+      "Dar um passo demasiado curto."
+    ],
+    "alternatives": [
+      "bulgarian_split_squat",
+      "dumbbell_step_up",
+      "dumbbell_walking_lunge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_lunge",
+    "name": {
+      "pt_PT": "Afundo atrás",
+      "en": "Reverse lunge",
+      "es": "Zancada hacia atrás"
+    },
+    "aliases": [
+      "lunge invertido"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Dá um passo atrás, desce e empurra com a perna da frente.",
+    "common_mistakes_pt": [
+      "Inclinar o tronco para o lado."
+    ],
+    "alternatives": [
+      "bulgarian_split_squat",
+      "dumbbell_step_up",
+      "dumbbell_walking_lunge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_walking_lunge",
+    "name": {
+      "pt_PT": "Afundos a andar com halteres",
+      "en": "Dumbbell walking lunge",
+      "es": "Zancadas caminando con mancuernas"
+    },
+    "aliases": [
+      "walking lunge"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Avança alternando as pernas, com o tronco direito.",
+    "common_mistakes_pt": [
+      "Perder o alinhamento do joelho."
+    ],
+    "alternatives": [
+      "bulgarian_split_squat",
+      "dumbbell_step_up",
+      "forward_lunge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "bulgarian_split_squat",
+    "name": {
+      "pt_PT": "Agachamento búlgaro",
+      "en": "Bulgarian split squat",
+      "es": "Sentadilla búlgara"
+    },
+    "aliases": [
+      "split squat búlgaro"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      [
+        "bench"
+      ],
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com o pé de trás no banco, desce na vertical sobre a perna da frente.",
+    "common_mistakes_pt": [
+      "Colocar o pé da frente demasiado perto do banco."
+    ],
+    "alternatives": [
+      "dumbbell_step_up",
+      "dumbbell_walking_lunge",
+      "forward_lunge"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_step_up",
+    "name": {
+      "pt_PT": "Subida ao banco com halteres",
+      "en": "Dumbbell step-up",
+      "es": "Subida al banco con mancuernas"
+    },
+    "aliases": [
+      "step up"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Sobe para um banco estável empurrando com a perna de cima.",
+    "common_mistakes_pt": [
+      "Impulsionar com a perna de baixo."
+    ],
+    "alternatives": [
+      "bulgarian_split_squat",
+      "dumbbell_walking_lunge",
+      "forward_lunge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "lateral_lunge",
+    "name": {
+      "pt_PT": "Afundo lateral",
+      "en": "Lateral lunge",
+      "es": "Zancada lateral"
+    },
+    "aliases": [
+      "side lunge"
+    ],
+    "primary_muscle": "adductors",
+    "secondary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Dá um passo para o lado e flete essa perna, mantendo a outra estendida.",
+    "common_mistakes_pt": [
+      "Levantar o calcanhar."
+    ],
+    "alternatives": [
+      "hip_adduction_machine"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "leg_extension",
+    "name": {
+      "pt_PT": "Extensão de pernas na máquina",
+      "en": "Leg extension",
+      "es": "Extensión de piernas"
+    },
+    "aliases": [],
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "leg_extension_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Estende os joelhos de forma controlada.",
+    "common_mistakes_pt": [
+      "Usar impulso."
+    ],
+    "alternatives": [
+      "band_squat",
+      "barbell_back_squat",
+      "barbell_front_squat"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_deadlift",
+    "name": {
+      "pt_PT": "Peso morto com barra",
+      "en": "Barbell deadlift",
+      "es": "Peso muerto con barra"
+    },
+    "aliases": [
+      "peso morto",
+      "deadlift"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back",
+      "upper_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com a barra junto às canelas e as costas neutras, levanta estendendo anca e joelhos.",
+    "common_mistakes_pt": [
+      "Arredondar as costas."
+    ],
+    "alternatives": [
+      "barbell_hip_thrust",
+      "cable_pull_through",
+      "glute_bridge"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 90,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_romanian_deadlift",
+    "name": {
+      "pt_PT": "Peso morto romeno com barra",
+      "en": "Barbell Romanian deadlift",
+      "es": "Peso muerto rumano con barra"
+    },
+    "aliases": [
+      "RDL com barra"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Leva a anca para trás com os joelhos ligeiramente fletidos, mantendo a barra junto às pernas.",
+    "common_mistakes_pt": [
+      "Transformar o movimento num agachamento."
+    ],
+    "alternatives": [
+      "dumbbell_romanian_deadlift",
+      "lying_leg_curl",
+      "nordic_hamstring_curl"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_romanian_deadlift",
+    "name": {
+      "pt_PT": "Peso morto romeno com halteres",
+      "en": "Dumbbell Romanian deadlift",
+      "es": "Peso muerto rumano con mancuernas"
+    },
+    "aliases": [
+      "RDL com halteres"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Desliza os halteres junto às pernas levando a anca para trás.",
+    "common_mistakes_pt": [
+      "Arredondar as costas."
+    ],
+    "alternatives": [
+      "barbell_romanian_deadlift",
+      "lying_leg_curl",
+      "nordic_hamstring_curl"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "kettlebell_swing",
+    "name": {
+      "pt_PT": "Balanço com kettlebell",
+      "en": "Kettlebell swing",
+      "es": "Balanceo con kettlebell"
+    },
+    "aliases": [
+      "swing"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "plyometric",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Projeta a anca para a frente para balançar o kettlebell até ao peito.",
+    "common_mistakes_pt": [
+      "Levantar o peso com os braços."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 2.0,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_hip_thrust",
+    "name": {
+      "pt_PT": "Elevação de anca com barra",
+      "en": "Barbell hip thrust",
+      "es": "Empuje de cadera con barra"
+    },
+    "aliases": [
+      "hip thrust"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "barbell",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com as costas no banco e a barra na anca, sobe até alinhar tronco e coxas.",
+    "common_mistakes_pt": [
+      "Hiperestender a lombar."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "cable_pull_through",
+      "glute_bridge"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 90,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "glute_bridge",
+    "name": {
+      "pt_PT": "Ponte de glúteos",
+      "en": "Glute bridge",
+      "es": "Puente de glúteos"
+    },
+    "aliases": [
+      "ponte"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deitado, com os pés apoiados, sobe a anca e contrai os glúteos.",
+    "common_mistakes_pt": [
+      "Empurrar com a zona lombar."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_leg_glute_bridge",
+    "name": {
+      "pt_PT": "Ponte de glúteos unilateral",
+      "en": "Single-leg glute bridge",
+      "es": "Puente de glúteos a una pierna"
+    },
+    "aliases": [
+      "ponte numa perna"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Faz a ponte apoiando apenas um pé.",
+    "common_mistakes_pt": [
+      "Deixar a anca rodar."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_pull_through",
+    "name": {
+      "pt_PT": "Pull-through no cabo",
+      "en": "Cable pull-through",
+      "es": "Pull-through en polea"
+    },
+    "aliases": [
+      "pull through"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "De costas para a polia baixa, estende a anca puxando a corda entre as pernas.",
+    "common_mistakes_pt": [
+      "Puxar com os braços."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "glute_bridge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "lying_leg_curl",
+    "name": {
+      "pt_PT": "Flexão de pernas na máquina",
+      "en": "Machine leg curl",
+      "es": "Curl femoral en máquina"
+    },
+    "aliases": [
+      "leg curl",
+      "curl femoral"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "calves"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "leg_curl_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Flete os joelhos sem descolar a anca do apoio.",
+    "common_mistakes_pt": [
+      "Levantar a anca."
+    ],
+    "alternatives": [
+      "nordic_hamstring_curl",
+      "barbell_romanian_deadlift",
+      "dumbbell_romanian_deadlift"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "nordic_hamstring_curl",
+    "name": {
+      "pt_PT": "Flexão nórdica",
+      "en": "Nordic hamstring curl",
+      "es": "Curl nórdico"
+    },
+    "aliases": [
+      "nordic curl"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De joelhos e com os pés bem presos, inclina-te à frente o mais devagar possível.",
+    "common_mistakes_pt": [
+      "Fixar os pés de forma insegura."
+    ],
+    "alternatives": [
+      "lying_leg_curl",
+      "barbell_romanian_deadlift",
+      "dumbbell_romanian_deadlift"
+    ],
+    "seconds_per_rep": 5.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "back_extension_floor",
+    "name": {
+      "pt_PT": "Extensão lombar no chão",
+      "en": "Prone back extension",
+      "es": "Extensión lumbar en el suelo"
+    },
+    "aliases": [
+      "hiperextensão no chão"
+    ],
+    "primary_muscle": "lower_back",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De barriga para baixo, eleva ligeiramente o peito e desce.",
+    "common_mistakes_pt": [
+      "Subir em excesso."
+    ],
+    "alternatives": [
+      "bird_dog"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hip_abduction_machine",
+    "name": {
+      "pt_PT": "Abdução da anca na máquina",
+      "en": "Hip abduction machine",
+      "es": "Abducción de cadera en máquina"
+    },
+    "aliases": [
+      "abdutora"
+    ],
+    "primary_muscle": "abductors",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "hip_abduction_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Afasta os joelhos contra a resistência e regressa devagar.",
+    "common_mistakes_pt": [
+      "Balançar o tronco."
+    ],
+    "alternatives": [
+      "band_lateral_walk"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hip_adduction_machine",
+    "name": {
+      "pt_PT": "Adução da anca na máquina",
+      "en": "Hip adduction machine",
+      "es": "Aducción de cadera en máquina"
+    },
+    "aliases": [
+      "adutora"
+    ],
+    "primary_muscle": "adductors",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "hip_adduction_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Junta os joelhos de forma controlada.",
+    "common_mistakes_pt": [
+      "Abrir demasiado a posição inicial."
+    ],
+    "alternatives": [
+      "lateral_lunge"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_lateral_walk",
+    "name": {
+      "pt_PT": "Passos laterais com banda",
+      "en": "Lateral band walk",
+      "es": "Pasos laterales con banda"
+    },
+    "aliases": [
+      "monster walk lateral"
+    ],
+    "primary_muscle": "abductors",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com a banda nas pernas e joelhos fletidos, dá passos para o lado.",
+    "common_mistakes_pt": [
+      "Juntar totalmente os pés."
+    ],
+    "alternatives": [
+      "hip_abduction_machine"
+    ],
+    "seconds_per_rep": 2.0,
+    "setup_seconds": 15,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "standing_calf_raise",
+    "name": {
+      "pt_PT": "Elevação de gémeos em pé",
+      "en": "Standing calf raise",
+      "es": "Elevación de talones de pie"
+    },
+    "aliases": [
+      "gémeos em pé"
+    ],
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Sobe para a ponta dos pés, pausa e desce devagar.",
+    "common_mistakes_pt": [
+      "Ressaltar em baixo."
+    ],
+    "alternatives": [
+      "dumbbell_calf_raise",
+      "machine_calf_raise"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_calf_raise",
+    "name": {
+      "pt_PT": "Elevação de gémeos com halteres",
+      "en": "Dumbbell calf raise",
+      "es": "Elevación de talones con mancuernas"
+    },
+    "aliases": [
+      "gémeos com halteres"
+    ],
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com um halter em cada mão, eleva os calcanhares.",
+    "common_mistakes_pt": [
+      "Encurtar a amplitude."
+    ],
+    "alternatives": [
+      "machine_calf_raise",
+      "standing_calf_raise"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "machine_calf_raise",
+    "name": {
+      "pt_PT": "Elevação de gémeos na máquina",
+      "en": "Machine calf raise",
+      "es": "Elevación de talones en máquina"
+    },
+    "aliases": [
+      "gémeos na máquina"
+    ],
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "calf_raise_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Desce os calcanhares de forma controlada e sobe ao máximo.",
+    "common_mistakes_pt": [
+      "Ressaltar em baixo."
+    ],
+    "alternatives": [
+      "dumbbell_calf_raise",
+      "standing_calf_raise"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "front_plank",
+    "name": {
+      "pt_PT": "Prancha frontal",
+      "en": "Front plank",
+      "es": "Plancha frontal"
+    },
+    "aliases": [
+      "prancha",
+      "plank"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "isometric",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoiado nos antebraços, mantém o corpo alinhado e o abdómen contraído.",
+    "common_mistakes_pt": [
+      "Deixar cair a anca."
+    ],
+    "alternatives": [
+      "cable_crunch",
+      "hanging_knee_raise",
+      "crunch"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "side_plank",
+    "name": {
+      "pt_PT": "Prancha lateral",
+      "en": "Side plank",
+      "es": "Plancha lateral"
+    },
+    "aliases": [],
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs",
+      "abductors"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "isometric",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoiado num antebraço, eleva a anca e mantém o alinhamento.",
+    "common_mistakes_pt": [
+      "Rodar o tronco."
+    ],
+    "alternatives": [
+      "pallof_press",
+      "russian_twist"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "crunch",
+    "name": {
+      "pt_PT": "Abdominal curto",
+      "en": "Crunch",
+      "es": "Encogimiento abdominal"
+    },
+    "aliases": [
+      "abdominais"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Eleva as omoplatas do chão fletindo o tronco.",
+    "common_mistakes_pt": [
+      "Puxar o pescoço com as mãos."
+    ],
+    "alternatives": [
+      "cable_crunch",
+      "hanging_knee_raise",
+      "dead_bug"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dead_bug",
+    "name": {
+      "pt_PT": "Dead bug",
+      "en": "Dead bug",
+      "es": "Bicho muerto"
+    },
+    "aliases": [
+      "inseto morto"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De costas, estende braço e perna opostos sem descolar a lombar.",
+    "common_mistakes_pt": [
+      "Arquear a lombar."
+    ],
+    "alternatives": [
+      "cable_crunch",
+      "hanging_knee_raise",
+      "crunch"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "bird_dog",
+    "name": {
+      "pt_PT": "Bird dog",
+      "en": "Bird dog",
+      "es": "Perro pájaro"
+    },
+    "aliases": [
+      "cão pássaro"
+    ],
+    "primary_muscle": "lower_back",
+    "secondary_muscles": [
+      "abs",
+      "glutes"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Em quatro apoios, estende braço e perna opostos.",
+    "common_mistakes_pt": [
+      "Rodar a anca."
+    ],
+    "alternatives": [
+      "back_extension_floor"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "russian_twist",
+    "name": {
+      "pt_PT": "Rotação russa",
+      "en": "Russian twist",
+      "es": "Giro ruso"
+    },
+    "aliases": [],
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Sentado com o tronco inclinado, roda os ombros para cada lado.",
+    "common_mistakes_pt": [
+      "Mover apenas os braços."
+    ],
+    "alternatives": [
+      "pallof_press",
+      "side_plank"
+    ],
+    "seconds_per_rep": 2.0,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hanging_knee_raise",
+    "name": {
+      "pt_PT": "Elevação de joelhos suspenso",
+      "en": "Hanging knee raise",
+      "es": "Elevación de rodillas colgado"
+    },
+    "aliases": [
+      "joelhos ao peito na barra"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques",
+      "forearms"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "pull_up_bar"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Suspenso na barra, leva os joelhos ao peito sem balançar.",
+    "common_mistakes_pt": [
+      "Ganhar balanço."
+    ],
+    "alternatives": [
+      "cable_crunch",
+      "crunch",
+      "dead_bug"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 15,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_crunch",
+    "name": {
+      "pt_PT": "Abdominal no cabo",
+      "en": "Cable crunch",
+      "es": "Encogimiento en polea"
+    },
+    "aliases": [
+      "crunch na polia"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "De joelhos, enrola o tronco para baixo segurando a corda.",
+    "common_mistakes_pt": [
+      "Fletir apenas a anca."
+    ],
+    "alternatives": [
+      "crunch",
+      "dead_bug",
+      "front_plank"
+    ],
+    "seconds_per_rep": 3.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pallof_press",
+    "name": {
+      "pt_PT": "Press Pallof com banda",
+      "en": "Band Pallof press",
+      "es": "Press Pallof con banda"
+    },
+    "aliases": [
+      "anti-rotação"
+    ],
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De lado para a fixação, estende os braços sem deixar o tronco rodar.",
+    "common_mistakes_pt": [
+      "Rodar a anca."
+    ],
+    "alternatives": [
+      "russian_twist",
+      "side_plank"
+    ],
+    "seconds_per_rep": 4.0,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "farmer_carry",
+    "name": {
+      "pt_PT": "Caminhada do agricultor",
+      "en": "Farmer's carry",
+      "es": "Paseo del granjero"
+    },
+    "aliases": [
+      "farmer walk"
+    ],
+    "primary_muscle": "forearms",
+    "secondary_muscles": [
+      "upper_back",
+      "abs"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ],
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "isometric",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Caminha com um peso em cada mão ou num só lado, mantendo o tronco direito.",
+    "common_mistakes_pt": [
+      "Inclinar o tronco."
+    ],
+    "alternatives": [
+      "dumbbell_wrist_curl"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "mountain_climber",
+    "name": {
+      "pt_PT": "Escalador",
+      "en": "Mountain climber",
+      "es": "Escalador"
+    },
+    "aliases": [
+      "mountain climbers"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "abs",
+      "quads"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Em posição de prancha alta, alterna os joelhos em direção ao peito.",
+    "common_mistakes_pt": [
+      "Elevar demasiado a anca."
+    ],
+    "alternatives": [
+      "elliptical_trainer",
+      "stair_climber",
+      "stationary_bike"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "jumping_jacks",
+    "name": {
+      "pt_PT": "Polichinelos",
+      "en": "Jumping jacks",
+      "es": "Saltos de tijera"
+    },
+    "aliases": [
+      "jumping jack"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "side_delts"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Salta afastando as pernas enquanto elevas os braços.",
+    "common_mistakes_pt": [
+      "Aterrar com os joelhos rígidos."
+    ],
+    "alternatives": [
+      "elliptical_trainer",
+      "stair_climber",
+      "stationary_bike"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "burpee",
+    "name": {
+      "pt_PT": "Burpee",
+      "en": "Burpee",
+      "es": "Burpee"
+    },
+    "aliases": [
+      "burpees"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "quads",
+      "chest",
+      "abs"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Agacha, passa à prancha, regressa e salta.",
+    "common_mistakes_pt": [
+      "Deixar cair a anca na prancha."
+    ],
+    "alternatives": [
+      "elliptical_trainer",
+      "stair_climber",
+      "stationary_bike"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "outdoor_running",
+    "name": {
+      "pt_PT": "Corrida no exterior",
+      "en": "Outdoor running",
+      "es": "Carrera al aire libre"
+    },
+    "aliases": [
+      "corrida"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "quads",
+      "hamstrings",
+      "calves"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "outdoor"
+    ],
+    "instructions_pt": "Corre a um ritmo que consigas manter.",
+    "common_mistakes_pt": [
+      "Começar demasiado depressa."
+    ],
+    "alternatives": [
+      "elliptical_trainer",
+      "stair_climber",
+      "stationary_bike"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 0,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "brisk_walking",
+    "name": {
+      "pt_PT": "Caminhada rápida",
+      "en": "Brisk walking",
+      "es": "Caminata rápida"
+    },
+    "aliases": [
+      "marcha"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "glutes"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "outdoor"
+    ],
+    "instructions_pt": "Caminha em passo vivo com os braços soltos.",
+    "common_mistakes_pt": [
+      "Passada exageradamente longa."
+    ],
+    "alternatives": [
+      "elliptical_trainer",
+      "stair_climber",
+      "stationary_bike"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 0,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "treadmill_run",
+    "name": {
+      "pt_PT": "Passadeira",
+      "en": "Treadmill",
+      "es": "Cinta de correr"
+    },
+    "aliases": [
+      "corrida na passadeira"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "quads",
+      "hamstrings",
+      "calves"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      [
+        "treadmill"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Ajusta a velocidade progressivamente.",
+    "common_mistakes_pt": [
+      "Apoiar o peso nos corrimãos."
+    ],
+    "alternatives": [
+      "brisk_walking",
+      "burpee",
+      "elliptical_trainer"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "stationary_bike",
+    "name": {
+      "pt_PT": "Bicicleta estática",
+      "en": "Stationary bike",
+      "es": "Bicicleta estática"
+    },
+    "aliases": [
+      "bicicleta"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      [
+        "stationary_bike"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Ajusta o selim e pedala a um ritmo constante.",
+    "common_mistakes_pt": [
+      "Selim demasiado baixo."
+    ],
+    "alternatives": [
+      "brisk_walking",
+      "burpee",
+      "elliptical_trainer"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "stair_climber",
+    "name": {
+      "pt_PT": "Máquina de escadas",
+      "en": "Stair climber",
+      "es": "Máquina de escaleras"
+    },
+    "aliases": [
+      "escadas"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "glutes",
+      "quads",
+      "calves"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      [
+        "stair_climber"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Sobe com o tronco direito e passos completos.",
+    "common_mistakes_pt": [
+      "Debruçar-se sobre os apoios."
+    ],
+    "alternatives": [
+      "brisk_walking",
+      "burpee",
+      "elliptical_trainer"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 45,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "elliptical_trainer",
+    "name": {
+      "pt_PT": "Elíptica",
+      "en": "Elliptical trainer",
+      "es": "Elíptica"
+    },
+    "aliases": [
+      "máquina elíptica"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      [
+        "elliptical"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Mantém uma passada fluida e usa os braços.",
+    "common_mistakes_pt": [
+      "Apoiar-se em excesso nas pegas."
+    ],
+    "alternatives": [
+      "brisk_walking",
+      "burpee",
+      "jumping_jacks"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 45,
+    "source": null,
+    "review_status": "pending_review"
+  }
+]
