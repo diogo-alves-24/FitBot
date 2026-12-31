@@ -4,24 +4,29 @@ import json
 from pathlib import Path
 from time import perf_counter
 
-from src.dialogue import fallback_nlu, hybrid_nlu
+from src.dialogue import fallback_nlu
 from src.dialogue.dialogue_manager import DialogueManager
+from src.dialogue.operations import interpret
 from src.llm.base_provider import LLMError
 from src.llm.factory import create_provider
 from src.llm.structured_output import extract
 from src.models.conversation import ConversationState
 from src.utils.config import DATA_DIR, load_settings
+from src.services.exercise_service import normalize
 
 
 def pairs(case):
     """Cada item de uma lista conta uma vez. Distingue acrescentar de remover."""
     fields = dict(case.get("slots", {}))
-    for key in ("target_day", "target_exercise", "ambiguous_fields", "slot_removals"):
+    for key in ("target_day", "target_exercise", "ambiguous_fields", "slot_removals",
+                "second_day", "target_minutes", "target_version", "replacement_exercise",
+                "replacement_equipment", "target_muscle"):
         if case.get(key):
             fields[key] = case[key]
     for key, items in case.get("list_removals", {}).items():
         fields["remove:" + key] = items
-    return {(key, item) for key, values in fields.items()
+    return {(key, normalize(item) if key in {"target_exercise", "replacement_exercise"} else item)
+            for key, values in fields.items()
             for item in (values if isinstance(values, list) else [values])}
 
 
@@ -78,36 +83,36 @@ def score(metrics, case, result):
 def evaluate(provider, cases, trace=None):
     observed = ObservedProvider(provider)
     pipeline, model, rules = Metrics(), Metrics(), Metrics()
-    valid = fallbacks = assisted = 0
+    valid = fallbacks = 0
     errors = []
     start = perf_counter()
     for case in cases:
         message = case["text"]
         observed.raw.clear()
-        by_rules = fallback_nlu.interpret(message)
+        by_rules = interpret(message, fallback_nlu.interpret(message))
         rule_error = score(rules, case, by_rules)
         raw_model = None
         try:
             raw_model = extract(observed, [{"role": "user", "content": message}], "{}")
             valid += int(not raw_model.slot_updates._invalid)
             model_error = score(model, case, raw_model)
-            result = hybrid_nlu.combine(message, raw_model)
-            assisted += result != raw_model
+            result = raw_model
         except LLMError:
             fallbacks += 1
             model_error = "fallback"
             result = by_rules
         error = score(pipeline, case, result)
         if error or rule_error or (model_error and raw_model):
-            errors.append(dict(expected=case, model=model_error, rules=rule_error, hybrid=error))
+            errors.append(dict(expected=case, model=model_error, rules=rule_error, pipeline=error))
         if trace is not None:
             trace.append(dict(text=message, responses=list(observed.raw),
-                              hybrid=result.model_dump(exclude_none=True)))
+                              source="llm" if raw_model is not None else "regras",
+                              pipeline=result.model_dump(exclude_none=True)))
     n = len(cases)
     return dict(**pipeline.report(), model_only=model.report(), rules_only=rules.report(),
                 json_validity=ratio(observed.valid_json, observed.responses),
                 valid_model_output=ratio(valid, n), fallback_rate=ratio(fallbacks, n),
-                assisted_cases=assisted, mean_ms=round((perf_counter() - start) * 1000 / n, 2),
+                mean_ms=round((perf_counter() - start) * 1000 / n, 2),
                 errors=errors)
 
 
@@ -214,6 +219,7 @@ def evaluate_dialogues(provider, dialogues=None, trace=None):
                 ok = False
             if trace is not None:
                 trace.append(dict(dialogue=index, text=message, responses=list(observed.raw),
+                                  nlu=bot.last_nlu.model_dump(exclude_none=True) if bot.last_nlu else None,
                                   expected=expected, actual=actual, passed=passed, source=bot.nlu_source))
         successes += ok
     return dict(dialogues=len(dialogues), turns=total, dialogue_fallbacks=fallbacks, joint_goal_accuracy=ratio(hits, total),
@@ -223,7 +229,7 @@ def evaluate_dialogues(provider, dialogues=None, trace=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limit", type=int, help="limita os casos isolados")
-    parser.add_argument("--split", choices=["dev", "validation", "test"], default="dev")
+    parser.add_argument("--split", choices=["dev", "validation", "test", "operations"], default="dev")
     parser.add_argument("--dialogues", choices=["all", "original", "none"], default="all")
     parser.add_argument("--trace", type=Path, help="guardar respostas originais em JSON")
     parser.add_argument("--rules", action="store_true", help="executar sem LLM")

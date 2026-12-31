@@ -49,7 +49,15 @@ def experience_compatibility(exercise, profile) -> float:
 def user_preferences(exercise, profile) -> float:
     if exercise.id in profile.preferred_exercises:
         return 1.0
-    return 0.6 if exercise.primary_muscle in profile.priority_muscle_groups else 0.3
+    prefs = set(profile.training_preferences)
+    if exercise.mechanics in prefs or (exercise.exercise_type != "cardio" and
+            any(set(option) <= profile.effective_equipment() and (
+                ("bodyweight" in prefs and not option)
+                or ("machines" in prefs and any(eq.endswith("_machine") for eq in option))
+                or ("free_weights" in prefs and set(option) & {"barbell", "dumbbells", "kettlebell"})
+            ) for option in exercise.equipment_options)):
+        return 0.9
+    return 0.8 if exercise.primary_muscle in profile.priority_muscle_groups else 0.3
 
 
 def exercise_variety(exercise, state: WeekState) -> float:

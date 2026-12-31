@@ -52,6 +52,7 @@ class UserProfile(StrictModel):
     sessions_per_week: int | None = Field(default=None, ge=1, le=6)
     available_days: list[Weekday] = Field(default_factory=list)
     session_duration_minutes: int | None = Field(default=None, ge=15, le=180)
+    cardio_minutes: int | None = Field(default=None, ge=1, le=180)
     training_location: Location | None = None
     available_equipment: list[Equipment] | None = None
     preferred_exercises: list[str] = Field(default_factory=list)

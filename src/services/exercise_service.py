@@ -27,16 +27,22 @@ def normalize(text: str) -> str:
 
 def parse_dataset(records: list[dict]) -> list[Exercise]:
     """Valida todos os registos e reporta todos os erros de uma só vez."""
+    if not isinstance(records, list) or not records:
+        raise DatasetError(["esperava uma lista não vazia"])
     errors: list[str] = []
     exercises: list[Exercise] = []
     for index, record in enumerate(records):
+        if not isinstance(record, dict):
+            errors.append(f"#{index}: registo inválido")
+            continue
         try:
             exercises.append(Exercise.model_validate(record))
         except ValidationError as exc:
             label = record.get("id", f"#{index}")
             errors += [f"{label}: {'.'.join(map(str, e['loc']))} {e['msg']}" for e in exc.errors()]
 
-    counts = Counter(r.get("id") for r in records)
+    counts = Counter(e.id for e in exercises)
+    catalog = {e.id: e for e in exercises}
     errors += [f"id duplicado: {i}" for i, n in counts.items() if n > 1]
 
     known_ids = set(counts)
@@ -45,6 +51,8 @@ def parse_dataset(records: list[dict]) -> list[Exercise]:
         for ref in ex.alternatives:
             if ref == ex.id or ref not in known_ids:
                 errors.append(f"{ex.id}: referência inválida em alternatives: {ref}")
+            elif catalog[ref].primary_muscle != ex.primary_muscle:
+                errors.append(f"{ex.id}: alternativa {ref} muda o músculo principal")
         for term in (ex.name.pt_PT, ex.name.en, ex.name.es, *ex.aliases):
             key = normalize(term)
             owner = owners.setdefault(key, ex.id)
@@ -74,5 +82,7 @@ def coverage_report(exercises: list[Exercise]) -> dict[str, dict[str, int]]:
 if __name__ == "__main__":
     data = load_exercises()
     print(f"Dataset válido: {len(data)} exercícios, {len(Equipment)} tipos de equipamento.")
+    print("Estado da revisão:", dict(Counter(e.review_status for e in data)))
+    print("Sem fonte:", ", ".join(e.id for e in data if not e.source) or "nenhum")
     for place, patterns in coverage_report(data).items():
         print(f"{place}: {patterns}")

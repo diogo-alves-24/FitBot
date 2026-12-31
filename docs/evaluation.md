@@ -1,4 +1,13 @@
-# Avaliação do FitBot 3.2
+# Avaliação do FitBot
+
+O avaliador atual regista em `model_only` as respostas estruturadas do modelo,
+mesmo quando a intenção está errada. `rules_only` é uma comparação independente.
+As métricas principais incluem regras apenas se a extração falhar. A taxa dessas
+falhas é `fallback_rate`. O ficheiro de detalhe indica a origem e o resultado
+em `source` e `pipeline`. A coleção de operações ganhou três casos de regressão.
+Para verificar memória, usa também as conversas completas.
+
+## Resultados históricos da fase 3.2 com correções por regras
 
 As medições usam o Qwen 3.5 4B através do Ollama local, temperatura zero e
 raciocínio desativado. As mensagens foram escritas para este projeto em pt-PT.

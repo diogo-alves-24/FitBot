@@ -43,8 +43,17 @@ class PlannedExercise(StrictModel):
 class WorkoutSession(StrictModel):
     day: Weekday | None = None
     focus: str
+    warmup_seconds: int = Field(default=300, ge=0)
+    duration_limit_minutes: int | None = Field(default=None, ge=15, le=180)
+    # Exceções locais propostas numa cópia e aplicadas apenas após confirmação.
+    approved_extension_minutes: int | None = Field(default=None, ge=15, le=180)
+    extra_slot: bool = False
     exercises: list[PlannedExercise]
     estimated_duration_seconds: int = Field(ge=0)
+
+    def time_limit(self, profile) -> int:
+        return self.approved_extension_minutes or min(
+            profile.session_duration_minutes, self.duration_limit_minutes or 180)
 
 
 class WorkoutPlan(StrictModel):

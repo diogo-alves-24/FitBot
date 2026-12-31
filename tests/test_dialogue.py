@@ -161,13 +161,15 @@ GYM = ("Quero um plano para ganhar massa muscular, sou intermédio, 5 dias, 120 
        "no ginásio")
 
 
-@pytest.mark.parametrize("answer", ["quero", "sim", "Sim, quero."])
-def test_confirmation_does_not_depend_on_the_llm(generator, answer):
+@pytest.mark.parametrize("answer", ["quero", "Sim, quero.", "podes avançar com isso"])
+def test_confirmation_uses_model_intent(generator, answer):
     state, _ = chat(generator, GYM)
-    wrong = nlu("modify_plan", slot_updates={"training_goal": None})
+    confirmation = nlu("confirm")
     add = nlu("include_exercise", slot_updates={"preferred_exercises": ["treadmill"]})
     chat(generator, "incluir passadeira", provider=MockProvider([add]), state=state)
-    chat(generator, answer, provider=MockProvider([wrong]), state=state)
+    provider = MockProvider([confirmation])
+    chat(generator, answer, provider=provider, state=state)
+    assert len(provider.calls) == 1
     assert state.awaiting_confirmation is None
     for session in state.plan.sessions:
         assert session.exercises[-1].exercise_id == "treadmill_run"
@@ -193,13 +195,14 @@ def test_generic_cardio_request_adds_cardio_at_the_end(generator):
         assert generator.by_id[session.exercises[-1].exercise_id].movement_pattern == "cardio"
 
 
-def test_model_repeating_old_extraction_does_not_loop(generator):
+def test_model_receives_history_and_updates_only_new_information(generator):
     echo = nlu("create_plan", slot_updates={
         "training_goal": "hypertrophy", "training_location": "full_gym",
         "available_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
         "session_duration_minutes": 90, "training_preferences": ["cardio"]})
-    provider = MockProvider([echo, echo])
+    provider = MockProvider([echo, nlu("provide_information", slot_updates={"experience_level": "intermediate"})])
     state, replies = chat(generator, "quero um plano...", "sou intermédio", provider=provider)
     assert state.profile.experience_level == "intermediate" and state.plan
     assert state.profile.training_preferences == ["cardio"]
-    assert len(provider.calls[-1][1]) == 1  # o histórico não é reenviado ao NLU
+    assert [m["role"] for m in provider.calls[-1][1]] == ["user", "assistant", "user"]
+    assert provider.calls[-1][1][-1]["content"] == "sou intermédio"

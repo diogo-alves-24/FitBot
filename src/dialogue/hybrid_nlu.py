@@ -1,4 +1,4 @@
-"""Combina uma extração validada com evidência explícita da mesma mensagem."""
+"""Experiência histórica da fase 3.2. Usada apenas pelos testes dessa versão."""
 import re
 
 from src.dialogue import fallback_nlu
@@ -19,7 +19,7 @@ def combine(message: str, model: NLUResult, pending: str | None = None) -> NLURe
         return rules
     if re.fullmatch(r"ja nao quero excluir .+", text) and not re.search(r"[,;]|\bmas\b", text):
         return rules
-    if re.fullmatch(r"nao (?:quero fazer|gosto de) [\w ]+", text):
+    if fallback_nlu.exclusion_terms(text):
         return rules
     if model.slot_updates._invalid:
         return model

@@ -25,11 +25,22 @@ def closed(records):
 
 
 def test_dataset_size_and_coverage(exercises):
-    assert len(exercises) >= 80
+    assert len(exercises) >= 177
     assert {e.movement_pattern for e in exercises} == set(MovementPattern)
     assert {e.primary_muscle for e in exercises} == set(MuscleGroup)
     used = {eq for e in exercises for option in e.equipment_options for eq in option}
     assert used == set(Equipment)
+
+
+@pytest.mark.parametrize("term,exercise_id", [
+    ("cadeira extensora", "leg_extension"), ("cadeira flexora", "lying_leg_curl"),
+    ("RDL", "barbell_romanian_deadlift"), ("barra fixa", "pull_up"),
+    ("prensa", "leg_press"), ("rosca concentrada", "concentration_curl"),
+])
+def test_gym_aliases(exercises, term, exercise_id):
+    from src.dialogue.slot_manager import resolve_exercise
+    exact, _ = resolve_exercise(term, exercises)
+    assert exercise_id in exact
 
 
 def test_bodyweight_location_is_consistent(exercises):

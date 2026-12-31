@@ -36,10 +36,17 @@ def apply(profile: UserProfile, nlu: NLUResult,
         updates.pop(field, None)
         removals.pop(field, None)
     # "cardio" é um tipo de treino, não o nome de um exercício.
+    if updates.get("cardio_minutes"):
+        updates["training_preferences"] = list(updates.get("training_preferences") or []) + ["cardio"]
     preferred = updates.get("preferred_exercises")
     if isinstance(preferred, list) and any(normalize(str(t)) == "cardio" for t in preferred):
         updates["preferred_exercises"] = [t for t in preferred if normalize(str(t)) != "cardio"]
         updates["training_preferences"] = list(updates.get("training_preferences") or []) + ["cardio"]
+    if ("cardio" in updates.get("training_preferences", [])
+            and "cardio" not in updates.get("excluded_exercises", [])):
+        cardio_ids = {e.id for e in exercises if e.exercise_type == "cardio"}
+        if cardio_ids <= set(profile.excluded_exercises):
+            removals["excluded_exercises"] = sorted(cardio_ids | set(removals.get("excluded_exercises", [])))
     for source in (updates, removals):
         excluded = source.get("excluded_exercises")
         if isinstance(excluded, list) and any(normalize(str(t)) == "cardio" for t in excluded):
@@ -47,6 +54,8 @@ def apply(profile: UserProfile, nlu: NLUResult,
                 + [e.id for e in exercises if e.movement_pattern == "cardio"]
             if source is updates:
                 removals["training_preferences"] = ["cardio"]
+    if "cardio" in removals.get("training_preferences", []) or "training_preferences" in nlu.slot_removals:
+        updates["cardio_minutes"] = None
     for source in (updates, removals):
         for field in ("preferred_exercises", "excluded_exercises"):
             if field not in source:

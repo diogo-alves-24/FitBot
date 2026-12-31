@@ -76,8 +76,9 @@ def test_three_scores_and_trace():
         dict(text="Uma hora", intent="provide_information", slots={"session_duration_minutes": 60})
     ], trace)
     assert report["model_only"]["slot_recall"] == 0
-    assert report["rules_only"]["slot_f1"] == report["slot_f1"] == 1
-    assert report["assisted_cases"] == 1 and report["fallback_rate"] == 0
+    assert report["rules_only"]["slot_f1"] == 1
+    assert report["slot_f1"] == 0 and report["fallback_rate"] == 0
+    assert trace[0]["source"] == "llm" and trace[0]["pipeline"]["slot_updates"] == {}
     assert trace[0]["responses"] == [raw]
 
 

@@ -8,7 +8,10 @@
     },
     "aliases": [
       "flexões de braços",
-      "press-up"
+      "press-up",
+      "flexão de braços",
+      "push ups",
+      "flexões normais"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -38,9 +41,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L15040",
     "review_status": "pending_review"
   },
   {
@@ -51,7 +54,9 @@
       "es": "Flexiones inclinadas"
     },
     "aliases": [
-      "flexões com mãos elevadas"
+      "flexões com mãos elevadas",
+      "flexões elevadas",
+      "push ups inclinadas"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -81,9 +86,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L9184",
     "review_status": "pending_review"
   },
   {
@@ -94,7 +99,9 @@
       "es": "Flexiones declinadas"
     },
     "aliases": [
-      "flexões com pés elevados"
+      "flexões com pés elevados",
+      "flexões com os pés no banco",
+      "push ups declinadas"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -124,9 +131,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L5375",
     "review_status": "pending_review"
   },
   {
@@ -139,7 +146,10 @@
     "aliases": [
       "supino",
       "supino plano",
-      "bench press"
+      "bench press",
+      "supino reto",
+      "supino reto com barra",
+      "bench"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -171,9 +181,9 @@
       "chest_dips",
       "decline_push_up"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 90,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1145",
     "review_status": "pending_review"
   },
   {
@@ -184,7 +194,9 @@
       "es": "Press inclinado con barra"
     },
     "aliases": [
-      "supino inclinado"
+      "supino inclinado",
+      "supino inclinado na barra",
+      "incline bench"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -216,9 +228,9 @@
       "chest_dips",
       "decline_push_up"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 90,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1388",
     "review_status": "pending_review"
   },
   {
@@ -229,7 +241,9 @@
       "es": "Press de banca con mancuernas"
     },
     "aliases": [
-      "supino plano com halteres"
+      "supino plano com halteres",
+      "supino reto com halteres",
+      "press de peito com halteres"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -260,9 +274,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 40,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L5882",
     "review_status": "pending_review"
   },
   {
@@ -273,7 +287,8 @@
       "es": "Press inclinado con mancuernas"
     },
     "aliases": [
-      "press inclinado com halteres"
+      "press inclinado com halteres",
+      "supino inclinado com pesos livres"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -304,9 +319,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 40,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L9109",
     "review_status": "pending_review"
   },
   {
@@ -317,7 +332,9 @@
       "es": "Press en suelo con mancuernas"
     },
     "aliases": [
-      "floor press"
+      "floor press",
+      "supino no solo",
+      "press no chão"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -348,9 +365,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L5992",
     "review_status": "pending_review"
   },
   {
@@ -361,7 +378,9 @@
       "es": "Press de pecho en máquina"
     },
     "aliases": [
-      "chest press"
+      "chest press",
+      "máquina de supino",
+      "press de peito na máquina"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -392,7 +411,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L12088",
     "review_status": "pending_review"
   },
   {
@@ -403,7 +422,9 @@
       "es": "Press de pecho con banda"
     },
     "aliases": [
-      "supino com elástico"
+      "supino com elástico",
+      "supino com banda",
+      "press com elásticos"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -434,7 +455,7 @@
       "barbell_incline_bench_press",
       "chest_dips"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
     "source": null,
     "review_status": "pending_review"
@@ -447,7 +468,9 @@
       "es": "Aperturas con mancuernas"
     },
     "aliases": [
-      "crucifixo"
+      "crucifixo",
+      "voos com halteres",
+      "crucifixo com halteres"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -477,9 +500,9 @@
       "pec_deck",
       "band_chest_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 40,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L6017",
     "review_status": "pending_review"
   },
   {
@@ -491,7 +514,9 @@
     },
     "aliases": [
       "cross over",
-      "crossover"
+      "crossover",
+      "crucifixo nos cabos",
+      "aberturas na polia"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -521,7 +546,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 40,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2985",
     "review_status": "pending_review"
   },
   {
@@ -533,7 +558,10 @@
     },
     "aliases": [
       "peck deck",
-      "butterfly"
+      "butterfly",
+      "peck deck de peito",
+      "voador",
+      "crucifixo na máquina"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -574,7 +602,9 @@
       "es": "Fondos en paralelas"
     },
     "aliases": [
-      "dips"
+      "dips",
+      "paralelas",
+      "fundos para peito"
     ],
     "primary_muscle": "chest",
     "secondary_muscles": [
@@ -605,9 +635,9 @@
       "barbell_bench_press",
       "barbell_incline_bench_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L5537",
     "review_status": "pending_review"
   },
   {
@@ -619,7 +649,10 @@
     },
     "aliases": [
       "press militar",
-      "desenvolvimento"
+      "desenvolvimento",
+      "military press",
+      "OHP",
+      "press acima da cabeça com barra"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -650,9 +683,9 @@
       "band_overhead_press",
       "dumbbell_shoulder_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 90,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20459",
     "review_status": "pending_review"
   },
   {
@@ -663,7 +696,9 @@
       "es": "Press de hombros con mancuernas"
     },
     "aliases": [
-      "desenvolvimento com halteres"
+      "desenvolvimento com halteres",
+      "press militar com halteres",
+      "shoulder press com halteres"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -694,9 +729,9 @@
       "barbell_overhead_press",
       "kettlebell_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20044",
     "review_status": "pending_review"
   },
   {
@@ -707,7 +742,9 @@
       "es": "Press Arnold"
     },
     "aliases": [
-      "desenvolvimento Arnold"
+      "desenvolvimento Arnold",
+      "arnolds",
+      "press de arnold"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -740,7 +777,7 @@
     ],
     "seconds_per_rep": 4.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L647",
     "review_status": "pending_review"
   },
   {
@@ -751,7 +788,9 @@
       "es": "Press de hombros en máquina"
     },
     "aliases": [
-      "shoulder press"
+      "shoulder press",
+      "máquina de ombros",
+      "desenvolvimento na máquina"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -782,7 +821,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L12164",
     "review_status": "pending_review"
   },
   {
@@ -793,7 +832,8 @@
       "es": "Press con kettlebell"
     },
     "aliases": [
-      "press unilateral com kettlebell"
+      "press unilateral com kettlebell",
+      "press de ombros com kettlebell"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -824,7 +864,7 @@
       "band_overhead_press",
       "barbell_overhead_press"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -837,7 +877,8 @@
       "es": "Press de hombros con banda"
     },
     "aliases": [
-      "press militar com elástico"
+      "press militar com elástico",
+      "desenvolvimento com elástico"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -868,9 +909,9 @@
       "barbell_overhead_press",
       "dumbbell_shoulder_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17438",
     "review_status": "pending_review"
   },
   {
@@ -881,7 +922,9 @@
       "es": "Flexiones en pica"
     },
     "aliases": [
-      "flexões em V invertido"
+      "flexões em V invertido",
+      "pike pushups",
+      "flexão pike"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [
@@ -911,7 +954,7 @@
       "band_overhead_press",
       "barbell_overhead_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
     "source": null,
     "review_status": "pending_review"
@@ -924,7 +967,9 @@
       "es": "Elevaciones laterales con mancuernas"
     },
     "aliases": [
-      "elevação lateral"
+      "elevação lateral",
+      "laterais com halteres",
+      "laterais de ombro"
     ],
     "primary_muscle": "side_delts",
     "secondary_muscles": [],
@@ -951,9 +996,9 @@
       "band_lateral_raise",
       "cable_lateral_raise"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17617",
     "review_status": "pending_review"
   },
   {
@@ -964,7 +1009,9 @@
       "es": "Elevación lateral en polea"
     },
     "aliases": [
-      "lateral no cabo"
+      "lateral no cabo",
+      "elevações laterais na polia",
+      "lateral unilateral na polia"
     ],
     "primary_muscle": "side_delts",
     "secondary_muscles": [],
@@ -989,9 +1036,9 @@
       "band_lateral_raise",
       "dumbbell_lateral_raise"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20405",
     "review_status": "pending_review"
   },
   {
@@ -1002,7 +1049,8 @@
       "es": "Elevaciones laterales con banda"
     },
     "aliases": [
-      "lateral com elástico"
+      "lateral com elástico",
+      "elevações laterais com elástico"
     ],
     "primary_muscle": "side_delts",
     "secondary_muscles": [],
@@ -1029,9 +1077,9 @@
       "cable_lateral_raise",
       "dumbbell_lateral_raise"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L10846",
     "review_status": "pending_review"
   },
   {
@@ -1042,7 +1090,8 @@
       "es": "Elevaciones frontales con mancuernas"
     },
     "aliases": [
-      "elevação frontal"
+      "elevação frontal",
+      "frontais com halteres"
     ],
     "primary_muscle": "front_delts",
     "secondary_muscles": [],
@@ -1070,9 +1119,9 @@
       "barbell_overhead_press",
       "kettlebell_press"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7822",
     "review_status": "pending_review"
   },
   {
@@ -1084,7 +1133,9 @@
     },
     "aliases": [
       "reverse fly",
-      "posterior do ombro com halteres"
+      "posterior do ombro com halteres",
+      "crucifixo invertido",
+      "voos posteriores"
     ],
     "primary_muscle": "rear_delts",
     "secondary_muscles": [
@@ -1113,7 +1164,7 @@
       "band_pull_apart",
       "cable_face_pull"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -1126,7 +1177,9 @@
       "es": "Jalón a la cara en polea"
     },
     "aliases": [
-      "face pull"
+      "face pull",
+      "facepull",
+      "puxada à cara"
     ],
     "primary_muscle": "rear_delts",
     "secondary_muscles": [
@@ -1155,7 +1208,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7024",
     "review_status": "pending_review"
   },
   {
@@ -1166,7 +1219,9 @@
       "es": "Aperturas con banda"
     },
     "aliases": [
-      "pull apart"
+      "pull apart",
+      "abertura de banda",
+      "band pull aparts"
     ],
     "primary_muscle": "rear_delts",
     "secondary_muscles": [
@@ -1195,7 +1250,7 @@
       "dumbbell_rear_delt_fly",
       "cable_face_pull"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
     "source": null,
     "review_status": "pending_review"
@@ -1208,7 +1263,9 @@
       "es": "Remo con barra"
     },
     "aliases": [
-      "remada curvada"
+      "remada curvada",
+      "remada curvada com barra",
+      "remada livre"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1239,9 +1296,9 @@
       "chest_supported_row",
       "dumbbell_bent_over_row"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 60,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2117",
     "review_status": "pending_review"
   },
   {
@@ -1252,7 +1309,9 @@
       "es": "Remo con mancuerna a una mano"
     },
     "aliases": [
-      "remada serrote"
+      "remada serrote",
+      "serrote",
+      "remada a um braço"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1285,7 +1344,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L12782",
     "review_status": "pending_review"
   },
   {
@@ -1296,7 +1355,8 @@
       "es": "Remo inclinado con mancuernas"
     },
     "aliases": [
-      "remada com halteres"
+      "remada com halteres",
+      "remada bilateral com halteres"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1329,7 +1389,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2254",
     "review_status": "pending_review"
   },
   {
@@ -1340,7 +1400,9 @@
       "es": "Remo con pecho apoyado"
     },
     "aliases": [
-      "remada no banco inclinado"
+      "remada no banco inclinado",
+      "remada apoiada",
+      "remada de peito no banco"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1374,7 +1436,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 40,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L6041",
     "review_status": "pending_review"
   },
   {
@@ -1385,7 +1447,9 @@
       "es": "Remo sentado en polea"
     },
     "aliases": [
-      "remada baixa"
+      "remada baixa",
+      "remada na polia baixa",
+      "remada sentada"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1416,7 +1480,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16621",
     "review_status": "pending_review"
   },
   {
@@ -1427,7 +1491,8 @@
       "es": "Remo en máquina"
     },
     "aliases": [
-      "row machine"
+      "row machine",
+      "remada guiada"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1469,7 +1534,8 @@
       "es": "Remo con banda"
     },
     "aliases": [
-      "remada com elástico"
+      "remada com elástico",
+      "remada com elásticos"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1500,7 +1566,7 @@
       "chest_supported_row",
       "dumbbell_bent_over_row"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
     "source": null,
     "review_status": "pending_review"
@@ -1513,7 +1579,8 @@
       "es": "Remo con kettlebell"
     },
     "aliases": [
-      "remada unilateral com kettlebell"
+      "remada unilateral com kettlebell",
+      "remada unilateral com bola russa"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1546,7 +1613,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L13067",
     "review_status": "pending_review"
   },
   {
@@ -1557,7 +1624,10 @@
       "es": "Dominadas"
     },
     "aliases": [
-      "elevações pronadas"
+      "elevações pronadas",
+      "barra fixa",
+      "elevações",
+      "pull ups"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1588,9 +1658,9 @@
       "band_lat_pulldown",
       "lat_pulldown"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L14826",
     "review_status": "pending_review"
   },
   {
@@ -1601,7 +1671,9 @@
       "es": "Dominadas supinas"
     },
     "aliases": [
-      "elevações com pega supinada"
+      "elevações com pega supinada",
+      "barra fixa supinada",
+      "chin ups"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1632,9 +1704,9 @@
       "band_lat_pulldown",
       "lat_pulldown"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L4208",
     "review_status": "pending_review"
   },
   {
@@ -1645,7 +1717,9 @@
       "es": "Dominadas asistidas con banda"
     },
     "aliases": [
-      "elevações com elástico"
+      "elevações com elástico",
+      "pull ups assistidas",
+      "barra assistida com banda"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1677,9 +1751,9 @@
       "chin_up",
       "lat_pulldown"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 45,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L943",
     "review_status": "pending_review"
   },
   {
@@ -1691,7 +1765,10 @@
     },
     "aliases": [
       "puxada alta",
-      "puxada à frente"
+      "puxada à frente",
+      "puxada vertical",
+      "pulldown",
+      "puxador alto"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1722,7 +1799,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L22788",
     "review_status": "pending_review"
   },
   {
@@ -1733,7 +1810,8 @@
       "es": "Jalón con banda"
     },
     "aliases": [
-      "puxada com elástico"
+      "puxada com elástico",
+      "pulldown com elástico"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1763,7 +1841,7 @@
       "chin_up",
       "lat_pulldown"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
     "source": null,
     "review_status": "pending_review"
@@ -1776,7 +1854,9 @@
       "es": "Jalón con brazos rectos"
     },
     "aliases": [
-      "pullover no cabo"
+      "pullover no cabo",
+      "pullover na polia",
+      "puxada de braços retos"
     ],
     "primary_muscle": "lats",
     "secondary_muscles": [
@@ -1806,7 +1886,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21044",
     "review_status": "pending_review"
   },
   {
@@ -1817,7 +1897,9 @@
       "es": "Elevaciones en Y boca abajo"
     },
     "aliases": [
-      "Y raise"
+      "Y raise",
+      "elevações em y",
+      "prone y"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1846,7 +1928,7 @@
       "reverse_snow_angel",
       "band_row"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
     "source": null,
     "review_status": "pending_review"
@@ -1859,7 +1941,8 @@
       "es": "Ángel de nieve invertido"
     },
     "aliases": [
-      "anjos de costas"
+      "anjos de costas",
+      "anjo de neve invertido"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1888,7 +1971,7 @@
       "prone_y_raise",
       "band_row"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 5,
     "source": null,
     "review_status": "pending_review"
@@ -1901,7 +1984,9 @@
       "es": "Encogimientos con mancuernas"
     },
     "aliases": [
-      "shrugs"
+      "shrugs",
+      "encolhimento de ombros",
+      "shrug com halteres"
     ],
     "primary_muscle": "upper_back",
     "secondary_muscles": [
@@ -1931,7 +2016,7 @@
       "reverse_snow_angel",
       "band_row"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -1944,7 +2029,9 @@
       "es": "Curl de bíceps con barra"
     },
     "aliases": [
-      "rosca direta"
+      "rosca direta",
+      "bíceps com barra",
+      "curl direto"
     ],
     "primary_muscle": "biceps",
     "secondary_muscles": [
@@ -1973,9 +2060,9 @@
       "cable_curl",
       "dumbbell_curl"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1172",
     "review_status": "pending_review"
   },
   {
@@ -1986,7 +2073,9 @@
       "es": "Curl de bíceps con mancuernas"
     },
     "aliases": [
-      "curl alternado"
+      "curl alternado",
+      "bíceps com halteres",
+      "rosca alternada"
     ],
     "primary_muscle": "biceps",
     "secondary_muscles": [
@@ -2016,9 +2105,9 @@
       "barbell_curl",
       "cable_curl"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L5935",
     "review_status": "pending_review"
   },
   {
@@ -2029,7 +2118,9 @@
       "es": "Curl martillo"
     },
     "aliases": [
-      "rosca martelo"
+      "rosca martelo",
+      "martelos",
+      "curl de martelo"
     ],
     "primary_muscle": "biceps",
     "secondary_muscles": [
@@ -2059,9 +2150,9 @@
       "barbell_curl",
       "cable_curl"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L8128",
     "review_status": "pending_review"
   },
   {
@@ -2072,7 +2163,9 @@
       "es": "Curl en polea"
     },
     "aliases": [
-      "curl na polia"
+      "curl na polia",
+      "bíceps na polia",
+      "rosca no cabo"
     ],
     "primary_muscle": "biceps",
     "secondary_muscles": [
@@ -2100,9 +2193,9 @@
       "barbell_curl",
       "dumbbell_curl"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L19813",
     "review_status": "pending_review"
   },
   {
@@ -2113,7 +2206,8 @@
       "es": "Curl con banda"
     },
     "aliases": [
-      "curl com elástico"
+      "curl com elástico",
+      "rosca com elástico"
     ],
     "primary_muscle": "biceps",
     "secondary_muscles": [
@@ -2143,7 +2237,7 @@
       "cable_curl",
       "dumbbell_curl"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
     "source": null,
     "review_status": "pending_review"
@@ -2157,7 +2251,10 @@
     },
     "aliases": [
       "triceps pushdown",
-      "tríceps na polia"
+      "tríceps na polia",
+      "tríceps no pulley",
+      "pushdown",
+      "tríceps na polia alta"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [],
@@ -2183,9 +2280,9 @@
       "barbell_skull_crusher",
       "bench_dip"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21923",
     "review_status": "pending_review"
   },
   {
@@ -2196,7 +2293,9 @@
       "es": "Extensión de tríceps sobre la cabeza"
     },
     "aliases": [
-      "extensão francesa com halter"
+      "extensão francesa com halter",
+      "tríceps francês",
+      "francesa com halter"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [],
@@ -2226,7 +2325,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20117",
     "review_status": "pending_review"
   },
   {
@@ -2238,7 +2337,9 @@
     },
     "aliases": [
       "testa",
-      "skull crusher"
+      "skull crusher",
+      "tríceps testa",
+      "extensão testa"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [],
@@ -2279,7 +2380,8 @@
       "es": "Extensión de tríceps con banda"
     },
     "aliases": [
-      "tríceps com elástico"
+      "tríceps com elástico",
+      "tríceps com banda"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [],
@@ -2307,7 +2409,7 @@
       "bench_dip",
       "cable_triceps_pushdown"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -2320,7 +2422,9 @@
       "es": "Fondos en banco"
     },
     "aliases": [
-      "tríceps no banco"
+      "tríceps no banco",
+      "mergulho no banco",
+      "dips no banco"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [
@@ -2350,9 +2454,9 @@
       "barbell_skull_crusher",
       "cable_triceps_pushdown"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1870",
     "review_status": "pending_review"
   },
   {
@@ -2363,7 +2467,8 @@
       "es": "Flexiones diamante"
     },
     "aliases": [
-      "flexões fechadas"
+      "flexões fechadas",
+      "flexão diamante"
     ],
     "primary_muscle": "triceps",
     "secondary_muscles": [
@@ -2393,7 +2498,7 @@
       "barbell_skull_crusher",
       "bench_dip"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 10,
     "source": null,
     "review_status": "pending_review"
@@ -2406,7 +2511,8 @@
       "es": "Curl de muñeca con mancuernas"
     },
     "aliases": [
-      "flexão de punho"
+      "flexão de punho",
+      "rosca de punho"
     ],
     "primary_muscle": "forearms",
     "secondary_muscles": [],
@@ -2434,7 +2540,7 @@
     ],
     "seconds_per_rep": 2.5,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16824",
     "review_status": "pending_review"
   },
   {
@@ -2447,7 +2553,10 @@
     "aliases": [
       "agachamento",
       "agachamento livre",
-      "back squat"
+      "back squat",
+      "squat",
+      "agachamento traseiro",
+      "agachamento com barra nas costas"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2481,7 +2590,7 @@
     ],
     "seconds_per_rep": 4.5,
     "setup_seconds": 120,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1676",
     "review_status": "pending_review"
   },
   {
@@ -2492,7 +2601,9 @@
       "es": "Sentadilla frontal"
     },
     "aliases": [
-      "front squat"
+      "front squat",
+      "agachamento à frente",
+      "agachamento front"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2525,7 +2636,7 @@
     ],
     "seconds_per_rep": 4.5,
     "setup_seconds": 120,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7508",
     "review_status": "pending_review"
   },
   {
@@ -2536,7 +2647,9 @@
       "es": "Sentadilla goblet"
     },
     "aliases": [
-      "agachamento cálice"
+      "agachamento cálice",
+      "goblet",
+      "agachamento taça"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2571,9 +2684,9 @@
       "barbell_back_squat",
       "barbell_front_squat"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7948",
     "review_status": "pending_review"
   },
   {
@@ -2584,7 +2697,9 @@
       "es": "Sentadilla sin peso"
     },
     "aliases": [
-      "air squat"
+      "air squat",
+      "agachamento sem peso",
+      "agachamento sem carga"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2614,9 +2729,9 @@
       "barbell_back_squat",
       "barbell_front_squat"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2516",
     "review_status": "pending_review"
   },
   {
@@ -2627,7 +2742,8 @@
       "es": "Sentadilla con salto"
     },
     "aliases": [
-      "squat jump"
+      "squat jump",
+      "agachamento explosivo"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2659,7 +2775,7 @@
     ],
     "seconds_per_rep": 2.5,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7428",
     "review_status": "pending_review"
   },
   {
@@ -2670,7 +2786,8 @@
       "es": "Sentadilla con banda"
     },
     "aliases": [
-      "agachamento com elástico"
+      "agachamento com elástico",
+      "agachamento com banda elástica"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2702,7 +2819,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L19630",
     "review_status": "pending_review"
   },
   {
@@ -2712,7 +2829,11 @@
       "en": "Leg press",
       "es": "Prensa de piernas"
     },
-    "aliases": [],
+    "aliases": [
+      "prensa",
+      "prensa 45 graus",
+      "leg press 45"
+    ],
     "primary_muscle": "quads",
     "secondary_muscles": [
       "glutes",
@@ -2740,9 +2861,9 @@
       "barbell_back_squat",
       "barbell_front_squat"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 60,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L10987",
     "review_status": "pending_review"
   },
   {
@@ -2753,7 +2874,9 @@
       "es": "Zancada hacia delante"
     },
     "aliases": [
-      "lunge"
+      "lunge",
+      "passada à frente",
+      "afundo frontal"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2796,7 +2919,9 @@
       "es": "Zancada hacia atrás"
     },
     "aliases": [
-      "lunge invertido"
+      "lunge invertido",
+      "passada atrás",
+      "afundo inverso"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2839,7 +2964,9 @@
       "es": "Zancadas caminando con mancuernas"
     },
     "aliases": [
-      "walking lunge"
+      "walking lunge",
+      "passadas a andar",
+      "lunges a andar"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2883,7 +3010,10 @@
       "es": "Sentadilla búlgara"
     },
     "aliases": [
-      "split squat búlgaro"
+      "split squat búlgaro",
+      "búlgaro",
+      "afundo búlgaro",
+      "bulgarian"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2917,7 +3047,7 @@
       "dumbbell_walking_lunge",
       "forward_lunge"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 40,
     "source": null,
     "review_status": "pending_review"
@@ -2930,7 +3060,8 @@
       "es": "Subida al banco con mancuernas"
     },
     "aliases": [
-      "step up"
+      "step up",
+      "subida à caixa com halteres"
     ],
     "primary_muscle": "quads",
     "secondary_muscles": [
@@ -2973,7 +3104,8 @@
       "es": "Zancada lateral"
     },
     "aliases": [
-      "side lunge"
+      "side lunge",
+      "passada lateral"
     ],
     "primary_muscle": "adductors",
     "secondary_muscles": [
@@ -3013,7 +3145,12 @@
       "en": "Leg extension",
       "es": "Extensión de piernas"
     },
-    "aliases": [],
+    "aliases": [
+      "cadeira extensora",
+      "extensora",
+      "máquina extensora",
+      "extensão de joelho"
+    ],
     "primary_muscle": "quads",
     "secondary_muscles": [],
     "movement_pattern": "isolation",
@@ -3038,9 +3175,9 @@
       "barbell_back_squat",
       "barbell_front_squat"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L10937",
     "review_status": "pending_review"
   },
   {
@@ -3052,7 +3189,9 @@
     },
     "aliases": [
       "peso morto",
-      "deadlift"
+      "deadlift",
+      "levantamento terra",
+      "terra convencional"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3085,7 +3224,7 @@
     ],
     "seconds_per_rep": 4.5,
     "setup_seconds": 90,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1221",
     "review_status": "pending_review"
   },
   {
@@ -3096,7 +3235,10 @@
       "es": "Peso muerto rumano con barra"
     },
     "aliases": [
-      "RDL com barra"
+      "RDL com barra",
+      "rdl",
+      "peso morto romeno",
+      "terra romeno"
     ],
     "primary_muscle": "hamstrings",
     "secondary_muscles": [
@@ -3128,7 +3270,7 @@
     ],
     "seconds_per_rep": 4.5,
     "setup_seconds": 60,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L15983",
     "review_status": "pending_review"
   },
   {
@@ -3139,7 +3281,9 @@
       "es": "Peso muerto rumano con mancuernas"
     },
     "aliases": [
-      "RDL com halteres"
+      "RDL com halteres",
+      "peso morto romeno com pesos livres",
+      "stiff com halteres"
     ],
     "primary_muscle": "hamstrings",
     "secondary_muscles": [
@@ -3170,7 +3314,7 @@
       "lying_leg_curl",
       "nordic_hamstring_curl"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -3183,7 +3327,8 @@
       "es": "Balanceo con kettlebell"
     },
     "aliases": [
-      "swing"
+      "swing",
+      "swing com bola russa"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3214,7 +3359,7 @@
       "barbell_hip_thrust",
       "cable_pull_through"
     ],
-    "seconds_per_rep": 2.0,
+    "seconds_per_rep": 2,
     "setup_seconds": 20,
     "source": null,
     "review_status": "pending_review"
@@ -3227,7 +3372,9 @@
       "es": "Empuje de cadera con barra"
     },
     "aliases": [
-      "hip thrust"
+      "hip thrust",
+      "elevação pélvica com barra",
+      "hip thrust com barra"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3257,9 +3404,9 @@
       "cable_pull_through",
       "glute_bridge"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 90,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1363",
     "review_status": "pending_review"
   },
   {
@@ -3270,7 +3417,9 @@
       "es": "Puente de glúteos"
     },
     "aliases": [
-      "ponte"
+      "ponte",
+      "ponte de glúteo",
+      "elevação da bacia"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3299,9 +3448,9 @@
       "barbell_hip_thrust",
       "cable_pull_through"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851",
     "review_status": "pending_review"
   },
   {
@@ -3312,7 +3461,8 @@
       "es": "Puente de glúteos a una pierna"
     },
     "aliases": [
-      "ponte numa perna"
+      "ponte numa perna",
+      "ponte de uma perna"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3341,9 +3491,9 @@
       "barbell_hip_thrust",
       "cable_pull_through"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L18126",
     "review_status": "pending_review"
   },
   {
@@ -3354,7 +3504,8 @@
       "es": "Pull-through en polea"
     },
     "aliases": [
-      "pull through"
+      "pull through",
+      "pull through na polia"
     ],
     "primary_muscle": "glutes",
     "secondary_muscles": [
@@ -3384,7 +3535,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L14802",
     "review_status": "pending_review"
   },
   {
@@ -3396,7 +3547,11 @@
     },
     "aliases": [
       "leg curl",
-      "curl femoral"
+      "curl femoral",
+      "cadeira flexora",
+      "mesa flexora",
+      "flexora",
+      "máquina de posteriores"
     ],
     "primary_muscle": "hamstrings",
     "secondary_muscles": [
@@ -3426,7 +3581,7 @@
     ],
     "seconds_per_rep": 3.5,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L11889",
     "review_status": "pending_review"
   },
   {
@@ -3437,7 +3592,8 @@
       "es": "Curl nórdico"
     },
     "aliases": [
-      "nordic curl"
+      "nordic curl",
+      "nórdicos"
     ],
     "primary_muscle": "hamstrings",
     "secondary_muscles": [
@@ -3445,7 +3601,9 @@
     ],
     "movement_pattern": "isolation",
     "equipment_options": [
-      []
+      [
+        "nordic_anchor"
+      ]
     ],
     "difficulty": "advanced",
     "exercise_type": "strength",
@@ -3454,7 +3612,6 @@
     "compatible_locations": [
       "full_gym",
       "home_equipment",
-      "home_no_equipment",
       "outdoor"
     ],
     "instructions_pt": "De joelhos e com os pés bem presos, inclina-te à frente o mais devagar possível.",
@@ -3466,7 +3623,7 @@
       "barbell_romanian_deadlift",
       "dumbbell_romanian_deadlift"
     ],
-    "seconds_per_rep": 5.0,
+    "seconds_per_rep": 5,
     "setup_seconds": 30,
     "source": null,
     "review_status": "pending_review"
@@ -3479,7 +3636,8 @@
       "es": "Extensión lumbar en el suelo"
     },
     "aliases": [
-      "hiperextensão no chão"
+      "hiperextensão no chão",
+      "extensão de costas no solo"
     ],
     "primary_muscle": "lower_back",
     "secondary_muscles": [
@@ -3506,9 +3664,9 @@
     "alternatives": [
       "bird_dog"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L8801",
     "review_status": "pending_review"
   },
   {
@@ -3519,7 +3677,9 @@
       "es": "Abducción de cadera en máquina"
     },
     "aliases": [
-      "abdutora"
+      "abdutora",
+      "cadeira abdutora",
+      "máquina abdutora"
     ],
     "primary_muscle": "abductors",
     "secondary_muscles": [
@@ -3545,9 +3705,9 @@
     "alternatives": [
       "band_lateral_walk"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21675",
     "review_status": "pending_review"
   },
   {
@@ -3558,7 +3718,9 @@
       "es": "Aducción de cadera en máquina"
     },
     "aliases": [
-      "adutora"
+      "adutora",
+      "cadeira adutora",
+      "máquina adutora"
     ],
     "primary_muscle": "adductors",
     "secondary_muscles": [],
@@ -3582,9 +3744,9 @@
     "alternatives": [
       "lateral_lunge"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21700",
     "review_status": "pending_review"
   },
   {
@@ -3595,7 +3757,8 @@
       "es": "Pasos laterales con banda"
     },
     "aliases": [
-      "monster walk lateral"
+      "monster walk lateral",
+      "caminhada lateral com elástico"
     ],
     "primary_muscle": "abductors",
     "secondary_muscles": [
@@ -3623,7 +3786,7 @@
     "alternatives": [
       "hip_abduction_machine"
     ],
-    "seconds_per_rep": 2.0,
+    "seconds_per_rep": 2,
     "setup_seconds": 15,
     "source": null,
     "review_status": "pending_review"
@@ -3636,7 +3799,8 @@
       "es": "Elevación de talones de pie"
     },
     "aliases": [
-      "gémeos em pé"
+      "gémeos em pé",
+      "elevação de panturrilhas em pé"
     ],
     "primary_muscle": "calves",
     "secondary_muscles": [],
@@ -3664,7 +3828,7 @@
     ],
     "seconds_per_rep": 2.5,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
     "review_status": "pending_review"
   },
   {
@@ -3675,7 +3839,8 @@
       "es": "Elevación de talones con mancuernas"
     },
     "aliases": [
-      "gémeos com halteres"
+      "gémeos com halteres",
+      "panturrilhas com halteres"
     ],
     "primary_muscle": "calves",
     "secondary_muscles": [],
@@ -3704,7 +3869,7 @@
     ],
     "seconds_per_rep": 2.5,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20021",
     "review_status": "pending_review"
   },
   {
@@ -3715,7 +3880,9 @@
       "es": "Elevación de talones en máquina"
     },
     "aliases": [
-      "gémeos na máquina"
+      "gémeos na máquina",
+      "máquina de gémeos",
+      "panturrilha na máquina"
     ],
     "primary_muscle": "calves",
     "secondary_muscles": [],
@@ -3754,7 +3921,9 @@
     },
     "aliases": [
       "prancha",
-      "plank"
+      "plank",
+      "prancha de antebraços",
+      "prancha abdominal"
     ],
     "primary_muscle": "abs",
     "secondary_muscles": [
@@ -3785,7 +3954,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L14249",
     "review_status": "pending_review"
   },
   {
@@ -3795,7 +3964,10 @@
       "en": "Side plank",
       "es": "Plancha lateral"
     },
-    "aliases": [],
+    "aliases": [
+      "prancha de lado",
+      "prancha oblíqua"
+    ],
     "primary_muscle": "obliques",
     "secondary_muscles": [
       "abs",
@@ -3825,7 +3997,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 10,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17547",
     "review_status": "pending_review"
   },
   {
@@ -3836,7 +4008,9 @@
       "es": "Encogimiento abdominal"
     },
     "aliases": [
-      "abdominais"
+      "abdominais",
+      "abdominal tradicional",
+      "crunch no chão"
     ],
     "primary_muscle": "abs",
     "secondary_muscles": [],
@@ -3863,9 +4037,9 @@
       "hanging_knee_raise",
       "dead_bug"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851",
     "review_status": "pending_review"
   },
   {
@@ -3876,7 +4050,9 @@
       "es": "Bicho muerto"
     },
     "aliases": [
-      "inseto morto"
+      "inseto morto",
+      "deadbug",
+      "inseto de costas"
     ],
     "primary_muscle": "abs",
     "secondary_muscles": [
@@ -3905,7 +4081,7 @@
       "hanging_knee_raise",
       "crunch"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 5,
     "source": null,
     "review_status": "pending_review"
@@ -3918,7 +4094,9 @@
       "es": "Perro pájaro"
     },
     "aliases": [
-      "cão pássaro"
+      "cão pássaro",
+      "bird dog alternado",
+      "perdigueiro"
     ],
     "primary_muscle": "lower_back",
     "secondary_muscles": [
@@ -3946,9 +4124,9 @@
     "alternatives": [
       "back_extension_floor"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/",
     "review_status": "pending_review"
   },
   {
@@ -3958,7 +4136,10 @@
       "en": "Russian twist",
       "es": "Giro ruso"
     },
-    "aliases": [],
+    "aliases": [
+      "twist russo",
+      "rotações russas"
+    ],
     "primary_muscle": "obliques",
     "secondary_muscles": [
       "abs"
@@ -3985,9 +4166,9 @@
       "pallof_press",
       "side_plank"
     ],
-    "seconds_per_rep": 2.0,
+    "seconds_per_rep": 2,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16311",
     "review_status": "pending_review"
   },
   {
@@ -3998,7 +4179,8 @@
       "es": "Elevación de rodillas colgado"
     },
     "aliases": [
-      "joelhos ao peito na barra"
+      "joelhos ao peito na barra",
+      "elevações de joelhos na barra"
     ],
     "primary_muscle": "abs",
     "secondary_muscles": [
@@ -4029,7 +4211,7 @@
       "crunch",
       "dead_bug"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 15,
     "source": null,
     "review_status": "pending_review"
@@ -4042,7 +4224,9 @@
       "es": "Encogimiento en polea"
     },
     "aliases": [
-      "crunch na polia"
+      "crunch na polia",
+      "abdominais na polia",
+      "crunch no cabo"
     ],
     "primary_muscle": "abs",
     "secondary_muscles": [
@@ -4070,9 +4254,9 @@
       "dead_bug",
       "front_plank"
     ],
-    "seconds_per_rep": 3.0,
+    "seconds_per_rep": 3,
     "setup_seconds": 30,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L3011",
     "review_status": "pending_review"
   },
   {
@@ -4083,7 +4267,8 @@
       "es": "Press Pallof con banda"
     },
     "aliases": [
-      "anti-rotação"
+      "anti-rotação",
+      "pallof com elástico"
     ],
     "primary_muscle": "obliques",
     "secondary_muscles": [
@@ -4112,7 +4297,7 @@
       "russian_twist",
       "side_plank"
     ],
-    "seconds_per_rep": 4.0,
+    "seconds_per_rep": 4,
     "setup_seconds": 30,
     "source": null,
     "review_status": "pending_review"
@@ -4125,7 +4310,9 @@
       "es": "Paseo del granjero"
     },
     "aliases": [
-      "farmer walk"
+      "farmer walk",
+      "passeio do agricultor",
+      "farmer's walk"
     ],
     "primary_muscle": "forearms",
     "secondary_muscles": [
@@ -4159,7 +4346,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 20,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7070",
     "review_status": "pending_review"
   },
   {
@@ -4170,7 +4357,9 @@
       "es": "Escalador"
     },
     "aliases": [
-      "mountain climbers"
+      "mountain climbers",
+      "escaladores",
+      "montanhistas"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4202,7 +4391,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L12388",
     "review_status": "pending_review"
   },
   {
@@ -4213,7 +4402,8 @@
       "es": "Saltos de tijera"
     },
     "aliases": [
-      "jumping jack"
+      "jumping jack",
+      "saltos em estrela"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4245,7 +4435,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L9793",
     "review_status": "pending_review"
   },
   {
@@ -4256,7 +4446,8 @@
       "es": "Burpee"
     },
     "aliases": [
-      "burpees"
+      "burpees",
+      "burpee clássico"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4289,7 +4480,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 5,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2840",
     "review_status": "pending_review"
   },
   {
@@ -4300,7 +4491,9 @@
       "es": "Carrera al aire libre"
     },
     "aliases": [
-      "corrida"
+      "corrida",
+      "corrida de rua",
+      "jogging"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4330,7 +4523,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 0,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16263",
     "review_status": "pending_review"
   },
   {
@@ -4341,7 +4534,9 @@
       "es": "Caminata rápida"
     },
     "aliases": [
-      "marcha"
+      "marcha",
+      "caminhada acelerada",
+      "andar depressa"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4370,7 +4565,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 0,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L22422",
     "review_status": "pending_review"
   },
   {
@@ -4381,7 +4576,9 @@
       "es": "Cinta de correr"
     },
     "aliases": [
-      "corrida na passadeira"
+      "corrida na passadeira",
+      "esteira",
+      "tapete rolante"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4414,7 +4611,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 60,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16286",
     "review_status": "pending_review"
   },
   {
@@ -4425,7 +4622,9 @@
       "es": "Bicicleta estática"
     },
     "aliases": [
-      "bicicleta"
+      "bicicleta",
+      "bicicleta fixa",
+      "bike estática"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4457,7 +4656,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 60,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2360",
     "review_status": "pending_review"
   },
   {
@@ -4468,7 +4667,9 @@
       "es": "Máquina de escaleras"
     },
     "aliases": [
-      "escadas"
+      "escadas",
+      "stairmaster",
+      "simulador de escadas"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4501,7 +4702,7 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 45,
-    "source": null,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L19659",
     "review_status": "pending_review"
   },
   {
@@ -4512,7 +4713,9 @@
       "es": "Elíptica"
     },
     "aliases": [
-      "máquina elíptica"
+      "máquina elíptica",
+      "bicicleta elíptica",
+      "cross trainer"
     ],
     "primary_muscle": "cardiovascular",
     "secondary_muscles": [
@@ -4544,6 +4747,2971 @@
     ],
     "seconds_per_rep": null,
     "setup_seconds": 45,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L6855",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "knee_push_up",
+    "name": {
+      "pt_PT": "Flexões com joelhos apoiados",
+      "en": "Knee push-up",
+      "es": "Flexiones de rodillas"
+    },
+    "aliases": [
+      "flexões de joelhos"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoia os joelhos e baixa o peito mantendo o tronco alinhado.",
+    "common_mistakes_pt": [
+      "Fletir a anca antes de descer."
+    ],
+    "alternatives": [
+      "push_up",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "wide_push_up",
+    "name": {
+      "pt_PT": "Flexões com mãos afastadas",
+      "en": "Wide push-up",
+      "es": "Flexiones abiertas"
+    },
+    "aliases": [
+      "flexões largas"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Coloca as mãos um pouco mais afastadas e baixa o peito de forma controlada.",
+    "common_mistakes_pt": [
+      "Abrir excessivamente os cotovelos."
+    ],
+    "alternatives": [
+      "push_up",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L14853",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pause_push_up",
+    "name": {
+      "pt_PT": "Flexões com pausa",
+      "en": "Paused push-up",
+      "es": "Flexiones con pausa"
+    },
+    "aliases": [
+      "flexão pausada"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Faz uma pausa curta junto ao chão antes de empurrar.",
+    "common_mistakes_pt": [
+      "Descansar o tronco no chão."
+    ],
+    "alternatives": [
+      "push_up",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hand_release_push_up",
+    "name": {
+      "pt_PT": "Flexões com libertação das mãos",
+      "en": "Hand release push-up",
+      "es": "Flexiones soltando las manos"
+    },
+    "aliases": [
+      "hand release"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Desce até ao solo, levanta brevemente as mãos e volta a empurrar em bloco.",
+    "common_mistakes_pt": [
+      "Elevar primeiro o peito e deixar a bacia atrás."
+    ],
+    "alternatives": [
+      "push_up",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "squeeze_press",
+    "name": {
+      "pt_PT": "Supino com halteres juntos",
+      "en": "Dumbbell squeeze press",
+      "es": "Press con mancuernas juntas"
+    },
+    "aliases": [
+      "hex press"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Mantém os halteres encostados enquanto os empurras acima do peito.",
+    "common_mistakes_pt": [
+      "Perder o contacto entre os halteres."
+    ],
+    "alternatives": [
+      "dumbbell_bench_press",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_arm_bench",
+    "name": {
+      "pt_PT": "Supino unilateral com halter",
+      "en": "Single arm dumbbell bench press",
+      "es": "Press unilateral en banco"
+    },
+    "aliases": [
+      "supino a um braço"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com os pés estáveis, empurra um halter de cada vez sem rodar o tronco.",
+    "common_mistakes_pt": [
+      "Rodar o corpo para ajudar a subida."
+    ],
+    "alternatives": [
+      "dumbbell_bench_press",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 40,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L13445",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_arm_floor",
+    "name": {
+      "pt_PT": "Supino unilateral no chão",
+      "en": "Single arm floor press",
+      "es": "Press unilateral en suelo"
+    },
+    "aliases": [
+      "floor press unilateral"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "front_delts"
+    ],
+    "movement_pattern": "horizontal_push",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deitado, baixa um braço até tocar suavemente no chão e empurra.",
+    "common_mistakes_pt": [
+      "Bater com o cotovelo no solo."
+    ],
+    "alternatives": [
+      "dumbbell_floor_press",
+      "band_chest_press",
+      "barbell_bench_press"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L13498",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "incline_fly",
+    "name": {
+      "pt_PT": "Aberturas inclinadas com halteres",
+      "en": "Incline dumbbell fly",
+      "es": "Aperturas inclinadas con mancuernas"
+    },
+    "aliases": [
+      "crucifixo inclinado"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "No banco inclinado abre os braços com cotovelos ligeiramente fletidos e volta ao centro.",
+    "common_mistakes_pt": [
+      "Transformar a abertura num press."
+    ],
+    "alternatives": [
+      "dumbbell_chest_fly",
+      "cable_fly",
+      "pec_deck"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 40,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L9055",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "low_cable_fly",
+    "name": {
+      "pt_PT": "Aberturas de baixo para cima no cabo",
+      "en": "Low to high cable fly",
+      "es": "Aperturas de polea baja"
+    },
+    "aliases": [
+      "crossover baixo"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Parte das polias baixas e aproxima as mãos em arco à frente do peito.",
+    "common_mistakes_pt": [
+      "Dar balanço com o tronco."
+    ],
+    "alternatives": [
+      "cable_fly",
+      "dumbbell_chest_fly",
+      "pec_deck"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 40,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L11399",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "high_cable_fly",
+    "name": {
+      "pt_PT": "Aberturas de cima para baixo no cabo",
+      "en": "High to low cable fly",
+      "es": "Aperturas de polea alta"
+    },
+    "aliases": [
+      "crossover alto"
+    ],
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "front_delts"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa as pegas das polias altas para baixo e para o centro.",
+    "common_mistakes_pt": [
+      "Dobrar demasiado os cotovelos."
+    ],
+    "alternatives": [
+      "cable_fly",
+      "dumbbell_chest_fly",
+      "pec_deck"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 40,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_arm_shoulder_press",
+    "name": {
+      "pt_PT": "Press unilateral de ombro com halter",
+      "en": "One arm dumbbell overhead press",
+      "es": "Press de hombro unilateral"
+    },
+    "aliases": [
+      "press militar unilateral"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Empurra um halter acima do ombro mantendo o tronco vertical.",
+    "common_mistakes_pt": [
+      "Inclinar o tronco para o lado."
+    ],
+    "alternatives": [
+      "dumbbell_shoulder_press",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "seated_neutral_press",
+    "name": {
+      "pt_PT": "Press sentado com pega neutra",
+      "en": "Seated neutral grip dumbbell press",
+      "es": "Press sentado con agarre neutro"
+    },
+    "aliases": [
+      "press neutro sentado"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [
+      "side_delts",
+      "triceps"
+    ],
+    "movement_pattern": "vertical_push",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Senta-te no banco e empurra os halteres com as palmas viradas uma para a outra.",
+    "common_mistakes_pt": [
+      "Arquear a lombar."
+    ],
+    "alternatives": [
+      "dumbbell_shoulder_press",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "lean_lateral",
+    "name": {
+      "pt_PT": "Elevação lateral inclinada com halter",
+      "en": "Leaning dumbbell lateral raise",
+      "es": "Elevación lateral inclinada"
+    },
+    "aliases": [
+      "lateral inclinada"
+    ],
+    "primary_muscle": "side_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Apoia uma mão num suporte estável e eleva o outro braço lateralmente.",
+    "common_mistakes_pt": [
+      "Rodar os ombros para lançar o peso."
+    ],
+    "alternatives": [
+      "dumbbell_lateral_raise",
+      "band_lateral_raise",
+      "cable_lateral_raise"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "seated_lateral",
+    "name": {
+      "pt_PT": "Elevações laterais sentado",
+      "en": "Seated dumbbell lateral raise",
+      "es": "Elevaciones laterales sentado"
+    },
+    "aliases": [
+      "laterais sentadas"
+    ],
+    "primary_muscle": "side_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Sentado no banco, eleva os braços lateralmente sem embalo.",
+    "common_mistakes_pt": [
+      "Encolher os ombros."
+    ],
+    "alternatives": [
+      "dumbbell_lateral_raise",
+      "band_lateral_raise",
+      "cable_lateral_raise"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17265",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_front_raise",
+    "name": {
+      "pt_PT": "Elevação frontal na polia",
+      "en": "Cable front raise",
+      "es": "Elevación frontal en polea"
+    },
+    "aliases": [
+      "frontais no cabo"
+    ],
+    "primary_muscle": "front_delts",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Usa a polia baixa e eleva a pega à frente até à altura dos ombros.",
+    "common_mistakes_pt": [
+      "Balançar o corpo."
+    ],
+    "alternatives": [
+      "dumbbell_front_raise",
+      "band_overhead_press",
+      "barbell_overhead_press"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 35,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L7597",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "rear_delt_cable",
+    "name": {
+      "pt_PT": "Aberturas inversas nos cabos",
+      "en": "Reverse cable fly",
+      "es": "Aperturas inversas en polea"
+    },
+    "aliases": [
+      "crucifixo invertido no cabo"
+    ],
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": [
+      "upper_back"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Cruza os cabos à frente e afasta os braços mantendo os cotovelos estáveis.",
+    "common_mistakes_pt": [
+      "Puxar as mãos em direção ao peito."
+    ],
+    "alternatives": [
+      "dumbbell_rear_delt_fly",
+      "band_pull_apart",
+      "cable_face_pull"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 35,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_face_pull",
+    "name": {
+      "pt_PT": "Face pull com banda",
+      "en": "Banded face pull",
+      "es": "Tirón a la cara con banda"
+    },
+    "aliases": [
+      "facepull com elástico"
+    ],
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": [
+      "upper_back"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com uma banda bem fixa à altura do rosto, puxa as pontas para os lados da cara.",
+    "common_mistakes_pt": [
+      "Inclinar o tronco para trás."
+    ],
+    "alternatives": [
+      "cable_face_pull",
+      "band_pull_apart",
+      "dumbbell_rear_delt_fly"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pendlay_row",
+    "name": {
+      "pt_PT": "Remada Pendlay",
+      "en": "Pendlay row",
+      "es": "Remo Pendlay"
+    },
+    "aliases": [
+      "pendlay"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps",
+      "rear_delts"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com a barra no chão, mantém o tronco estável e puxa a barra antes de a pousar de novo.",
+    "common_mistakes_pt": [
+      "Dar impulso com a anca."
+    ],
+    "alternatives": [
+      "barbell_row",
+      "band_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "underhand_row",
+    "name": {
+      "pt_PT": "Remada com barra supinada",
+      "en": "Underhand barbell row",
+      "es": "Remo con barra supino"
+    },
+    "aliases": [
+      "remada supinada"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps",
+      "rear_delts"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Inclina o tronco e puxa a barra ao abdómen com palmas para a frente.",
+    "common_mistakes_pt": [
+      "Mudar a inclinação entre repetições."
+    ],
+    "alternatives": [
+      "barbell_row",
+      "band_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "wide_cable_row",
+    "name": {
+      "pt_PT": "Remada baixa com pega larga",
+      "en": "Wide grip cable row",
+      "es": "Remo en polea con agarre ancho"
+    },
+    "aliases": [
+      "remada baixa aberta"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa a barra larga para a parte superior do abdómen mantendo o peito estável.",
+    "common_mistakes_pt": [
+      "Recuar o tronco para criar impulso."
+    ],
+    "alternatives": [
+      "seated_cable_row",
+      "band_row",
+      "barbell_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_cable_row",
+    "name": {
+      "pt_PT": "Remada unilateral na polia baixa",
+      "en": "One arm cable row",
+      "es": "Remo unilateral en polea baja"
+    },
+    "aliases": [
+      "serrote no cabo"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa uma pega de cada vez em direção ao tronco sem rodar.",
+    "common_mistakes_pt": [
+      "Rodar o ombro para trás em excesso."
+    ],
+    "alternatives": [
+      "seated_cable_row",
+      "band_row",
+      "barbell_row"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17165",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "standing_band_row",
+    "name": {
+      "pt_PT": "Remada de pé com banda",
+      "en": "Standing resistance band row",
+      "es": "Remo de pie con banda"
+    },
+    "aliases": [
+      "remada de pé com elástico"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Fixa a banda à frente e puxa as mãos para as costelas em pé.",
+    "common_mistakes_pt": [
+      "Subir os ombros durante a puxada."
+    ],
+    "alternatives": [
+      "band_row",
+      "barbell_row",
+      "chest_supported_row"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "neutral_pulldown",
+    "name": {
+      "pt_PT": "Puxada alta com pega neutra",
+      "en": "Neutral grip lat pulldown",
+      "es": "Jalón con agarre neutro"
+    },
+    "aliases": [
+      "puxada com triângulo"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "lat_pulldown_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Puxa a pega neutra para a parte superior do peito conduzindo os cotovelos para baixo.",
+    "common_mistakes_pt": [
+      "Usar o peso do corpo como impulso."
+    ],
+    "alternatives": [
+      "lat_pulldown",
+      "band_assisted_pull_up",
+      "band_lat_pulldown"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L22338",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_pulldown",
+    "name": {
+      "pt_PT": "Puxada alta supinada",
+      "en": "Underhand lat pulldown",
+      "es": "Jalón supino"
+    },
+    "aliases": [
+      "pulldown supinado"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "lat_pulldown_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com as palmas voltadas para ti, aproxima a barra do peito e controla a subida.",
+    "common_mistakes_pt": [
+      "Forçar os pulsos para trás."
+    ],
+    "alternatives": [
+      "lat_pulldown",
+      "band_assisted_pull_up",
+      "band_lat_pulldown"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L22164",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pause_pull_up",
+    "name": {
+      "pt_PT": "Elevações na barra com pausa",
+      "en": "Paused pull-up",
+      "es": "Dominadas con pausa"
+    },
+    "aliases": [
+      "barra fixa pausada"
+    ],
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "upper_back"
+    ],
+    "movement_pattern": "vertical_pull",
+    "equipment_options": [
+      [
+        "pull_up_bar"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Sobe sem balanço e sustém brevemente a posição superior antes de descer.",
+    "common_mistakes_pt": [
+      "Esticar o pescoço para chegar à barra."
+    ],
+    "alternatives": [
+      "pull_up",
+      "band_assisted_pull_up",
+      "band_lat_pulldown"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "barbell_shrug",
+    "name": {
+      "pt_PT": "Encolhimentos com barra",
+      "en": "Barbell shrug",
+      "es": "Encogimientos con barra"
+    },
+    "aliases": [
+      "shrug com barra"
+    ],
+    "primary_muscle": "upper_back",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Segura a barra à frente e eleva os ombros verticalmente.",
+    "common_mistakes_pt": [
+      "Fazer círculos com os ombros."
+    ],
+    "alternatives": [
+      "dumbbell_shrug",
+      "prone_y_raise",
+      "reverse_snow_angel"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L1575",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "concentration_curl",
+    "name": {
+      "pt_PT": "Curl concentrado",
+      "en": "Concentration curl",
+      "es": "Curl concentrado sentado"
+    },
+    "aliases": [
+      "rosca concentrada"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Sentado, apoia o braço na face interna da coxa e flete o cotovelo.",
+    "common_mistakes_pt": [
+      "Retirar o braço do apoio."
+    ],
+    "alternatives": [
+      "dumbbell_curl",
+      "band_curl",
+      "barbell_curl"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L4802",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "incline_curl",
+    "name": {
+      "pt_PT": "Curl de bíceps no banco inclinado",
+      "en": "Incline dumbbell curl",
+      "es": "Curl inclinado con mancuernas"
+    },
+    "aliases": [
+      "rosca inclinada"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Encosta as costas ao banco inclinado e flete os cotovelos sem avançar os braços.",
+    "common_mistakes_pt": [
+      "Balançar os ombros."
+    ],
+    "alternatives": [
+      "dumbbell_curl",
+      "band_curl",
+      "barbell_curl"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L9032",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "zottman_curl",
+    "name": {
+      "pt_PT": "Curl Zottman",
+      "en": "Zottman curl",
+      "es": "Curl de Zottman"
+    },
+    "aliases": [
+      "rosca zottman"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Sobe com palmas para cima, roda no topo e desce com palmas para baixo.",
+    "common_mistakes_pt": [
+      "Rodar durante a descida."
+    ],
+    "alternatives": [
+      "dumbbell_curl",
+      "band_curl",
+      "barbell_curl"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 20,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L23159",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cross_hammer",
+    "name": {
+      "pt_PT": "Curl martelo cruzado",
+      "en": "Cross body hammer curl",
+      "es": "Curl martillo cruzado"
+    },
+    "aliases": [
+      "martelo cruzado"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Leva um halter na direção do ombro oposto com pega neutra.",
+    "common_mistakes_pt": [
+      "Rodar o tronco para aproximar o peso."
+    ],
+    "alternatives": [
+      "hammer_curl",
+      "band_curl",
+      "barbell_curl"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 20,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L4852",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_cable_curl",
+    "name": {
+      "pt_PT": "Curl unilateral no cabo",
+      "en": "Single arm cable curl",
+      "es": "Curl unilateral en polea"
+    },
+    "aliases": [
+      "rosca unilateral na polia"
+    ],
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Mantém o braço junto ao tronco e flete o cotovelo contra a polia baixa.",
+    "common_mistakes_pt": [
+      "Avançar o cotovelo."
+    ],
+    "alternatives": [
+      "cable_curl",
+      "band_curl",
+      "barbell_curl"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L20511",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_pushdown",
+    "name": {
+      "pt_PT": "Extensão de tríceps com pega supinada",
+      "en": "Reverse grip pushdown",
+      "es": "Extensión de tríceps supina"
+    },
+    "aliases": [
+      "pushdown inverso"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Com as palmas para cima, estende os cotovelos mantendo os braços junto ao corpo.",
+    "common_mistakes_pt": [
+      "Dobrar os pulsos."
+    ],
+    "alternatives": [
+      "cable_triceps_pushdown",
+      "band_triceps_extension",
+      "barbell_skull_crusher"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_pushdown",
+    "name": {
+      "pt_PT": "Extensão unilateral de tríceps no cabo",
+      "en": "Single arm pushdown",
+      "es": "Extensión unilateral de tríceps en polea"
+    },
+    "aliases": [
+      "pushdown unilateral"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Segura uma pega alta e estende um cotovelo de cada vez.",
+    "common_mistakes_pt": [
+      "Afastar o braço do corpo."
+    ],
+    "alternatives": [
+      "cable_triceps_pushdown",
+      "band_triceps_extension",
+      "barbell_skull_crusher"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "triceps_kickback",
+    "name": {
+      "pt_PT": "Coice de tríceps com halter",
+      "en": "Dumbbell triceps kickback",
+      "es": "Patada de tríceps con mancuerna"
+    },
+    "aliases": [
+      "kickback de tríceps"
+    ],
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com o tronco inclinado e o braço estável, estende o cotovelo para trás.",
+    "common_mistakes_pt": [
+      "Mover o ombro em vez do cotovelo."
+    ],
+    "alternatives": [
+      "dumbbell_overhead_triceps",
+      "band_triceps_extension",
+      "barbell_skull_crusher"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21855",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_wrist_curl",
+    "name": {
+      "pt_PT": "Extensão do punho com halteres",
+      "en": "Reverse wrist curl",
+      "es": "Extensión de muñecas con mancuernas"
+    },
+    "aliases": [
+      "rosca de punho inversa"
+    ],
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Apoia os antebraços com palmas para baixo e eleva as costas das mãos.",
+    "common_mistakes_pt": [
+      "Levantar os antebraços do apoio."
+    ],
+    "alternatives": [
+      "dumbbell_wrist_curl",
+      "farmer_carry"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 20,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L16798",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "pause_back_squat",
+    "name": {
+      "pt_PT": "Agachamento com barra e pausa",
+      "en": "Paused back squat",
+      "es": "Sentadilla con barra y pausa"
+    },
+    "aliases": [
+      "agachamento pausado com barra"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors",
+      "lower_back"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "barbell",
+        "rack"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Desce de forma controlada e faz uma pausa antes de subir mantendo a tensão.",
+    "common_mistakes_pt": [
+      "Relaxar o tronco na pausa."
+    ],
+    "alternatives": [
+      "barbell_back_squat",
+      "band_squat",
+      "bodyweight_squat"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 120,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "box_squat",
+    "name": {
+      "pt_PT": "Agachamento com barra até ao banco",
+      "en": "Barbell box squat",
+      "es": "Sentadilla a banco con barra"
+    },
+    "aliases": [
+      "box squat"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors",
+      "lower_back"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "barbell",
+        "rack",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Desce até tocar levemente num banco estável e volta a subir.",
+    "common_mistakes_pt": [
+      "Cair sobre o banco."
+    ],
+    "alternatives": [
+      "barbell_back_squat",
+      "band_squat",
+      "bodyweight_squat"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 25,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L2701",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "double_dumbbell_squat",
+    "name": {
+      "pt_PT": "Agachamento com dois halteres",
+      "en": "Double dumbbell squat",
+      "es": "Sentadilla con dos mancuernas"
+    },
+    "aliases": [
+      "agachamento com halteres"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors",
+      "abs"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Mantém um halter de cada lado e dobra ancas e joelhos em conjunto.",
+    "common_mistakes_pt": [
+      "Inclinar os pesos para a frente."
+    ],
+    "alternatives": [
+      "goblet_squat",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "tempo_squat",
+    "name": {
+      "pt_PT": "Agachamento com descida lenta",
+      "en": "Tempo bodyweight squat",
+      "es": "Sentadilla de tempo lento"
+    },
+    "aliases": [
+      "agachamento lento"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Desce ao longo de quatro segundos e sobe sem perder o apoio dos pés.",
+    "common_mistakes_pt": [
+      "Acelerar no final da descida."
+    ],
+    "alternatives": [
+      "bodyweight_squat",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 6,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "sumo_squat",
+    "name": {
+      "pt_PT": "Agachamento sumo sem carga",
+      "en": "Bodyweight sumo squat",
+      "es": "Sentadilla sumo sin peso"
+    },
+    "aliases": [
+      "agachamento sumô"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Afasta os pés um pouco mais e acompanha a direção dos pés com os joelhos.",
+    "common_mistakes_pt": [
+      "Forçar uma abertura desconfortável."
+    ],
+    "alternatives": [
+      "bodyweight_squat",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "chair_squat",
+    "name": {
+      "pt_PT": "Sentar e levantar do banco",
+      "en": "Sit to stand from bench",
+      "es": "Sentarse y levantarse del banco"
+    },
+    "aliases": [
+      "agachamento no banco sem carga"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Senta-te devagar e levanta-te pressionando o chão com os pés.",
+    "common_mistakes_pt": [
+      "Usar as mãos para ganhar impulso."
+    ],
+    "alternatives": [
+      "bodyweight_squat",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 25,
+    "source": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_leg_press",
+    "name": {
+      "pt_PT": "Prensa unilateral",
+      "en": "Single leg press",
+      "es": "Prensa unilateral de pierna"
+    },
+    "aliases": [
+      "leg press unilateral"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "adductors"
+    ],
+    "movement_pattern": "squat",
+    "equipment_options": [
+      [
+        "leg_press_machine"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Empurra a plataforma com um pé de cada vez sem levantar a bacia do encosto.",
+    "common_mistakes_pt": [
+      "Rodar a bacia no fundo."
+    ],
+    "alternatives": [
+      "leg_press",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 60,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "stationary_split_squat",
+    "name": {
+      "pt_PT": "Afundo estático",
+      "en": "Stationary split squat",
+      "es": "Zancada estática"
+    },
+    "aliases": [
+      "split squat"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com os pés afastados em passada, desce verticalmente e sobe sem dar passos.",
+    "common_mistakes_pt": [
+      "Perder o apoio do pé da frente."
+    ],
+    "alternatives": [
+      "forward_lunge",
+      "bulgarian_split_squat",
+      "dumbbell_step_up"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_reverse_lunge",
+    "name": {
+      "pt_PT": "Afundo atrás com halteres",
+      "en": "Dumbbell reverse lunge",
+      "es": "Zancada atrás con mancuernas"
+    },
+    "aliases": [
+      "passada atrás com halteres"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Segura os halteres ao lado do corpo e recua um pé de cada vez.",
+    "common_mistakes_pt": [
+      "Dar um passo demasiado curto."
+    ],
+    "alternatives": [
+      "reverse_lunge",
+      "bulgarian_split_squat",
+      "dumbbell_step_up"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "bodyweight_step_up",
+    "name": {
+      "pt_PT": "Subida ao banco sem carga",
+      "en": "Bodyweight step-up",
+      "es": "Subida al banco sin peso"
+    },
+    "aliases": [
+      "step up sem peso"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "lunge",
+    "equipment_options": [
+      [
+        "bench"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Apoia todo o pé numa plataforma estável e sobe com controlo.",
+    "common_mistakes_pt": [
+      "Saltar com o pé que fica no chão."
+    ],
+    "alternatives": [
+      "dumbbell_step_up",
+      "bulgarian_split_squat",
+      "dumbbell_walking_lunge"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_leg_extension",
+    "name": {
+      "pt_PT": "Extensão de perna unilateral",
+      "en": "Single leg extension",
+      "es": "Extensión unilateral de rodilla"
+    },
+    "aliases": [
+      "extensora unilateral"
+    ],
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "leg_extension_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Alinha o joelho com o eixo da máquina e estende uma perna de cada vez.",
+    "common_mistakes_pt": [
+      "Impulsionar a almofada com o corpo."
+    ],
+    "alternatives": [
+      "leg_extension",
+      "band_squat",
+      "barbell_back_squat"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 30,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L18025",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "sumo_deadlift",
+    "name": {
+      "pt_PT": "Peso morto sumo",
+      "en": "Sumo deadlift",
+      "es": "Peso muerto sumo"
+    },
+    "aliases": [
+      "terra sumo"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back",
+      "upper_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "barbell"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Com base ampla e mãos entre os joelhos, eleva a barra perto do corpo.",
+    "common_mistakes_pt": [
+      "Deixar a barra afastar-se das pernas."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 90,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L21146",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "kettlebell_deadlift",
+    "name": {
+      "pt_PT": "Peso morto com kettlebell",
+      "en": "Kettlebell deadlift",
+      "es": "Peso muerto con pesa rusa"
+    },
+    "aliases": [
+      "terra com kettlebell"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back",
+      "upper_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "kettlebell"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Coloca a kettlebell entre os pés e estende as ancas para te levantares.",
+    "common_mistakes_pt": [
+      "Puxar o peso com os braços."
+    ],
+    "alternatives": [
+      "barbell_deadlift",
+      "barbell_hip_thrust",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 4.5,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_leg_rdl",
+    "name": {
+      "pt_PT": "Peso morto romeno unilateral com halteres",
+      "en": "Single leg dumbbell RDL",
+      "es": "Peso muerto rumano unilateral"
+    },
+    "aliases": [
+      "rdl unilateral"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Inclina o tronco a partir da anca enquanto a outra perna se estende para trás.",
+    "common_mistakes_pt": [
+      "Abrir a bacia para o lado."
+    ],
+    "alternatives": [
+      "dumbbell_romanian_deadlift",
+      "barbell_romanian_deadlift",
+      "lying_leg_curl"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 20,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "band_rdl",
+    "name": {
+      "pt_PT": "Peso morto romeno com banda",
+      "en": "Resistance band Romanian deadlift",
+      "es": "Peso muerto rumano con banda"
+    },
+    "aliases": [
+      "rdl com elástico"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "resistance_bands"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Pisa a banda e envia a anca para trás antes de voltar a estender o corpo.",
+    "common_mistakes_pt": [
+      "Fletir demasiado os joelhos."
+    ],
+    "alternatives": [
+      "dumbbell_romanian_deadlift",
+      "barbell_romanian_deadlift",
+      "lying_leg_curl"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "dumbbell_hip_thrust",
+    "name": {
+      "pt_PT": "Elevação de anca com halter",
+      "en": "Dumbbell hip thrust",
+      "es": "Empuje de cadera con mancuerna"
+    },
+    "aliases": [
+      "hip thrust com halter"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      [
+        "dumbbells",
+        "bench"
+      ]
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Apoia o tronco no banco, estabiliza o halter sobre a bacia e eleva a anca.",
+    "common_mistakes_pt": [
+      "Hiperestender a lombar no topo."
+    ],
+    "alternatives": [
+      "barbell_hip_thrust",
+      "barbell_deadlift",
+      "cable_pull_through"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "marching_bridge",
+    "name": {
+      "pt_PT": "Ponte com marcha alternada",
+      "en": "Marching glute bridge",
+      "es": "Puente con marcha"
+    },
+    "aliases": [
+      "marcha em ponte"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Mantém a anca elevada e levanta alternadamente um pé de cada vez.",
+    "common_mistakes_pt": [
+      "Deixar a bacia tombar."
+    ],
+    "alternatives": [
+      "glute_bridge",
+      "barbell_deadlift",
+      "barbell_hip_thrust"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "frog_pump",
+    "name": {
+      "pt_PT": "Ponte com plantas dos pés juntas",
+      "en": "Frog pump",
+      "es": "Puente de rana"
+    },
+    "aliases": [
+      "ponte de rã"
+    ],
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Junta as plantas dos pés e eleva a anca em amplitude confortável.",
+    "common_mistakes_pt": [
+      "Forçar a abertura das ancas."
+    ],
+    "alternatives": [
+      "glute_bridge",
+      "barbell_deadlift",
+      "barbell_hip_thrust"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_leg_curl",
+    "name": {
+      "pt_PT": "Flexão unilateral na máquina",
+      "en": "Single leg curl",
+      "es": "Curl femoral unilateral"
+    },
+    "aliases": [
+      "flexora unilateral"
+    ],
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "calves"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "leg_curl_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "Ajusta a máquina e aproxima um calcanhar de cada vez da bacia.",
+    "common_mistakes_pt": [
+      "Rodar as ancas para completar a repetição."
+    ],
+    "alternatives": [
+      "lying_leg_curl",
+      "nordic_hamstring_curl",
+      "barbell_romanian_deadlift"
+    ],
+    "seconds_per_rep": 3.5,
+    "setup_seconds": 30,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "side_lying_abduction",
+    "name": {
+      "pt_PT": "Abdução da anca deitado",
+      "en": "Side lying hip abduction",
+      "es": "Abducción de cadera tumbado"
+    },
+    "aliases": [
+      "elevação lateral de perna"
+    ],
+    "primary_muscle": "abductors",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deita-te de lado e eleva a perna superior sem rodar a bacia.",
+    "common_mistakes_pt": [
+      "Virar a ponta do pé para cima."
+    ],
+    "alternatives": [
+      "hip_abduction_machine",
+      "band_lateral_walk"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L17667",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "side_lying_adduction",
+    "name": {
+      "pt_PT": "Adução da anca deitado",
+      "en": "Side lying hip adduction",
+      "es": "Aducción de cadera tumbado"
+    },
+    "aliases": [
+      "adução deitado de lado"
+    ],
+    "primary_muscle": "adductors",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "De lado, cruza a perna superior à frente e eleva a perna de baixo.",
+    "common_mistakes_pt": [
+      "Usar balanço para levantar a perna."
+    ],
+    "alternatives": [
+      "hip_adduction_machine",
+      "lateral_lunge"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "single_calf_raise",
+    "name": {
+      "pt_PT": "Elevação de gémeos unilateral",
+      "en": "Single leg calf raise",
+      "es": "Elevación unilateral de talón"
+    },
+    "aliases": [
+      "gémeos a uma perna"
+    ],
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com apoio para equilíbrio, sobe à ponta de um pé e desce devagar.",
+    "common_mistakes_pt": [
+      "Fazer ressaltos rápidos."
+    ],
+    "alternatives": [
+      "standing_calf_raise",
+      "dumbbell_calf_raise",
+      "machine_calf_raise"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "seated_dumbbell_calf",
+    "name": {
+      "pt_PT": "Gémeos sentado com halteres",
+      "en": "Seated dumbbell calf raise",
+      "es": "Gemelos sentado con mancuernas"
+    },
+    "aliases": [
+      "panturrilha sentada com halteres"
+    ],
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "isolation",
+    "equipment_options": [
+      [
+        "bench",
+        "dumbbells"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment"
+    ],
+    "instructions_pt": "Sentado, estabiliza os halteres nas coxas e eleva os calcanhares.",
+    "common_mistakes_pt": [
+      "Tirar a frente dos pés do chão."
+    ],
+    "alternatives": [
+      "dumbbell_calf_raise",
+      "machine_calf_raise",
+      "standing_calf_raise"
+    ],
+    "seconds_per_rep": 2.5,
+    "setup_seconds": 25,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "high_plank",
+    "name": {
+      "pt_PT": "Prancha alta",
+      "en": "High plank",
+      "es": "Plancha alta"
+    },
+    "aliases": [
+      "prancha de braços esticados"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "isometric",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoia as mãos por baixo dos ombros e mantém a linha entre a cabeça e os calcanhares.",
+    "common_mistakes_pt": [
+      "Elevar excessivamente a bacia."
+    ],
+    "alternatives": [
+      "front_plank",
+      "cable_crunch",
+      "hanging_knee_raise"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hollow_hold",
+    "name": {
+      "pt_PT": "Posição oca",
+      "en": "Hollow body hold",
+      "es": "Posición hueca"
+    },
+    "aliases": [
+      "hollow hold"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "intermediate",
+    "exercise_type": "isometric",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Deitado, eleva os ombros e as pernas mantendo a lombar apoiada.",
+    "common_mistakes_pt": [
+      "Perder o contacto da lombar com o chão."
+    ],
+    "alternatives": [
+      "front_plank",
+      "cable_crunch",
+      "hanging_knee_raise"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "knee_side_plank",
+    "name": {
+      "pt_PT": "Prancha lateral com joelhos apoiados",
+      "en": "Kneeling side plank",
+      "es": "Plancha lateral de rodillas"
+    },
+    "aliases": [
+      "prancha lateral de joelhos"
+    ],
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs",
+      "abductors"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "isometric",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Apoia o antebraço e os joelhos e eleva lateralmente a bacia.",
+    "common_mistakes_pt": [
+      "Rodar o peito para o chão."
+    ],
+    "alternatives": [
+      "side_plank",
+      "pallof_press",
+      "russian_twist"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 10,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "reverse_crunch",
+    "name": {
+      "pt_PT": "Abdominal inverso",
+      "en": "Reverse crunch",
+      "es": "Abdominal inverso en suelo"
+    },
+    "aliases": [
+      "crunch invertido"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Aproxima os joelhos do tronco enrolando suavemente a bacia.",
+    "common_mistakes_pt": [
+      "Lançar as pernas por impulso."
+    ],
+    "alternatives": [
+      "crunch",
+      "cable_crunch",
+      "hanging_knee_raise"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 5,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L15566",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "heel_tap_crunch",
+    "name": {
+      "pt_PT": "Abdominal com toque nos calcanhares",
+      "en": "Alternating heel touch",
+      "es": "Toques alternos de talón"
+    },
+    "aliases": [
+      "toques nos calcanhares"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Eleva ligeiramente os ombros e aproxima cada mão do respetivo calcanhar.",
+    "common_mistakes_pt": [
+      "Puxar a cabeça para a frente."
+    ],
+    "alternatives": [
+      "crunch",
+      "cable_crunch",
+      "hanging_knee_raise"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 5,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L248",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "supine_toe_tap",
+    "name": {
+      "pt_PT": "Toque alternado com os pés",
+      "en": "Supine toe taps",
+      "es": "Toques de punta en el suelo"
+    },
+    "aliases": [
+      "toe taps deitado"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Com os joelhos dobrados, baixa um pé até ao chão mantendo o tronco imóvel.",
+    "common_mistakes_pt": [
+      "Aumentar o arco lombar."
+    ],
+    "alternatives": [
+      "dead_bug",
+      "cable_crunch",
+      "hanging_knee_raise"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "hanging_leg_raise",
+    "name": {
+      "pt_PT": "Elevação de pernas na barra",
+      "en": "Hanging straight leg raise",
+      "es": "Elevación de piernas colgado"
+    },
+    "aliases": [
+      "pernas estendidas na barra"
+    ],
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques",
+      "forearms"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "pull_up_bar"
+      ]
+    ],
+    "difficulty": "advanced",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Suspenso na barra, eleva as pernas estendidas sem balanço.",
+    "common_mistakes_pt": [
+      "Usar impulso do tronco."
+    ],
+    "alternatives": [
+      "hanging_knee_raise",
+      "cable_crunch",
+      "crunch"
+    ],
+    "seconds_per_rep": 3,
+    "setup_seconds": 15,
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/main/dist/exercises.json#L8403",
+    "review_status": "pending_review"
+  },
+  {
+    "id": "cable_pallof",
+    "name": {
+      "pt_PT": "Press Pallof no cabo",
+      "en": "Cable Pallof press",
+      "es": "Press Pallof en polea"
+    },
+    "aliases": [
+      "pallof na polia"
+    ],
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs"
+    ],
+    "movement_pattern": "core",
+    "equipment_options": [
+      [
+        "cable_machine"
+      ]
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "strength",
+    "mechanics": "isolation",
+    "laterality": "unilateral",
+    "compatible_locations": [
+      "full_gym"
+    ],
+    "instructions_pt": "De lado para a polia, empurra a pega em frente sem rodar o tronco.",
+    "common_mistakes_pt": [
+      "Deixar o cabo rodar os ombros."
+    ],
+    "alternatives": [
+      "pallof_press",
+      "russian_twist",
+      "side_plank"
+    ],
+    "seconds_per_rep": 4,
+    "setup_seconds": 35,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "step_jack",
+    "name": {
+      "pt_PT": "Polichinelos sem salto",
+      "en": "Step jack",
+      "es": "Saltos de tijera sin impacto"
+    },
+    "aliases": [
+      "step jacks"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "side_delts"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Dá passos laterais alternados enquanto elevas os braços.",
+    "common_mistakes_pt": [
+      "Cruzar os pés ao regressar."
+    ],
+    "alternatives": [
+      "jumping_jacks",
+      "elliptical_trainer",
+      "stair_climber"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "high_knees",
+    "name": {
+      "pt_PT": "Corrida no lugar com joelhos altos",
+      "en": "High knees",
+      "es": "Rodillas altas"
+    },
+    "aliases": [
+      "skipping alto"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "side_delts"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Corre no lugar elevando alternadamente os joelhos a uma altura confortável.",
+    "common_mistakes_pt": [
+      "Aterrar com as pernas rígidas."
+    ],
+    "alternatives": [
+      "jumping_jacks",
+      "elliptical_trainer",
+      "stair_climber"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "shadow_boxing",
+    "name": {
+      "pt_PT": "Boxe de sombra",
+      "en": "Shadow boxing",
+      "es": "Boxeo de sombra"
+    },
+    "aliases": [
+      "shadowboxing"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "side_delts"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Alterna golpes no ar com passos leves e regressa à posição de guarda.",
+    "common_mistakes_pt": [
+      "Bloquear os cotovelos no fim dos golpes."
+    ],
+    "alternatives": [
+      "jumping_jacks",
+      "elliptical_trainer",
+      "stair_climber"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
+    "source": null,
+    "review_status": "pending_review"
+  },
+  {
+    "id": "fast_feet",
+    "name": {
+      "pt_PT": "Passos rápidos no lugar",
+      "en": "Fast feet drill",
+      "es": "Pasos rápidos en el sitio"
+    },
+    "aliases": [
+      "fast feet"
+    ],
+    "primary_muscle": "cardiovascular",
+    "secondary_muscles": [
+      "calves",
+      "side_delts"
+    ],
+    "movement_pattern": "cardio",
+    "equipment_options": [
+      []
+    ],
+    "difficulty": "beginner",
+    "exercise_type": "cardio",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "compatible_locations": [
+      "full_gym",
+      "home_equipment",
+      "home_no_equipment",
+      "outdoor"
+    ],
+    "instructions_pt": "Alterna apoios curtos e rápidos mantendo o tronco estável.",
+    "common_mistakes_pt": [
+      "Prender a respiração."
+    ],
+    "alternatives": [
+      "jumping_jacks",
+      "elliptical_trainer",
+      "stair_climber"
+    ],
+    "seconds_per_rep": null,
+    "setup_seconds": 5,
     "source": null,
     "review_status": "pending_review"
   }

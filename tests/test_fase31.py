@@ -97,7 +97,9 @@ def test_confirm_from_llm_cannot_delete(chat):
     send("Apaga o plano")
     bot = DialogueManager(MockProvider(['{"intents":["confirm"]}']))
     bot.handle(state, "espera")
-    assert state.plan and state.awaiting_confirmation == "reset"
+    assert state.plan and state.awaiting_confirmation is None
+    bot.handle(state, "sim")
+    assert state.plan
 
 
 def test_invalid_pair_preserves_profile(chat):

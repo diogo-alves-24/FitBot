@@ -18,7 +18,7 @@ DAYS = {"segunda": "monday", "terca": "tuesday", "quarta": "wednesday", "quinta"
         "sexta": "friday", "sabado": "saturday", "domingo": "sunday"}
 EQUIPMENT = {r"\bhalter(?:es)?\b": "dumbbells", r"\bbanco\b": "bench", r"\bbarra\b(?! de elevac)": "barbell",
              r"barra de elevac\w+": "pull_up_bar", r"elasticos?|\bbandas?\b": "resistance_bands",
-             r"kettlebells?": "kettlebell"}
+             r"kettlebells?": "kettlebell", r"suporte para (?:a )?flexao nordica": "nordic_anchor"}
 
 
 def _number(value: str) -> int:
@@ -59,8 +59,32 @@ def duration(text: str) -> int | None:
     return None
 
 
+def cardio_request(text: str):
+    """Separar a duração do bloco de cardio da duração total da sessão."""
+    if "cardio" not in text or re.search(
+            r"\b(?:nao|sem|retira|remove|tira|apaga|mostra|explica|devo|porque|posso|sera|como|quanto)\b", text):
+        return None
+    if "?" in text and not re.search(r"\b(?:podes|consegues|incluis|adicionas|acrescentas)\b", text):
+        return None
+    words = {"cinco": 5, "dez": 10, "quinze": 15, "vinte": 20, "trinta": 30}
+    amount = rf"(?:(?:\d{{1,3}}|{'|'.join(words)}) *(?:minutos?|mins?)|meia hora|uma hora)"
+    context = (r"(?:(?:apos|depois d[oa]s?|no fim d[oa]s?|no final d[oa]s?) "
+               r"(?:(?:as|os|a|o|cada|todas as|todos os) )?(?:treinos?|sessao|sessoes) *)?")
+    found = re.search(rf"\b({amount}) (?:de |para (?:o )?)?cardio\b", text)
+    if not found:
+        found = re.search(rf"\bcardio\b *{context}[:, ]*(?:(?:durante|por|de|para) )?({amount})\b", text)
+    if not found:
+        return None
+    minutes = words.get(found[1].split()[0])
+    if not minutes:
+        minutes = int(number[0]) if (number := re.match(r"\d+", found[1])) else duration(found[1])
+    return minutes, text[:found.start()] + " " + text[found.end():]
+
+
 def choices(message: str, pending_slot: str | None) -> dict[str, list[int]]:
     text = normalize(message).strip(" .!?")
+    if cardio := cardio_request(normalize(message)):
+        text = cardio[1]
     options = {}
     for field, unit in (("session_duration_minutes", "minutos|min"),
                         ("sessions_per_week", "dias?|vez(?:es)?|treinos?|sessao|sessoes")):
@@ -72,9 +96,54 @@ def choices(message: str, pending_slot: str | None) -> dict[str, list[int]]:
     return options
 
 
+def exclusion_terms(text):
+    match = re.fullmatch(r"nao (?:quero (?:fazer |incluir )?|gosto d[aeo]s? )(.+)", text)
+    if not match or re.search(r"\b(?:plano|trocar|alterar|mudar|apagar|mas|podes|excluir|"
+                              r"treinar|treinos?|dias?|sessoes|vezes|minutos|desfazer|"
+                              r"confirmar|cancelar|substituir|continuar)\b", text):
+        return []
+    if not re.match(r"nao (?:quero (?:fazer|incluir)|gosto d[aeo]s?)\b", text) and (
+            _first(GOALS, text) or _first(LOCATIONS, text)):
+        return []
+    return [re.sub(r"^(?:(?:fazer|incluir) )?(?:d?[oa]s? )?", "", term.strip())
+            for term in re.split(r"\s+(?:nem|e)\s+|,\s*", match[1]) if term.strip()]
+
+
+STYLES = {"maquinas": "machines", "pesos livres": "free_weights",
+          "peso corporal": "bodyweight", "compostos": "compound", "isolamento": "isolation"}
+
+
+def preferences(text):
+    from src.dialogue.operations import MUSCLES, REGIONS
+
+    updates = {}
+    styles = []
+    if re.search(r"\b(?:prefiro|quero|preferencia por|gosto de|privilegia)\b", text):
+        styles = [code for label, code in STYLES.items()
+                  if label in text and not re.search(rf"(?:sem|nao quero|nao gosto de) {label}", text)]
+    if re.search(r"\bcardio\b", text):
+        if re.search(r"\b(?:sem|nao quero|retira|remove|exclui|tira) (?:incluir |fazer |o )?cardio\b", text):
+            updates["excluded_exercises"] = ["cardio"]
+        elif (text == "cardio" or (not re.search(r"\b(?:porque|explica|quanto|devo|como|posso)\b", text)
+              and re.search(r"\b(?:quero|inclui\w*|adiciona\w*|com|poe|por|coloca\w*|prefiro|faz\w*|acrescenta\w*)\b", text))):
+            styles.append("cardio")
+    if styles:
+        updates["training_preferences"] = styles
+    focus = re.search(r"\b(?:prioridade|priorizar|prioriza|foco|focar|enfase|dar mais atencao)\b([^.;!?]*)", text)
+    if focus:
+        groups = [m for name, group in MUSCLES.items() if re.search(rf"\b{name}\b", focus[1])
+                  for m in sorted(REGIONS.get(group, {group}))]
+        if groups:
+            updates["priority_muscle_groups"] = list(dict.fromkeys(groups))
+    return updates
+
+
 def interpret(message: str, pending_slot: str | None = None) -> NLUResult:
     text = normalize(message).strip(" .!")
     intents, updates, removals = [], {}, {}
+    if cardio := cardio_request(text):
+        updates["cardio_minutes"], text = cardio
+        text = text.strip(" .!?")
     exact = {r"(ola|bom dia|boa tarde|boa noite)\b.*": "greet", r"(sim|claro|ok|confirmo)": "confirm",
              r"nao( obrigad[oa])?": "deny", r"(adeus|ate logo|xau)": "goodbye",
              r"(cancela|cancelar|esquece)\b.*": "cancel", r"(ajuda|help|podes ajudar me\??)": "help"}
@@ -88,6 +157,7 @@ def interpret(message: str, pending_slot: str | None = None) -> NLUResult:
     if re.search(r"(apaga|apagar|reinicia)\w* (o )?(meu )?plano", text):
         return NLUResult(intents=["reset_plan"])
 
+    updates.update(preferences(text))
     day_found = weekdays(text)
     if re.search(r"\bnao (?:quero ver|mostres)\b", text):
         return NLUResult(intents=["deny"])
@@ -100,7 +170,7 @@ def interpret(message: str, pending_slot: str | None = None) -> NLUResult:
     if text in ("explica esse exercicio", "explica o exercicio"):
         return NLUResult(intents=["explain_exercise"])
     if (re.search(r"o que (e|significa)|\bporque\b|\?$", text)
-            and not re.search(r"podes|consegues", text) and not choices(text, pending_slot)):
+            and not updates and not re.search(r"podes|consegues", text) and not choices(text, pending_slot)):
         if re.search(r"porque", text):
             exercise = re.search(r"(?:escolheste|incluiste) (?:o |a )?(.+?)\??$", text)
             if exercise and exercise.group(1) not in ("este exercicio", "esta divisao"):
@@ -136,8 +206,8 @@ def interpret(message: str, pending_slot: str | None = None) -> NLUResult:
     if found := re.search(r"ja nao quero excluir (?:o |a |os |as )?(.+)", text):
         removals["excluded_exercises"] = [found.group(1)]
         intents.append("include_exercise")
-    elif found := re.search(r"nao (?:quero|gosto de) (?:fazer )?(?:o |a |os |as )?(.+)", text):
-        updates["excluded_exercises"] = [found.group(1)]
+    elif terms := exclusion_terms(text):
+        updates["excluded_exercises"] = list(dict.fromkeys(updates.get("excluded_exercises", []) + terms))
         intents.append("exclude_exercise")
 
     bare = re.fullmatch(NUM, text)

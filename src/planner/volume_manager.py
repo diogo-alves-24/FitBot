@@ -4,6 +4,12 @@ from src.models.user_profile import UserProfile
 from src.models.workout import PlannedExercise
 
 
+def wants_cardio(profile, catalog):
+    return bool(profile.cardio_minutes or "cardio" in profile.training_preferences
+                or any(i in catalog and catalog[i].exercise_type == "cardio"
+                       for i in profile.preferred_exercises))
+
+
 def prescribe(exercise: Exercise, profile: UserProfile, rules: dict,
               sets: int | None = None, short_rest: bool = False) -> PlannedExercise:
     goal = rules["goals"][profile.training_goal.value]
@@ -14,7 +20,7 @@ def prescribe(exercise: Exercise, profile: UserProfile, rules: dict,
 
     if exercise.exercise_type == ExerciseType.CARDIO:
         if exercise.id in rules["continuous_cardio"]:
-            seconds = goal["cardio_seconds"] or 300
+            seconds = profile.cardio_minutes * 60 if profile.cardio_minutes else (goal["cardio_seconds"] or 300)
             return PlannedExercise(exercise_id=exercise.id, sets=1, duration_seconds=seconds,
                                    rest_seconds=0)
         interval = rules["interval_cardio"]

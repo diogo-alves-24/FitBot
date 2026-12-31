@@ -17,6 +17,17 @@ class Intent(StrEnum):
     SHOW_DAY = "show_day"
     MODIFY_PLAN = "modify_plan"
     REPLACE_EXERCISE = "replace_exercise"
+    UNDO_CHANGE = "undo_change"
+    SHOW_HISTORY = "show_history"
+    SHOW_VERSION = "show_version"
+    COMPARE_VERSIONS = "compare_versions"
+    SWAP_SESSIONS = "swap_sessions"
+    CHANGE_SESSION_DURATION = "change_session_duration"
+    SUGGEST_ALTERNATIVES = "suggest_alternatives"
+    SHOW_NEXT_SESSION = "show_next_session"
+    SHOW_PROFILE = "show_profile"
+    EXERCISE_TECHNIQUE = "exercise_technique"
+    LIST_EXERCISES = "list_exercises"
     EXCLUDE_EXERCISE = "exclude_exercise"
     INCLUDE_EXERCISE = "include_exercise"
     EXPLAIN_EXERCISE = "explain_exercise"
@@ -51,6 +62,7 @@ class SlotUpdates(StrictModel):
     sessions_per_week: int | None = Field(None, strict=True, ge=1, le=6)
     available_days: list[Weekday] | None = None
     session_duration_minutes: int | None = Field(None, strict=True, ge=15, le=180)
+    cardio_minutes: int | None = Field(None, strict=True, ge=1, le=180)
     training_location: Location | None = None
     available_equipment: list[Equipment] | None = None
     preferred_exercises: list[str] | None = None
@@ -88,6 +100,13 @@ class NLUResult(StrictModel):
     list_removals: dict[str, list[str]] = Field(default_factory=dict)  # itens a retirar de listas
     target_day: Weekday | None = None
     target_exercise: str | None = None
+    replacement_exercise: str | None = None
+    replacement_equipment: Equipment | None = None
+    second_day: Weekday | None = None
+    target_minutes: int | None = Field(default=None, ge=1, le=999)
+    target_version: int | None = Field(default=None, ge=1)
+    target_muscle: MuscleGroup | Literal["legs", "arms", "shoulders", "back", "core"] | None = None
+    full_catalog: bool = False
     requires_clarification: bool = False
     ambiguous_fields: list[str] = Field(default_factory=list)
 
@@ -126,9 +145,34 @@ class Message(StrictModel):
     content: str
 
 
+class PlanRevision(StrictModel):
+    """Cópia independente de uma versão anterior, apenas nesta conversa."""
+    plan: WorkoutPlan
+    profile: UserProfile
+    alternatives: dict[str, list[tuple[str, float]]]
+    description: str
+
+
+class ReplacementContext(StrictModel):
+    day: Weekday
+    exercise_id: str
+    rejected: list[str] = Field(default_factory=list)
+    suggestions: list[str] = Field(default_factory=list)
+
+
 class ConversationState(StrictModel):
+    alternative: PlanRevision | None = None
+    addition: PlanRevision | None = None
+    addition_target: str | None = None
+    revisions: list[PlanRevision] = Field(default_factory=list)
+    version_counter: int = 0
+    version_description: str = "Plano inicial"
+    pending_edit: NLUResult | None = None
+    replacement: ReplacementContext | None = None
     profile: UserProfile = Field(default_factory=UserProfile)
     history: list[Message] = Field(default_factory=list)
+    last_question: str | None = None
+    last_answer: str | None = None
     active_task: Intent | None = None
     pending_slot: str | None = None
     awaiting_confirmation: Literal["reset", "replace"] | None = None
@@ -136,7 +180,8 @@ class ConversationState(StrictModel):
     choices: list[int] = Field(default_factory=list)
     last_day: Weekday | None = None
     last_exercise: str | None = None
-    pending_query: Literal["day", "exercise"] | None = None
+    pending_query: Literal["day", "exercise", "technique"] | None = None
+    last_lookup: Literal["catalog", "technique"] | None = None
     plan: WorkoutPlan | None = None
     alternatives: dict[str, list[tuple[str, float]]] = Field(default_factory=dict)
     safety_blocked: bool = False

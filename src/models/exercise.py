@@ -64,6 +64,7 @@ class Equipment(StrEnum):
     STATIONARY_BIKE = "stationary_bike"
     STAIR_CLIMBER = "stair_climber"
     ELLIPTICAL = "elliptical"
+    NORDIC_ANCHOR = "nordic_anchor"
 
 
 class Location(StrEnum):
@@ -143,8 +144,24 @@ class Exercise(StrictModel):
 
     @model_validator(mode="after")
     def check_consistency(self) -> "Exercise":
+        for values in (self.secondary_muscles, self.compatible_locations, self.alternatives,
+                       *self.equipment_options):
+            if len(values) != len(set(values)):
+                raise ValueError("valores repetidos no exercício")
+        if len(set(map(frozenset, self.equipment_options))) != len(self.equipment_options):
+            raise ValueError("opções de equipamento equivalentes")
+        if Location.HOME_NO_EQUIPMENT in self.compatible_locations and not self.is_performable_with(set()):
+            raise ValueError("exige equipamento em casa sem equipamento")
+        if any(not s.strip() for s in (*self.name.model_dump().values(), *self.aliases,
+                                      self.instructions_pt, *self.common_mistakes_pt)):
+            raise ValueError("texto em branco no catálogo")
+        if (self.exercise_type == "cardio") != (self.movement_pattern == "cardio") or (
+                (self.exercise_type == "cardio") != (self.primary_muscle == "cardiovascular")):
+            raise ValueError("tipo, padrão e grupo cardiovascular incoerentes")
+        if self.exercise_type in ("cardio", "isometric") and not self.is_timed:
+            raise ValueError("cardio e isometria exigem duração")
         if self.primary_muscle in self.secondary_muscles:
             raise ValueError("o músculo principal não pode ser também secundário")
-        if self.review_status == "reviewed" and not self.source:
+        if self.review_status == "reviewed" and not (self.source or "").strip():
             raise ValueError("um exercício revisto tem de indicar a fonte")
         return self

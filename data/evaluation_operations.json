@@ -1,0 +1,165 @@
+[
+  {
+    "text": "Volta atrás uma versão",
+    "intent": "undo_change",
+    "slots": {}
+  },
+  {
+    "text": "Anula a última alteração",
+    "intent": "undo_change",
+    "slots": {}
+  },
+  {
+    "text": "Quero que desfaças a última alteração que fizemos",
+    "intent": "undo_change",
+    "slots": {}
+  },
+  {
+    "text": "Recupera a versão anterior",
+    "intent": "undo_change",
+    "slots": {}
+  },
+  {
+    "text": "Reverte a troca que acabaste de fazer",
+    "intent": "undo_change",
+    "slots": {}
+  },
+  {
+    "text": "Cancela a operação",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Esquece isso",
+    "intent": "cancel",
+    "slots": {}
+  },
+  {
+    "text": "Não apagues o plano",
+    "intent": "deny",
+    "slots": {}
+  },
+  {
+    "text": "Apaga o meu plano",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Quero eliminar o plano",
+    "intent": "reset_plan",
+    "slots": {}
+  },
+  {
+    "text": "Mostra o plano todo outra vez",
+    "intent": "show_plan",
+    "slots": {}
+  },
+  {
+    "text": "Mostra o histórico",
+    "intent": "show_history",
+    "slots": {}
+  },
+  {
+    "text": "Quais foram as versões anteriores?",
+    "intent": "show_history",
+    "slots": {}
+  },
+  {
+    "text": "Mostra a versão 2",
+    "intent": "show_version",
+    "slots": {},
+    "target_version": 2
+  },
+  {
+    "text": "Compara as versões",
+    "intent": "compare_versions",
+    "slots": {}
+  },
+  {
+    "text": "O que mudou desde a versão 1?",
+    "intent": "compare_versions",
+    "slots": {},
+    "target_version": 1
+  },
+  {
+    "text": "Qual é o próximo treino?",
+    "intent": "show_next_session",
+    "slots": {}
+  },
+  {
+    "text": "Mostra-me o perfil",
+    "intent": "show_profile",
+    "slots": {}
+  },
+  {
+    "text": "Lista exercícios de peito",
+    "intent": "list_exercises",
+    "slots": {},
+    "target_muscle": "chest"
+  },
+  {
+    "text": "Como faço o supino?",
+    "intent": "exercise_technique",
+    "slots": {},
+    "target_exercise": "supino"
+  },
+  {
+    "text": "Que alternativas tenho ao supino?",
+    "intent": "suggest_alternatives",
+    "slots": {},
+    "target_exercise": "supino"
+  },
+  {
+    "text": "Troca o treino de segunda com quarta",
+    "intent": "swap_sessions",
+    "slots": {},
+    "target_day": "monday",
+    "second_day": "wednesday"
+  },
+  {
+    "text": "Reduz o treino de sexta para 30 minutos",
+    "intent": "change_session_duration",
+    "slots": {},
+    "target_day": "friday",
+    "target_minutes": 30
+  },
+  {
+    "text": "Troca o agachamento com barra de segunda por cadeira extensora",
+    "intent": "replace_exercise",
+    "slots": {},
+    "target_day": "monday",
+    "target_exercise": "agachamento com barra",
+    "replacement_exercise": "cadeira extensora"
+  },
+  {
+    "text": "Substitui o supino por um exercício com halteres",
+    "intent": "replace_exercise",
+    "slots": {},
+    "target_exercise": "supino",
+    "replacement_equipment": "dumbbells"
+  },
+  {
+    "text": "Troca o supino por flexões",
+    "intent": "replace_exercise",
+    "slots": {},
+    "target_exercise": "supino",
+    "replacement_exercise": "flexões"
+  },
+  {
+    "text": "nao gosto muito daquela remada pendlay na segunda feira, podes trocar por outro exercicio?",
+    "intent": "replace_exercise",
+    "target_day": "monday",
+    "target_exercise": "remada pendlay",
+    "slots": {}
+  },
+  {
+    "text": "Queria acabar cada sessão com 20 minutos de cardio",
+    "intent": "provide_information",
+    "slots": {"cardio_minutes": 20}
+  },
+  {
+    "text": "Consegues reservar 10 min de cardio no fim de cada sessão de 50 minutos?",
+    "intent": "provide_information",
+    "slots": {"cardio_minutes": 10, "session_duration_minutes": 50}
+  }
+]

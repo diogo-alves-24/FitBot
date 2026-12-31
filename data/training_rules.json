@@ -151,6 +151,10 @@
   "advanced": 3
  },
  "min_sets": 2,
+ "secondary_set_weight": 0.5,
+ "long_session_minutes": 75,
+ "long_session_max_sets": 4,
+ "long_session_target_fraction": 0.85,
  "max_weekly_sets_per_muscle": {
   "beginner": 12,
   "intermediate": 18,

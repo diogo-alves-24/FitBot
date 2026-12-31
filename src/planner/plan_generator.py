@@ -1,4 +1,4 @@
-"""Geração determinística de planos: heurística gulosa com reparação limitada."""
+"""Construção gulosa, reparação limitada e pesquisa local da semana."""
 import hashlib
 from dataclasses import dataclass
 
@@ -10,7 +10,8 @@ from src.planner.plan_validator import ValidationReport, validate_plan
 from src.planner.rules import load_rules, load_weights, validate_weights
 from src.planner.scoring import WeekState, score
 from src.planner.split_selector import adjacent, choose_days, rank_splits
-from src.planner.volume_manager import exercise_seconds, prescribe, session_seconds
+from src.planner.volume_manager import exercise_seconds, prescribe, session_seconds, wants_cardio
+from src.planner.local_search import improve, quality
 from src.services.exercise_service import load_exercises
 
 
@@ -44,7 +45,17 @@ class PlanGenerator:
         self.rules = rules or load_rules()
         self.weights = validate_weights(weights) if weights else load_weights()
 
-    def generate(self, profile: UserProfile, seed: int = 0) -> GenerationResult:
+    def alternative(self, profile, current):
+        """Reconstrução independente, com bónus para exercícios novos."""
+        return self.generate(profile, current.seed + 1, alternative_to=current)
+
+    def generate(self, profile: UserProfile, seed: int = 0, *,
+                 alternative_to: WorkoutPlan | None = None) -> GenerationResult:
+        def signature(plan):
+            return {(s.day, p.exercise_id) for s in plan.sessions for p in s.exercises}
+
+        original = signature(alternative_to) if alternative_to else set()
+        avoid = {eid for _, eid in original}
         if profile.missing_fields():
             raise IncompleteProfileError(profile.missing_fields())
         unknown = sorted(set(profile.excluded_exercises + profile.preferred_exercises)
@@ -63,15 +74,48 @@ class PlanGenerator:
             plan = WorkoutPlan(user_id=profile.user_id, split=candidate["split"], seed=seed,
                                split_reasons=reasons, sessions=sessions)
             report = validate_plan(plan, profile, self.by_id, self.rules)
+            if not report.is_valid and any(e.startswith(("required_movement", "cardio_required",
+                                                        "exercise_count")) for e in report.errors):
+                plan.sessions, alternatives = self._build_week(
+                    profile, eligible, days, candidate, seed, compact=True)
+                sessions = plan.sessions
+                report = validate_plan(plan, profile, self.by_id, self.rules)
             if not report.is_valid:
                 failures.append(f"{candidate['id']}: {'; '.join(report.errors)}")
                 continue
-            coverage = self._coverage(sessions)
+            if (profile.session_duration_minutes >= self.rules["long_session_minutes"]
+                    and profile.experience_level != "beginner"):
+                self._extend_sessions(plan, profile, report)
+                report = validate_plan(plan, profile, self.by_id, self.rules)
+                if not report.is_valid:
+                    failures.append(f"{candidate['id']}: {'; '.join(report.errors)}")
+                    continue
+            if alternative_to:
+                limits = {s.day: s.duration_limit_minutes for s in alternative_to.sessions}
+                for session in plan.sessions:
+                    session.duration_limit_minutes = limits.get(session.day)
+                if not validate_plan(plan, profile, self.by_id, self.rules).is_valid:
+                    continue
+            plan, trace = improve(plan, profile, eligible, self, alternatives, avoid)
+            if alternative_to and signature(plan) == original:
+                continue
+            report = validate_plan(plan, profile, self.by_id, self.rules)
+            coverage = self._coverage(plan.sessions)
             plan.split_reasons = reasons + [f"cobertura muscular obtida: {coverage:.2f}"]
             total = split_score + self.rules["split_coverage_weight"] * coverage
+            total += 0.015 * quality(plan, profile, self.by_id, self.rules, avoid)
+            plan.split_reasons += [f"Pesquisa local — {len(trace)} alterações aceites", *trace]
             valid.append((total, GenerationResult(plan, report, exclusions, alternatives)))
         if valid:  # max() devolve o primeiro em caso de empate
             return max(valid, key=lambda item: item[0])[1]
+        if alternative_to:
+            raise InfeasiblePlanError("Não encontrei uma semana diferente com estas restrições.",
+                                      proven=False, details=failures)
+        if profile.cardio_minutes:
+            raise InfeasiblePlanError(
+                f"Não encontrei uma semana válida com {profile.cardio_minutes} minutos de cardio "
+                f"em cada sessão de {profile.session_duration_minutes} minutos. "
+                "Podes reduzir o cardio ou aumentar a duração total.", proven=False, details=failures)
         raise InfeasiblePlanError(
             "Não encontrei um plano válido com estas restrições. Experimenta aumentar a "
             "duração, mudar os dias ou reduzir as exclusões.", proven=False, details=failures)
@@ -85,6 +129,17 @@ class PlanGenerator:
         return sum(min(target, sum(m in h for h in hits)) for m in muscles) / (target * len(muscles))
 
     def _check_feasibility(self, profile, eligible):
+        if profile.cardio_minutes and profile.cardio_minutes >= profile.session_duration_minutes:
+            raise InfeasiblePlanError(
+                f"Os {profile.cardio_minutes} minutos de cardio não deixam tempo para o resto "
+                f"do treino numa sessão de {profile.session_duration_minutes} minutos. "
+                "Pede menos cardio ou indica uma duração total maior.", proven=True)
+        if profile.cardio_minutes and not any(e.id in self.rules["continuous_cardio"] for e in eligible):
+            raise InfeasiblePlanError(
+                "Não há opções de cardio contínuo compatíveis com o local, equipamento e exclusões.",
+                proven=True)
+        if wants_cardio(profile, self.by_id) and not any(e.exercise_type == "cardio" for e in eligible):
+            raise InfeasiblePlanError("Não há cardio compatível com estas restrições.", proven=True)
         minimum = self.rules["min_exercises_per_session"]
         if len(eligible) < minimum:
             raise InfeasiblePlanError(
@@ -98,14 +153,40 @@ class PlanGenerator:
                 "A duração indicada não chega para o mínimo de exercícios, aquecimento e "
                 "descansos. Precisas de sessões mais longas.", proven=True)
 
-    def _build_week(self, profile, eligible, days, candidate, seed):
+    def _extend_sessions(self, plan, profile, report):
+        """Distribui uma série adicional de cada vez, apenas se houver margem."""
+        limit = profile.session_duration_minutes * 60
+        cap = self.rules["max_weekly_sets_per_muscle"][profile.experience_level.value]
+        load = report.weighted_sets.copy()
+        for session in plan.sessions:
+            for item in session.exercises:
+                if session.estimated_duration_seconds >= limit * self.rules["long_session_target_fraction"]:
+                    break
+                e = self.by_id[item.exercise_id]
+                if e.exercise_type != "strength" or item.sets >= self.rules["long_session_max_sets"]:
+                    continue
+                extra = {m: self.rules["secondary_set_weight"] for m in e.secondary_muscles}
+                extra[e.primary_muscle] = 1
+                if any(load[m] + amount > cap for m, amount in extra.items()):
+                    continue
+                item.sets += 1
+                seconds = session_seconds(session.exercises, self.by_id, self.rules)
+                if seconds > limit:
+                    item.sets -= 1
+                    continue
+                load.update(extra)
+                session.estimated_duration_seconds = seconds
+
+    def _build_week(self, profile, eligible, days, candidate, seed, compact=False):
         state, trained, sessions, alternatives = WeekState(), {}, [], {}
         for day, focus in zip(days, candidate["sessions"]):
             busy = set().union(*[m for d, m in trained.items() if adjacent(d, day)])
             # Reparação: normal -> séries mínimas -> séries e descansos mínimos.
             attempts = []
-            for sets, short_rest in ((None, False), (self.rules["min_sets"], False),
-                                     (self.rules["min_sets"], True)):
+            modes = [(self.rules["min_sets"], False), (self.rules["min_sets"], True)]
+            if not compact:
+                modes.insert(0, (None, False))
+            for sets, short_rest in modes:
                 built = self._build_session(profile, eligible, focus, state, busy, seed,
                                             sets, short_rest)
                 attempts.append(built)
@@ -118,7 +199,7 @@ class PlanGenerator:
                             if self.by_id[p.exercise_id].exercise_type != "cardio"}
             alternatives.update({f"{day.value}:{k}": v for k, v in others.items()})
             sessions.append(WorkoutSession(
-                day=day, focus=focus, exercises=chosen,
+                day=day, focus=focus, exercises=chosen, warmup_seconds=self.rules["warmup_seconds"],
                 estimated_duration_seconds=session_seconds(chosen, self.by_id, self.rules)))
         return sessions, alternatives
 
@@ -128,17 +209,19 @@ class PlanGenerator:
         chosen, others, missed = [], {}, 0
         limit = profile.session_duration_minutes * 60
         max_sets = rules["max_weekly_sets_per_muscle"][profile.experience_level.value]
-        requested = "cardio" in profile.training_preferences or any(
-            self.by_id[i].movement_pattern == "cardio" for i in profile.preferred_exercises)
+        requested = wants_cardio(profile, self.by_id)
         cardio_wanted = requested or rules["goals"][profile.training_goal.value]["cardio_seconds"] > 0
         maximum = rules["max_exercises_per_session"]
 
-        for slot in rules["session_templates"][focus]:
+        slots = rules["session_templates"][focus]
+        # Reservar primeiro o tempo real, incluindo preparação e transições.
+        if requested:
+            slots = sorted(slots, key=lambda s: s["patterns"] != ["cardio"])
+        for slot in slots:
             is_cardio = slot["patterns"] == ["cardio"]
             if is_cardio and not cardio_wanted:
                 continue
-            # Se o utilizador pediu cardio, guarda-lhe o último lugar da sessão.
-            if len(chosen) >= (maximum - 1 if requested and not is_cardio else maximum):
+            if len(chosen) >= maximum:
                 continue
             options = []
             for exercise in eligible:
@@ -153,6 +236,11 @@ class PlanGenerator:
                     continue
                 options.append((exercise, planned, exercise_seconds(planned, exercise)))
             if is_cardio:
+                if requested:
+                    options = [o for o in options if session_seconds(
+                        chosen + [o[1]], self.by_id, rules) <= limit]
+                if profile.cardio_minutes:
+                    options = [o for o in options if o[0].id in rules["continuous_cardio"]]
                 # O cardio pedido pelo utilizador ganha; senão, preferir cardio contínuo.
                 for ids in (profile.preferred_exercises, rules["continuous_cardio"]):
                     if narrowed := [o for o in options if o[0].id in ids]:
@@ -181,6 +269,8 @@ class PlanGenerator:
                 break
             else:
                 missed += slot["required"]
+        if requested:
+            chosen.sort(key=lambda p: self.by_id[p.exercise_id].exercise_type == "cardio")
         return chosen, others, state, missed
 
 
